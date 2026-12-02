@@ -4,7 +4,7 @@
 //   albo gdy uczeń kliknie „Pobierz wszystko” w ustawieniach,
 // - przy powiadomieniu push pokazuje przypomnienie o nauce.
 // WERSJA podmienia tools/offline-lista.mjs przy budowaniu strony.
-const WERSJA = 'a68748c210';
+const WERSJA = '05cb4b6e59';
 const SHELL = `shell-${WERSJA}`;
 const DANE = 'cke-v1';
 const scope = new URL(self.registration.scope);
