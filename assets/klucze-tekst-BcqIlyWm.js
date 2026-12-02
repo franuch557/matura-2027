@@ -1,0 +1,674 @@
+const a={"MMAP-P0-100-2605-n7":{max:2,solution:`Liczba 7n^2 + 21n jest podzielna przez 7 jako suma dwóch liczb podzielnych przez 7.
+Gdy liczba n jest parzysta, to liczby 7n^2 oraz 21n są parzyste, więc liczba 7n^2 + 21n
+jest parzysta jako suma dwóch liczb parzystych.
+Gdy liczba n jest nieparzysta, to liczby 7n^2 oraz 21n są nieparzyste jako iloczyny liczb
+nieparzystych i w konsekwencji liczba 7n^2 + 21n jest parzysta jako suma dwóch liczb
+nieparzystych.
+Zatem liczba 7n^2 + 21n jest podzielna przez 2 i przez 7. Liczby 2 i 7 są względnie
+pierwsze, więc liczba 7n^2 + 21n jest podzielna przez 2 ⋅ 7 = 14. To należało wykazać.`,levels:[{points:2,alts:["przeprowadzenie pełnego rozumowania, tj. • uzasadnienie, że liczba 7n^2 + 21n jest podzielna przez 7 i przez 2 LUB • rozpatrzenie przypadku, gdy n = 2k, tj. uzasadnienie, że liczba 7 ⋅ (2k)^2 + 21 ⋅ (2k) jest podzielna przez 14, oraz rozpatrzenie przypadku, gdy n = 2k + 1, tj. uzasadnienie, że liczb"]},{points:1,alts:["uzasadnienie, że liczba 7n^2 + 21n jest podzielna przez 7","uzasadnienie, że liczba 7n^2 + 21n jest podzielna przez 2","rozpatrzenie przypadku, gdy n = 2k, tj. uzasadnienie, że liczba 7 ⋅ (2k)^2 + 21 ⋅ (2k) jest podzielna przez 14","rozpatrzenie przypadku, gdy n = 2k + 1, tj. uzasadnienie, że liczba 7 ⋅ (2k + 1)^2 + 21 ⋅ (2k + 1) jest podzielna przez 14."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MMAP-P0-100-2605-n12-2":{max:2,levels:[{points:2,alts:["poprawne uzupełnienie dwóch zdań."]},{points:1,alts:["poprawne uzupełnienie jednego zdania."]},{points:0,alts:["brak spełnienia powyższych kryteriów."]}]},"MMAP-R0-100-2405-n1":{max:2,solution:`Z warunków zadania T(10) = 65, więc 65 = (80 − 20) ⋅ k^(−10) + 20 i stąd
+45 3
+k^(−10) = = . Zatem
+60 4
+−10 1,5
+T(15) = (80 − 20) ⋅ k^(−15) + 20 = 60 ⋅ (k ) + 20 =
+= 60 ⋅ ( (3 1,5/()))/4 + 20 = 60 ⋅ 3/4 ⋅ √3/2 + 20 = 45√3/2 + 20 ≈ 59
+Temperatura kawy po następnych pięciu minutach była równa 59 °C.`,levels:[{points:2,alts:["poprawna metoda obliczenia temperatury kawy po 15 minutach oraz poprawny wynik zaokrąglony do jedności: 59 °C. 45"]},{points:1,alts:["obliczenie k^(−10) : . 60"]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MMAP-R0-100-2405-n13-1":{max:2,solution:`Rozpatrzmy dowolny z rozważanych graniastosłupów. Oznaczmy jego wysokość przez H.
+Korzystamy ze wzoru na objętość graniastosłupa oraz wzoru na pole trójkąta
+równobocznego i otrzymujemy:
+a^2
+3456 = √3/4 ⋅ H
+(H= 4608√3/2)/(a)
+Stąd oraz ze wzoru na pole powierzchni całkowitej graniastosłupa dostajemy
+a^2
+P = 2 ⋅ √3/4 + 3aH
+a^2 √3
+P =
+(+3a⋅ 4608√3/2)/(a)
+2
+a^2
+P(a) = √3/2 + 13824√3/(a)`,levels:[{points:2,alts:["przeprowadzenie pełnego rozumowania."]},{points:1,alts:["wyznaczenie wysokości H graniastosłupa w zależności od długości krawędzi podstawy, np. (H= 13824/2√ .)/(a) 3"]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MMAP-R0-100-2605-n1":{max:2,solution:`Stosujemy wzór na symbol Newtona i otrzymujemy
+(n − 1)!n(n + 1)(n + 2) n(n + 1)(n + 2)
+( (n+2)/(n−1) ) = =
+3!(n − 1)! 6
+dla każdej liczby naturalnej n ≥ 1.
+Obliczamy granicę ciągu
+1
+Rozporządzenie Ministra Edukacji z dnia 28 czerwca 2024 r. zmieniające rozporządzenie w sprawie podstawy
+programowej kształcenia ogólnego dla liceum ogólnokształcącego, technikum oraz branżowej szkoły II stopnia
+(Dz.U. z 2024 r. poz. 1019).
+n(n + 1)(n + 2) 3 2
+( ((n+2)/()))/(n−1) n^3 ⋅ (1 + + )
+6 n^2
+lim = lim = lim (n)/4 =
+n→+∞ 1 n→+∞ 1 n→+∞ 1 7
+n^3 − 4n + 7 n^3 − 4n + 7 6n^3 ⋅ ( − + )
+2 2 2 n^2 n^3
+3
+1 + + 2/2
+1
+n n
+= lim =
+n→+∞ 1 3
+6 ⋅ ( −
+(4/2 +)/(n) (7/3 ))/(n)
+2`,levels:[{points:2,alts:["zastosowanie poprawnej metody i poprawny wynik: (1/3 .)/((n−1)!n(n+1)(n+2))"]},{points:1,alts:["zapisanie wyrażenia ( (n+2)/(n−1) ) w postaci lub w postaci [n + 2 − (n − 1)]! (n − 1)! (n(n+1)(n+2))/6 ."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MMAP-R0-100-2605-n3":{max:3,solution:`Sposób I (suma sześcianów)
+Z założenia x > 0 oraz y > 0, więc x^2 y^2 > 0. Mnożymy obie strony nierówności
+1 1 x y
++ ≤ + przez x^2 y^2 i otrzymujemy
+x y
+y^2 x^2
+xy^2 + yx^2 ≤ x^3 + y^3
+Stosujemy wzór na sumę sześcianów oraz kwadrat różnicy i dostajemy:
+xy(x + y) ≤ (x + y)(x^2 − xy + y^2 )
+0 ≤ (x + y)(x^2 − 2xy + y^2 )
+0 ≤ (x + y)(x − y)^2
+Ponieważ (x + y) jest dodatnie jako suma dwóch liczb dodatnich x oraz y, a ponadto
+(x − y)^2 jest nieujemne jako kwadrat liczby rzeczywistej (x − y), więc (x + y)(x − y)^2
+jest nieujemne jako iloczyn liczby dodatniej i nieujemnej. Zatem nierówność
+0 ≤ (x + y)(x − y)^2 jest prawdziwa dla każdej liczby dodatniej x i dla każdej liczby
+dodatniej y. To oznacza, że dla każdej liczby dodatniej x i każdej liczby dodatniej y
+nierówność 1/(x) + 1/(y) ≤ jest również prawdziwa.
+((x)/2 +)/(y) ((y)/2)/(x)
+To należało wykazać.`,levels:[{points:3,alts:["poprawne przekształcenia i przeprowadzenie pełnego rozumowania, tj.: 1 1 x y • przekształcenie nierówności + ≤ + do postaci (x − y)^2 ≥ 0 (lub do x y y^2 x^2 postaci ((x−y))/2 ≥ 0) i zapisanie, że kwadrat każdej liczby rzeczywistej jest x y^2 nieujemny","1 1 x y • przekształcenie nierówności + ≤ + do postaci (x + y)(x − y)^2 ≥ 0 x y y^2 x^2 (lub do postaci ((x+y)(x−y))/2 ≥ 0) oraz uzasadnienie, że dla liczb dodatnich x y^2 (x + y)(x − y)^2 x, y nierówność (x + y)(x − y)^2 ≥ 0 (lub nierówność ≥ 0) x^2 y^2 jest prawdziwa","• obliczenie miejsca zerowego pochodnej funkcji f oraz uzasadnienie, że funkcja f osiąga wartość najmniejszą dla x = y i obliczenie f(y). 1 1 x y"]},{points:2,alts:["przekształcenie nierówności + ≤ + do postaci x^2 − 2xy + y^2 ≥ 0 (lub x y y^2 x^2 x^2 do postaci (−2xy+y)/2 ≥ 0) x y^2","1 1 x y przekształcenie nierówności + ≤ + do postaci (x + y)(x − y)^2 ≥ 0 (lub x y y^2 x^2 do postaci ((x+y)(x−y))/2 ≥ 0), x y^2","obliczenie miejsca zerowego pochodnej funkcji f: x = y."]},{points:1,alts:["przekształcenie nierówności do postaci W(x,y) ≥ 0 (lub do postaci (W(x,y))/2 ≥ 0), gdzie W jest wielomianem zmiennych x oraz y, np.: x y^2 x^3 + y^3 − xy^2 − x^2 y x^3 + y^3 − xy^2 − x^2 y ≥ 0, x^3 + y^3 − xy(x + y) ≥ 0, ≥ 0 x^2 y^2","(x + y)(x^2 ) przekształcenie nierówności do postaci ≥ (x+y)/(xy) , 2 ((−xy+y)/2)/(y) x","rozważenie funkcji f(x) = zmiennej dodatniej x z parametrem ((x)/2 +)/(y) ((y)/2 − 1/(x) − 1/(y))/(x) 1 2y 1 ′ y > 0 oraz wyznaczenie pochodnej tej funkcji, np. f (x) = − + . y^2 x^3 x^2"]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MPOP-P1-P2-2305-nA1-12-1":{max:1,answer:["Fragment A: Dziady cz. III"],levels:[{points:1,alts:["poprawne podanie tytułu utworu, z którego pochodzi fragment A i tytułu utworu, z którego pochodzi fragment B."]},{points:0,alts:["odpowiedź niepoprawna lub niepełna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2605-nA1-11-1":{max:1,answer:["Rzecki / Ignacy Rzecki / I. Rzecki"],levels:[{points:1,alts:["poprawne podanie nazwiska bohatera Lalki."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2605-nA1-12-2":{max:1,answer:["Przykład Nazwa środka wyrazu artystycznego • przenośnia/metafora • ożywienie/animizacja Dusza [...] łka • uosobienie/personifikacja • antropomorfizacja • wyraz dźwiękonaśladowczy / onomatopeja • epitet Zapomniane [...] bogi • archaizm"],levels:[{points:1,alts:["poprawne uzupełnienie dwóch wierszy tabeli."]},{points:0,alts:["odpowiedź niepoprawna lub niepełna albo brak odpowiedzi."]}]},"MJAP-P0-100-2408-n5":{max:7,levels:[{points:1,alts:["poprawna odpowiedź."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi. cej arkuszy znajdziesz na stronie: arkusze.pl ę Wi"]}]},"MMAP-P0-100-2506-n5":{max:3,solution:`Ponieważ liczba całkowita a przy dzieleniu przez 5 daje resztę 1, natomiast liczba
+całkowita b przy dzieleniu przez 5 daje resztę 4, więc liczby a i b możemy zapisać
+w postaci: a = 5k + 1, gdzie k ∈ Z, oraz b = 5l + 4, gdzie l ∈ Z.
+Wtedy
+cej arkuszy znajdziesz na stronie: arkusze.pla^2 − b^2 = (5k + 1)^2 − (5l + 4)^2 = 25k^2 + 10k + 1 − 25l^2 − 40l − 16 =
+ę
+Wi
+= 25k^2 + 10k − 25l^2 − 40l − 15 = 5 ⋅ (5k^2 + 2k − 5l^2 − 8l − 3)
+Liczba 5k^2 + 2k − 5l^2 − 8l − 3 jest całkowita, co oznacza, że liczba a^2 − b^2 jest
+podzielna przez 5.
+To należało wykazać.`},"MMAP-P0-100-2508-n5":{max:2,solution:`Korzystamy z własności działań na potęgach i otrzymujemy:
+8^50 − 2^145 = (2^3 )^50 − 2^145 = 2^150 − 2^145
+Wyłączamy wspólny czynnik przed nawias:
+2^150 − 2^145 = 2^145 ⋅ (2^5 − 1) = 2^145 ⋅ 31
+Liczba 2^145 jest liczbą całkowitą, zatem liczba 8^50 − 2^145 jest podzielna przez 31.`,levels:[{points:2,alts:["poprawne przekształcenia i przeprowadzenie pełnego rozumowania. cej arkuszy znajdziesz na stronie: arkusze.pl ę 1 pkt – przekształcenie wyrażenia 8^50 − 2^145 do postaci 2^150 − 2^145 . Wi"]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MMAP-P0-100-2508-n12-1":{max:2,levels:[{points:2,alts:["poprawne uzupełnienie dwóch zdań."]},{points:1,alts:["poprawne uzupełnienie jednego zdania."]},{points:0,alts:["brak spełnienia powyższych kryteriów. cej arkuszy znajdziesz na stronie: arkusze.pl ę Rozwiązanie Wi 1. Miejscem zerowym funkcji f jest liczba 1. 2. Wartość wyrażenia f(−2) + 3 ⋅ f(2) jest równa 0."]}]},"MMAP-P0-100-2603-n5":{max:2,solution:`Korzystamy z własności działań na potęgach oraz ze wzoru na różnicę kwadratów
+i otrzymujemy:
+2501^4 − 2499^4 = (2501^2 )^2 − (2499^2 )^2 = (2501^2 − 2499^2 )(2501^2 + 2499^2 ) =
+= (2501 − 2499)(2501 + 2499)(2501^2 + 2499^2 ) =
+= 2 ⋅ 5000 ⋅ (2501^2 + 2499^2 ) = 10000 ⋅ (2501^2 + 2499^2 )
+Liczba 2501^2 + 2499^2 jest liczbą całkowitą, zatem liczba 2501^4 − 2499^4 jest podzielna
+przez 10000.`},"MMAP-P0-100-2603-n11-3":{max:2,levels:[{points:2,alts:["poprawne uzupełnienie dwóch zdań."]},{points:1,alts:["poprawne uzupełnienie jednego zdania."]},{points:0,alts:["brak spełnienia powyższych kryteriów."]}]},"MMAP-P0-100-2606-n5":{max:2,solution:`Korzystamy z własności działań na potęgach i otrzymujemy:
+n n+1 n+2 n n n
+7 + 7 + 7 = 7 + 7 ⋅ 7 + 7 ⋅ 7^2
+Wyłączamy wspólny czynnik przed nawias i otrzymujemy:
+n n n n n n
+7 + 7 ⋅ 7 + 7 ⋅ 7^2 = 7 ⋅ (1 + 7 + 7^2 ) = 7 ⋅ 57 = 19 ⋅ 3 ⋅ 7
+n
+Liczba 3 ⋅ 7 jest liczbą całkowitą dla każdej liczby całkowitej n ≥ 0, zatem liczba
+n n+1 n+2
+7 + 7 + 7 jest podzielna przez 19 dla każdej liczby całkowitej n ≥ 0.`,levels:[{points:2,alts:["poprawne przekształcenia i przeprowadzenie pełnego rozumowania. n n+1 n+2 n"]},{points:1,alts:["przekształcenie wyrażenia 7 + 7 + 7 do postaci 7 ⋅ (1 + 7 + 7^2 ). cej arkuszy znajdziesz na stronie: arkusze.pl ę Wi 0 pkt – rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MMAP-P0-100-2606-n12-2":{max:2,levels:[{points:2,alts:["poprawne uzupełnienie dwóch zdań."]},{points:1,alts:["poprawne uzupełnienie jednego zdania."]},{points:0,alts:["brak spełnienia powyższych kryteriów."]}]},"MMAP-P0-100-2606-n20":{max:2,solution:`Niech |∡CAB| = α oraz |∡ABE| = β (zobacz rysunek). Wtedy tezę możemy zapisać
+w postaci α = 2β.
+C
+cej arkuszy znajdziesz na stronie: arkusze.pl
+ę
+Wi
+E
+α
+β
+A D B
+Z równości |DB| = |DE| wynika, że trójkąt DBE jest równoramienny. Stąd:
+|∡BED| = |∡DBE| = β
+Zatem z twierdzenia o sumie miar kątów wewnętrznych trójkąta wynika, że:
+|∡EDB| = 180° − 2β
+Trójkąt ADC jest prostokątny i punkt E jest środkiem jego przeciwprostokątnej (tzn. że
+punkt E jest środkiem okręgu opisanego na trójkącie ADC), więc:
+|AE| = |DE| = |CE|
+Stąd wynika, że trójkąt ADE jest równoramienny, zatem:
+|∡ADE| = |∡EAD| = α
+Kąty ADE i EDB są przyległe, więc:
+α = |∡ADE| = 180° − |∡EDB| = 180° − (180° − 2β) = 2β
+Zatem α = 2β. To kończy dowód.
+Uwaga.
+Równość |∡ADE| = 2β możemy też otrzymać, korzystając z twierdzenia o kącie
+zewnętrznym trójkąta.`,levels:[{points:2,alts:["przeprowadzenie pełnego rozumowania."]},{points:1,alts:["zapisanie, że |AE| = |DE|","zapisanie, że |∡EAD| = |∡ADE|","zapisanie, że |∡BED| = |∡DBE|","wyznaczenie zależności między miarami kątów ADE i ABE, np. |∡ADE| = 2 ⋅ |∡ABE|."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MMAP-P0-100-2608-n11":{max:3,levels:[{points:3,alts:["poprawne uzupełnienie trzech zdań."]},{points:2,alts:["poprawne uzupełnienie dwóch zdań."]},{points:1,alts:["poprawne uzupełnienie jednego zdania."]},{points:0,alts:["brak spełnienia powyższych kryteriów. cej arkuszy znajdziesz na stronie: arkusze.pl ę Wi Uwaga: Uzupełnienie zdania uznaje się za poprawne tylko wtedy, gdy zapisane krańce przedziału są poprawne i można jednoznacznie ustalić, czy przedział zapisany przez zdającego jest otwarty czy domknięty."]}]},"MMAP-R0-100-2406-n5":{max:3,solution:`Ponieważ a > 0 i b > 0, więc (2a + b)(a + 2b) > 0.
+Przekształcamy równoważnie nierówność 1/(2a+b) + 1/(a+2b) ≥ 4/3 i otrzymujemy:
+1/(+b) + 1/(+2b) ≥ 4/3
+2a a
+(3(a+2b))/(3(2a) + (3(2a+b))/(+2b)(2a+b)) − (4(a+2b)(2a+b))/(3(a+2b)(2a+b)) ≥ 0
++ b)(a + 2b) 3(a
+(3a+6b+6a+3b−8a)/(3(2a) (−20ab−8b)/(+b)(a+2b)) ≥ 0
+(9a+9b−8a)/(3(2a) (−20ab−8b)/(+b)(a+2b)) ≥ 0
+9a + 9b − 8a^2 − 20ab − 8b^2 ≥ 0
+Korzystamy z założenia i otrzymujemy dalej
+9a + 9(1 − a) − 8a^2 − 20a(1 − a) − 8(1 − a)^2 ≥ 0
+4a^2 − 4a + 1 ≥ 0
+(2a − 1)^2 ≥ 0
+Kwadrat każdej liczby rzeczywistej jest liczbą nieujemną, więc nierówność (2a − 1)^2 ≥ 0
+jest prawdziwa dla każdej liczby rzeczywistej a. To oznacza, że nierówność
+1/(2a+b) + 1/(a+2b) ≥ 4/3 jest prawdziwa dla każdej liczby rzeczywistej dodatniej a i dla każdej
+liczby rzeczywistej dodatniej b takich, że a + b = 1.`,levels:[{points:3,alts:["przeprowadzenie pełnego rozumowania."]},{points:2,alts:["wykorzystanie założenia i przekształcenie nierówności do (1/(2a+b) + 1/(a+2b) ≥ 4/3)/2 postaci 4a^2 − 4a + 1 ≥ 0, 4b^2 − 4b + 1 ≥ 0 albo a − 2ab + b^2 ≥ 0","zapisanie nierówności między odpowiednimi średnimi liczb 1/(2a+b) oraz 1/(a+2b) (lub między odpowiednimi średnimi liczb 2a + b oraz a + 2b) i przekształcenie tej nierówności do postaci, z której można bezpośrednio wnioskować o prawdziwości 2 tezy, np. 3/2 ≥ . 1/(2a+b) + 1/(a+2b)"]},{points:1,alts:["zapisanie nierówności w postaci równoważnej jako nierówności wymiernej 3(a+2b)+3(2a+b)−4(a+2b)(2a+b) (P(a,b))/(Q(a,b)) ≥ 0, np. ≥ 0 3(2a+b)(a+2b)","zapisanie nierówności w postaci równoważnej jako nierówności wielomianowej, np. 3(1 + b) + 3(a + 1) ≥ 4(a + 1)(1 + b)","1 cej arkuszy znajdziesz na stronie: arkusze.pl– zapisanie nierówności między średnią harmoniczną a arytmetyczną liczb ę Wi (2a+b)/(a+2b),np.) oraz (lub między odpowiednimi średnimi liczb 2a + b oraz (1/(a+2b))/1 1 + 2a+b a+2b 2 2 ≥ , (2a+b+a+2b)/2 ≥ , 2 + 1/(2a+b) + 1/(a+2b) (1/1)/(2a+b) (1/1)/(a+2","wykorzystanie założenia i zapisanie nierówności w postaci równoważnej jako nierówności wymiernej z jedną niewiadomą, np. 1/(2a+(1−a)) + 1/(a+2(1−a)) ≥ 4/3 ."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MMAP-R0-100-2606-n4":{max:3,solution:`Przekształcamy nierówność równoważnie i otrzymujemy:
+xy + x + y ≤ x^2 + y^2 + 1
+2xy + 2x + 2y ≤ 2x^2 + 2y^2 + 2
+0 ≤ x^2 − 2xy + y^2 + x^2 − 2x + 1 + y^2 − 2y + 1
+0 ≤ (x − y)^2 + (x − 1)^2 + (y − 1)^2
+Wszystkie składniki sumy (x − y)^2 + (x − 1)^2 + (y − 1)^2 są nieujemne jako kwadraty
+liczb rzeczywistych, więc nierówność 0 ≤ (x − y)^2 + (x − 1)^2 + (y − 1)^2 jest prawdziwa
+dla każdej liczby rzeczywistej x i dla każdej liczby rzeczywistej y. Zatem nierówność
+xy + x + y ≤ x^2 + y^2 + 1 jest również prawdziwa dla każdej liczby rzeczywistej x i dla
+każdej liczby rzeczywistej y.
+To należało wykazać.`,levels:[{points:3,alts:["poprawne przekształcenia i przeprowadzenie pełnego rozumowania."]},{points:2,alts:["przekształcenie nierówności do postaci, z której można bezpośrednio wnioskować o prawdziwości nierówności, np. 0 ≤ (x − y)^2 + (x − 1)^2 + (y − 1)^2 (dla sposobu I)","przekształcenie nierówności do postaci uporządkowanej nierówności kwadratowej ze względu na niewiadomą x (lub niewiadomą y) oraz wyznaczenie i przeprowadzenie analizy znaku wyróżnika odpowiedniego trójmianu kwadratowego, np. poprzez zapisanie wyróżnika w postaci, z której można bezpośrednio wnioskow","przekształcenie nierówności do postaci 0 ≤ (x − 1)^2 − (x − 1)(y − 1) + (y − 1)^2 (dla sposobu III)."]},{points:1,alts:["pomnożenie obu stron nierówności przez 2 i przekształcenie nierówności do postaci, w której występuje co najmniej jeden z następujących kwadratów: (x − y)^2 lub (x − 1)^2 , lub (y − 1)^2 , np. (x − y)^2 + x^2 + y^2 − 2x − 2y + 2 ≥ 0 (dla sposobu I)","przekształcenie nierówności do postaci uporządkowanej nierówności kwadratowej ze cej arkuszy znajdziesz na stronie: arkusze.plwzględu na niewiadomą x (lub niewiadomą y) oraz wyznaczenie wyróżnika ę odpowiedniego trójmianu kwadratowego, np. 0 ≤ x^2 − (y + 1)x + (y^2 − y + 1) Wi oraz Δ = −3y^2 + 6y − ","przekształcenie nierówności do postaci 0 ≤ [(x − 1) − (y − 1)]^2 + (x − 1)(y − 1) (dla sposobu III)."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MMAP-R0-100-2606-n5":{max:3,solution:`Ponieważ trójkąt ABC jest równoramienny i CD jest osią symetrii tego trójkąta, więc
+|∡KAC| = |∡KBC| = |∡KBL|.
+Ponieważ |∡KDB| = 90° oraz |∡BLK| = 90°, więc na czworokącie DBLK można opisać
+okrąg. W tym okręgu kąty wpisane KDL i KBL są oparte na tym samym łuku, więc mają
+równe miary. Zatem |∡KAC| = |∡KBL| = |∡KDL|.
+To należało wykazać.`,levels:[{points:3,alts:["poprawne przekształcenia i przeprowadzenie pełnego rozumowania.","poprawne przekształcenia i przeprowadzenie pełnego rozumowania."]},{points:2,alts:["zapisanie, że |∡KAC| = |∡KBC| oraz zapisanie wraz z uzasadnieniem, że na czworokącie DBLK można opisać okrąg","zapisanie wraz z uzasadnieniem, że na czworokącie DBLK można opisać okrąg oraz zapisanie wraz z uzasadnieniem, że |∡KBL| = |∡KDL|.","zapisanie wraz z uzasadnieniem, że na czworokącie MDLC można opisać okrąg oraz zapisanie, że |∡CML| = |∡CDL|","zapisanie wraz z uzasadnieniem, że na czworokącie MAKC można opisać okrąg oraz zapisanie, że |∡CMK| = |∡CAK|","zapisanie wraz z uzasadnieniem, że na czworokącie MDLC można opisać okrąg oraz zapisanie wraz z uzasadnieniem, że na czworokącie MAKC można opisać okrąg."]},{points:1,alts:["zapisanie, że |∡KAC| = |∡KBC|","zapisanie wraz z uzasadnieniem, że na czworokącie DBLK można opisać okrąg. cej arkuszy znajdziesz na stronie: arkusze.pl0 pkt – rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania. ę Wi","zapisanie wraz z uzasadnieniem, że na czworokącie MDLC można opisać okrąg","zapisanie wraz z uzasadnieniem, że na czworokącie MAKC można opisać okrąg."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MPOP-P1-P2-2308-nA1-3":{max:2,answer:["Zagadnienia Kolejność Przybliżenie roli współczesnej nauki w analizowaniu przebiegu procesu 3 myślenia. Zaprezentowanie powszechnego poglądu na temat przebiegu procesu 1 myślenia. Podkreślenie znaczenia symulacji dla zrozumienia wypowiedzi 4 sformułowanych w języku naturalnym. Przedstawienie dwóch koncepcji wyjaśniających rolę języka ojczystego 2 w procesie myślenia."],levels:[{points:2,alts:["poprawne uprządkowanie wszystkich zagadnień."]},{points:1,alts:["poprawne określenie kolejności występowania w tekście dwóch albo trzech zagadnień."]},{points:0,alts:["poprawne określenie kolejności występowania w tekście jednego zagadnienia, odpowiedź niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2408-nA1-4":{max:1,answer:["Litera oznaczająca wybrany wniosek: A"],levels:[{points:1,alts:["wybranie wniosku A i poprawne wyjaśnienie, na czym polega zafałszowanie informacji."]},{points:0,alts:["odpowiedź niepoprawna lub niepełna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2408-nA1-15-1":{max:1,answer:["Lalka"],levels:[{points:1,alts:["poprawna odpowiedź."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2506-nA1-4":{max:2,levels:[{points:2,alts:["dwie poprawne odpowiedzi."]},{points:1,alts:["jedna poprawna odpowiedź."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi. cej arkuszy znajdziesz na stronie: arkusze.pl ę Wi Rozwiązanie CD"]}]},"MPOP-P1-P2-2506-nA1-10-1":{max:1,answer:["pozytywizm"],levels:[{points:1,alts:["poprawne podanie nazwy epoki literackiej."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2506-nA1-15-2":{max:1,levels:[{points:1,alts:["poprawne wypisanie z przytoczonego fragmentu Podróży z Herodotem dwóch sformułowań o charakterze wartościującym, wyrażających autoocenę."]},{points:0,alts:["odpowiedź niepoprawna lub niepełna albo brak odpowiedzi. cej arkuszy znajdziesz na stronie: arkusze.pl ę Wi Przykładowe odpowiedzi • spotkanie fascynujące • wielką lekcją pokory • konieczność wielkiej pracy nad sobą • wróciłem z tej podróży zawstydzony swoją niewiedzą/nieoczytaniem/ignorancją • były"]}]},"MPOP-P1-P2-2508-nA1-8-2":{max:1,answer:["• Polko • Czy wzrok twój... • Czy wzrok twój ognia pełen, nim zgasnął w mogile, / Tam wiecznie lecąc jasne powypalał ślady?"],levels:[{points:1,alts:["poprawne wypisanie przykładu apostrofy z fragmentu Grobu Potockiej."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2606-nA1-4":{max:1,answer:["W akapicie 5. przedstawiono przyczynę (przyczynę / skutek) niskiej aktywności sportowej Polaków według deklaracji większości z nich. Słowa Włodzimierza Kocemby zacytowane w tym akapicie podważają (podważają / potwierdzają) wiarygodność deklaracji Polaków, o której mowa w zdaniu poprzedzającym cytat."],levels:[{points:1,alts:["poprawne uzupełnienie luki w każdym ze zdań."]},{points:0,alts:["odpowiedź niepoprawna lub niepełna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2606-nA1-10":{max:1,answer:["Bohater, który wypowiada się w przytoczonym fragmencie Romantyczności Adama Mickiewicza, reprezentuje światopogląd typowy dla (oświecenia / romantyzmu) oświecenia, będący wyrazem przekonania o wartości (zmysłowego/ pozazmysłowego) zmysłowego poznania świata."],levels:[{points:1,alts:["poprawne uzupełnienie dwóch luk w zdaniu."]},{points:0,alts:["odpowiedź niepoprawna lub niepełna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2606-nA1-15":{max:2,levels:[{points:2,alts:["trafne wyjaśnienie, jak zmieniły się poglądy duchownego w odniesieniu do fragmentu Dżumy ORAZ do całej powieści."]},{points:1,alts:["przedstawienie zmienionych poglądów duchownego w odniesieniu do fragmentu Dżumy ALBO przedstawienie poglądów duchownego przed doświadczeniem cierpienia dziecka w odniesieniu do całej powieści."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi. cej arkuszy znajdziesz na stronie: arkusze.pl ę Przykładowa odpowiedź oceniona na 2 pkt Wi W pierwszym kazaniu ojciec Paneloux traktuje dżumę jako karę za grzechy i wyraz gniewu Bożego w stosunku do mieszkańców Oranu, z którymi się nie utożsamia, tylko któ"]}]},"MPOP-P1-P2-2608-nA1-3":{max:1,levels:[{points:1,alts:["poprawne wyjaśnienie, jak przejawia się funkcja impresywna w ostatnim zdaniu tekstu 1., uwzględniające środek językowy potwierdzający tę funkcję."]},{points:0,alts:["odpowiedź niepoprawna lub niepełna albo brak odpowiedzi. cej arkuszy znajdziesz na stronie: arkusze.pl ę Wi Przykładowe odpowiedzi • Zastosowanie czasownika w trybie rozkazującym ma zachęcić odbiorcę do pozytywnej reakcji na tworzenie inteligentnych budynków. • Użycie czasownika w pierwszej osobie l"]}]},"MPOP-P1-P2-2608-nA1-4":{max:1,answer:["Akapit 2. tekstu Bartosza Słupczewskiego został rozpoczęty (spójnikiem / przysłówkiem) spójnikiem jednakże, co sygnalizuje, że w tym akapicie (wprowadzono inny aspekt zagadnienia / wzmocniono przedstawioną wcześniej argumentację) wprowadzono inny aspekt zagadnienia."],levels:[{points:1,alts:["poprawne uzupełnienie dwóch luk w zdaniu."]},{points:0,alts:["odpowiedź niepoprawna lub niepełna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2608-nA1-11-1":{max:1,answer:["Tytuł utworu: Lalka Nazwa epoki literackiej: pozytywizm"],levels:[{points:1,alts:["poprawne podanie tytułu utworu i nazwy epoki literackiej."]},{points:0,alts:["odpowiedź niespełniająca wymagań na 1 pkt albo brak odpowiedzi."]}]},"MPOP-P1-P2-2608-nA1-14":{max:1,answer:["Nagromadzenie w zacytowanym fragmencie wiersza Krzysztofa Kamila Baczyńskiego porównań oraz (epitetów / antytez) epitetów buduje w utworze nastrój grozy. Zastosowane we fragmencie utworu obrazowanie poetyckie jest nawiązaniem do („Księgi Hioba” / „Apokalipsy św. Jana”) „Apokalipsy św. Jana”, o czym świadczy wizyjny sposób opisu sytuacji lirycznej w wierszu."],levels:[{points:1,alts:["poprawne uzupełnienie luki w każdym ze zdań."]},{points:0,alts:["odpowiedź niespełniająca wymagań na 1 pkt albo brak odpowiedzi."]}]},"ZBIOR-MMAP-P0-n1":{max:2,solution:`Oznaczmy trzy kolejne liczby jako n − 1, n, n + 1, gdzie n ∈ Z.
+Wówczas ich suma to
+(n − 1) + n + (n + 1) = 3n
+Ponieważ n jest liczbą całkowitą, to liczba 3n jest podzielna przez 3.`,levels:[{points:2,alts:["przeprowadzenie pełnego dowodu."]},{points:1,alts:["zapisanie sumy trzech kolejnych liczba jako 3n lub 3(n + 1)."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"ZBIOR-MMAP-R0-n4":{max:2,solution:`Rozpatrujemy liczby postaci
+a = 11111⏟ ...111
+n
+Załóżmy, że n nie jest liczbą pierwszą. Istnieją wtedy takie liczby naturalne k, l, że
+n = k · l.
+Niech b oznacza liczbę całkowitą zapisaną za pomocą k jedynek. Oznacza to, że
+k−1 k−2
+b = 10 + 10 +...+10^2 + 10 + 1.
+W zapisie liczby a widzimy l grup, każda złożona jest z k jedynek.
+a = 11⏟ ...111⏟ ...1...11⏟ ...1
+⏟ k k k
+l
+a = bb⏟ ...b
+l
+Zatem
+k 2k k(l−1) k 2k k(l−1)
+a = b + 10 · b + 10 · b + ...+ 10 · b = b(1 + 10 + 10 + ...+ 10 )
+Oznacza to, że liczba a ma co najmniej dwa naturalne dzielniki większe od 1, zatem jest
+złożona. Dochodzimy więc do sprzeczności, co pokazuje, że niemożliwa jest sytuacja, gdy
+liczba pierwsza a posiada w swoim zapisie n jedynek i n nie jest liczbą pierwszą.
+Zbiór zadań z matematyki. Zasady oceniania
+Komentarz
+Zauważmy, że z tego, że n jest liczbą pierwszą, wcale nie musi wynikać, że a będzie
+pierwsza.
+Liczba 11 111 = 41 · 271 została zapisana za pomocą pięciu jedynek, a jest, jak widać,
+liczbą złożoną. Podobnie 1 111 111 = 239 · 4 649.`,levels:[{points:2,alts:["uzasadnienie, że jeśli liczba a jest liczbą pierwszą, to n jest liczbą pierwszą."]},{points:1,alts:["zapisanie założenia, że n nie jest liczbą pierwszą oraz n = k · l."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"ZBIOR-MMAP-R0-n12":{max:2,solution:`Musimy wykazać prawdziwość dwóch nierówności. Zaczynając od lewej strony, mamy
+2(√n + 2 − √n + 1) = (2(√n+2−√n+1)⋅(√n+2+√n+1))/((√n+2+√n+1)) =
+= (2[(n+2)−(n+1)])/((√n+2+√n+1)) = 2/((√n+2+√n+1))
+Zastępując w mianowniku wyrażenie √n + 2 przez √n + 1, zwiększymy cały ułamek,
+zatem
+2/((√n+2+√n+1)) < 2/((√n+1+√n+1)) = 2/(2√n+1) = 1/(√n+1)
+Postępując w analogiczny sposób z prawą nierównością, będziemy mieli
+2(√n + 1 − √n) = (2(√n+1−√n)⋅(√n+1+√n))/((√n+1+√n)) = (2[(n+1)−n])/(√n+1+√n) = 2/(√n+1+√n)
+Jeśli zwiększymy mianownik, zastępując √n wyrażeniem √n + 1, wartość całego ułamka
+będzie mniejsza:
+2/(√n+1+√n) > 2/(√n+1+√n+1) = 2/(2√n+1) = 1/(√n+1)`,levels:[{points:2,alts:["przeprowadzenie rozumowania prowadzącego do uzasadnienia dwóch nierówności."]},{points:1,alts:["przeprowadzenie rozumowania prowadzącego do uzasadnienia jednej z nierówności."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"ZBIOR-MMAP-R0-n27":{max:6,solution:`Oznaczmy przez x długość jednego z boków trójkąta. Wówczas pozostałe boki mają
+długość 2x oraz 3R − 3x.
+Korzystając ze wzoru na pole trójkąta P = (abc)/(4R) , otrzymujemy
+P(x) = (x⋅2x⋅(3R−3x))/(4R)
+Zbiór zadań z matematyki. Zasady oceniania
+a po uporządkowaniu
+3 3
+P(x) = x^2 − x^3
+2 2R
+Wyznaczamy dziedzinę funkcji. Z nierówności trójkąta mamy:
+x < 2x + (3R − 3x) 2x < x + (3R − 3x) 3R − 3x < x + 2x
+x < 3/2 R x < 3/4 R x > 1/2 R
+Dziedziną funkcji P jest zbiór (^1 R,^3 R).
+2 4
+Szukamy maksimum funkcji P. W tym celu wyznaczamy pochodną:
+3 3 9
+′
+P (x) = ⋅ 2x − ⋅ 3x^2 = 3x − x^2
+2 2R 2R
+Obliczamy miejsca zerowe funkcji pochodnej:
+′
+P (x) = 0
+9
+3x − x^2 = 0
+2R
+x = 0 ∉ ( 1/2 R, 3/4 R) lub x = 2/3 R ∈ ( 1/2 R, 3/4 R)
+Badamy znak funkcji pochodnej:
+9
+3x − x^2 > 0
+2R
+3x(1 − 3/(2R) x) > 0
+Pochodna funkcji P jest dodatnia w przedziale (^1 R,^2 R), czyli funkcja jest rosnąca
+2 3 (P)/2
+w przedziale (^1 R,^2 R]. Pochodna funkcji P jest ujemna w przedziale ( R,^3 R), czyli
+2 3 3
+funkcja P jest malejąca w przedziale [^2 R,^3 R). To oznacza, że w punkcie (4/(x0=) 2)/3 R
+3 4
+funkcja osiąga wartość największą.
+Obliczamy wartość funkcji P dla x0 =^2 R:
+3
+2 3
+3 2 3 2 4 2
+(2/(P())/3 R) = ⋅ ( R) − (2/(⋅())/3 R) = R^2 − R^2 = R^2
+2 3 2R 3 9 9
+Materiał dodatkowy dla nauczycieli i uczniów szkół ponadpodstawowych`,levels:[{points:6,alts:["obliczenie największej wartości pola trójkąta: P( R) = R^2 . 3 9"]},{points:5,alts:["zbadanie przebiegu zmienności funkcji i wyznaczenie argumentu x0, dla którego funkcja pola osiąga wartość największą: x0 =^2 R. 3"]},{points:4,alts:["obliczenie miejsca zerowego funkcji pochodnej: x =^2 R. 3 9 ′"]},{points:3,alts:["wyznaczenie pochodnej funkcji pola: P (x) = 3x − x^2 . 2R"]},{points:2,alts:["wyznaczenie dziedziny funkcji P: DP = (^1 R,^3 R). 2 4"]},{points:1,alts:["wyznaczenie funkcji pola w zależności od długości jednego boku: 3 3 P(x) = x^2 − x^3 . 2 2R"]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"INF-MMAP-P0-n7":{max:2,solution:`Korzystając z własności działań na potęgach, otrzymujemy
+3^45 + 9^22 + 27^14 = 3^45 + (3^2 )^22 + (3^314 ) = 3^45 + 3^44 + 3^42
+Wyłączamy wspólny czynnik przed nawias
+3^45 + 3^44 + 3^42 = 3^42 (3^3 + 3^2 + 1) = 3^42 ⋅ 37
+Liczba 3^42 jest liczbą całkowitą, zatem liczba 3^45 + 9^22 + 27^14 jest podzielna przez 37.
+20 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`,levels:[{points:2,alts:["przekształcenie wyrażenia 3^45 + 9^22 + 27^14 do postaci 3^42 ⋅ 37."]},{points:1,alts:["przekształcenie wyrażenia 3^45 + 9^22 + 27^14 do postaci 3^45 + 3^44 + 3^42 ."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"INF-MMAP-P0-n27-1":{max:1,solution:`[−5,−1) ∪ (7,8]
+Przykładowe zadania z rozwiązaniami 45`,levels:[{points:1,alts:["rozwiązanie poprawne."]},{points:0,alts:["rozwiązanie niepoprawne lub niepełne albo brak rozwiązania."]}]},"INF-MMAP-P0-n27-3":{max:2,levels:[{points:2,alts:["poprawnie uzupełnione dwie luki."]},{points:1,alts:["poprawnie uzupełniona jedna luka."]},{points:0,alts:["brak spełnienia powyższych kryteriów. Pełne rozwiązanie 6 1. Największa wartość funkcji f jest równa ......... . 0 2. Najmniejsza wartość funkcji f w przedziale [6,8] jest równa ......... ."]}]},"INF-MMAP-P0-n28":{max:4,levels:[{points:4,alts:["poprawnie uzupełnione cztery luki."]},{points:3,alts:["poprawnie uzupełnione trzy luki."]},{points:2,alts:["poprawnie uzupełnione dwie luki."]},{points:1,alts:["poprawnie uzupełniona jedna luka."]},{points:0,alts:["brak spełnienia powyższych kryteriów. Pełne rozwiązanie [−8,6) 1. Dziedziną funkcji f jest przedział ............... . [−4,4] 2. Zbiorem wartości funkcji f jest przedział ............... . 3. Zbiorem wszystkich argumentów, dla których funkcja f przyjmuje wartości [−4,6) nieujemne, jest przedział ..."]}]},"INF-MMAP-P0-n48":{max:2,solution:`Sposób 1.
+Zauważmy, że:
+• trójkąt ACB jest równoramienny, gdzie: |AC| = |CB| (na mocy twierdzenia
+o odcinkach stycznych).
+• trójkąt ASD jest równoramienny, gdzie: |SD| = |SA| (odcinki SD i SA są
+promieniami okręgu).
+• |∡SAC| = 90° (promień poprowadzony do punktu styczności jest prostopadły do
+stycznej)
+• |∡BAD| = 90° (kąt BAD jest kątem wpisanym w okrąg, opartym na średnicy BD).
+Oznaczmy: |∡BAC| = β.
+Wtedy |∡SAB| = |∡SAC| − |∡BAC| = 90° − β.
+Stąd |∡SAD| = |∡BAD| − |∡SAB| = 90° − (90° − β) = β.
+Ponieważ trójkąty ACB oraz ASD są równoramienne, stąd wynika, że:
+|∡CBA| = |∡BAC| = β oraz |∡ACB| = 180° − 2β
+l
+|∡SDA| = |∡DAS| = β oraz |∡ASD| = 180° − 2β
+B
+β
+Trójkąty ACB i są podobne na
+(ASD)/(kąt–kąt–kąt) 180° − 2β
+podstawie cechy
+S
+podobieństwa trójkątów.
+180° − 2β
+β
+D
+β β
+k A C
+96 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025
+Sposób 2.
+Zauważmy, że:
+• trójkąt ACB jest równoramienny, gdzie: |AC| = |CB| (na mocy twierdzenia
+o odcinkach stycznych).
+• trójkąt ASD jest równoramienny, gdzie: |SD| = |SA| (odcinki SD i SA są
+promieniami okręgu).
+• trójkąt ASB jest równoramienny, gdzie: |SA| = |SB| (odcinki SA i SB są
+promieniami okręgu).
+• |∡SAC| = 90° (promień poprowadzony do punktu styczności jest prostopadły do
+stycznej)
+Oznaczmy: |∡BAC| = β.
+Ponieważ trójkąt ACB jest równoramienny, więc
+|∡CBA| = |∡BAC| = β oraz |∡ACB| = 180° − 2β
+Wtedy |∡SAB| = |∡SAC| − |∡BAC| = 90° − β.
+Ponieważ trójkąt ASB jest równoramienny, więc |∡SBA| = 90° − β`,levels:[{points:2,alts:["poprawne przeprowadzenie pełnego dowodu podobieństwa trójkątów ACB i ASD."]},{points:1,alts:["zapisanie, że trójkąty ACB i ASD są równoramienne oraz wskazanie / zapisanie równości odpowiednich ramion."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"INF-MMAP-P0-n65-4":{max:2,solution:`Obliczymy, ile jest łącznie takich osób w firmie F, które zarabiają miesięcznie 5,5 tys. zł lub
+mniej:
+1 + 1 + 4 + 7 + 10 + 14 + 13 + 9 + 6 = 65
+Określimy, jaki procent wszystkich osób w firmie stanowią łącznie osoby zarabiające
+miesięcznie 5,5 tys. zł lub mniej:
+65/75 = 0,8(6) ≈ 87%
+Osoby zarabiające 5,5 tys. zł lub mniej stanowią 87% wszystkich pracowników firmy F.
+Przykładowe zadania z rozwiązaniami 137`,levels:[{points:2,alts:["poprawna metoda obliczenia jaki % wszystkich pracowników firmy F stanowią osoby zarabiające 5,5 tys. zł lub mniej oraz podanie wyniku 87%."]},{points:1,alts:["obliczenie liczby wszystkich pracowników firmy F zarabiających 5,5 tys. zł lub mniej."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"INF-MMAP-R0-n3":{max:3,solution:`1
+Przekształcamy wielomian W do postaci W(x) = (x^3 − 16x^2 + 67x − 24).
+8
+Stosujemy do wielomianu x^3 − 16x^2 + 67x − 24 twierdzenie o pierwiastkach całkowitych
+wielomianu o współczynnikach całkowitych.
+Na mocy tego twierdzenia wnosimy, że jeśli wielomian W ma pierwiastek całkowity, to
+należy on do zbioru {±1,±2,±3,±4,±6,±8,±12,±24}.
+Ponieważ dla x ≤ 0 mamy x^3 − 16x^2 + 67x − 24 < 0, więc wielomian W nie ma
+pierwiastków ujemnych. Na podstawie fragmentu wykresu funkcji W stwierdzamy, że jeden
+z pierwiastków całkowitych wielomianu może znajdować się w przedziale (7,+∞).
+Zatem pierwiastki całkowite wielomianu W mogą być jedynie wśród liczb 8, 12 oraz 24.
+Sprawdzamy, czy liczba 8 jest pierwiastkiem wielomianu W:
+1
+W(8) = ⋅ (8^3 − 16 ⋅ 8^2 + 67 ⋅ 8 − 24) = 0
+8
+Zatem wielomian W jest podzielny przez dwumian (x − 8).
+Dzielimy wielomian W przez dwumian (x − 8) i zapisujemy wielomian W w postaci
+iloczynu:
+1
+W(x) = ⋅ (x − 8)(x^2 − 8x + 3)
+8
+Pierwiastkami trójmianu x^2 − 8x + 3 są liczby: 4 − √13 oraz 4 + √13.
+Pierwiastkami wielomianu W są liczby: 4 − √13, 4 + √13 oraz 8.
+20 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025`,levels:[{points:3,alts:["obliczenie wszystkich pierwiastków wielomianu W."]},{points:2,alts:["sprawdzenie, że liczba 8 jest pierwiastkiem wielomianu W oraz podzielenie wielomianu W przez dwumian (x − 8)."]},{points:1,alts:["zastosowanie twierdzenia o pierwiastkach całkowitych do wielomianu x^3 − 16x^2 + 67x − 24 i określenie liczb całkowitych mogących być pierwiastkami wielomianu W."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"INF-MMAP-R0-n10":{max:6,solution:`Rozpatrzmy sieć dróg złożoną z odcinków AK, KL, LC, BL i DK (zobacz rysunek 1.).
+Rysunek 1.
+D C
+L
+K
+A B
+Prowadzimy prostą p równoległą do AD i przechodzącą przez K i zaznaczamy na niej
+punkt K’ taki, że |AK′| = |DK′|.
+Prowadzimy prostą równoległą do BC i przechodzącą przez L i zaznaczamy na niej
+punkt L’ taki, że |BL′| = |CL′| (zobacz rysunek 2.).
+Rysunek 2.
+D C
+p
+L
+K′
+L′
+K
+A B
+36 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
+Pokażemy, że sieć dróg z węzłami K i L można zastąpić siecią krótszą – z węzłami K’
+oraz L’.
+Niech D’ będzie punktem symetrycznym do punktu D względem prostej p. Wówczas
+punkty D’, K’ oraz A są współliniowe, więc
+′
+|DK| + |KA| = |D K| + |KA| ≥ |D′A| = |DK′| + |K′A|
+Podobnie pokazujemy, że |BL| + |LC| ≥ |BL′| + |L′C|. Ponadto odcinek K′L′ jest
+równoległy do prostej AB, więc |K′L′| ≤ |KL|. Zatem sieć dróg z węzłami K′ i L′ jest
+krótsza niż z węzłami K i L.
+Oznaczmy odległość punktu K′ od prostej AD przez x, natomiast punktu L′ od
+prostej BC – przez y. Długość d sieci z węzłami K′ i L′ jest równa
+d = 2√150^2 + x^2 + 2√150^2 + y^2 + 300 − x − y
+gdzie x ∈ [0,300), y ∈ [0,300) i x + y < 300.
+Zbadamy funkcję f(x) = 2√150^2 + x^2 − x określoną dla x ∈ [0,300).
+1 1 2x
+′
+f (x) = 2 ⋅ ⋅ ⋅ 2x − 1 = − 1
+2
+√150^2 + x^2 √150^2 + x^2
+′
+f (x) = 0
+= 1
+((2x)/2)/(√(150)
++ x^2 )
+4x^2 = x^2 + 150^2
+x = 50√3
+′
+f (x) > 0 ⟺ x ∈ (50√3,300)
+′
+f (x) < 0 ⟺ x ∈ [0,50√3)
+Funkcja f jest malejąca w przedziale [0,50√3] i rosnąca w prze`,levels:[{points:6,alts:["obliczenie długości najkrótszej sieci z dwoma węzłami i podanie lokalizacji węzłów względem miast."]},{points:5,alts:["obliczenie długości najkrótszej sieci z dwoma węzłami."]},{points:4,alts:["obliczenie wartości najmniejszej funkcji f."]},{points:3,alts:["wyznaczenie pochodnej funkcji f."]},{points:2,alts:["zapisanie długości sieci w zależności od odległości węzłów od prostych – odpowiednio – AD i BC."]},{points:1,alts:["uzasadnienie, że węzły muszą się znajdować na symetralnej odcinka AD."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"INF-MMAP-R0-n14":{max:3,solution:`Funkcja f jest funkcją ciągłą w zbiorze liczb rzeczywistych, ponieważ jest funkcją
+wielomianową.
+Ponieważ f(0) = 1 oraz f(2) = 64 − 32 − 8 + 1 = 25 i funkcja jest ciągła na
+przedziale (0,2), więc, na mocy twierdzenia Darboux, przyjmuje w przedziale (0,2)
+wszystkie wartości pośrednie pomiędzy f(0) a f(2). Wobec tego istnieje taki argument
+x ∈ (0,2), dla którego zachodzi f(x) = 5. To oznacza, że liczba 5 należy do zbioru
+wartości funkcji.`,levels:[{points:3,alts:["przeprowadzenie pełnego dowodu."]},{points:2,alts:["uzasadnienie, że funkcja f jest funkcją ciągłą, wskazanie argumentu, dla którego wartość funkcji jest mniejsza od 5 wraz z obliczeniem wartości funkcji dla tego argumentu i wskazanie argumentu, dla którego wartość funkcji jest większa od 5 wraz z obliczeniem wartości funkcji dla tego argumentu."]},{points:1,alts:["uzasadnienie, że funkcja f jest funkcją ciągłą, wskazanie argumentu, dla którego wartość funkcji jest mniejsza od 5 i obliczenie wartości funkcji dla tego argumentu","uzasadnienie, że funkcja f jest funkcją ciągłą, wskazanie argumentu, dla którego wartość funkcji jest większa od 5 i obliczenie wartości funkcji dla tego argumentu","wskazanie argumentu, dla którego wartość funkcji jest mniejsza od 5 wraz z obliczeniem wartości funkcji dla tego argumentu i wskazanie argumentu, dla którego wartość funkcji jest większa od 5 wraz z obliczeniem wartości funkcji dla tego argumentu."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"INF-MMAP-R0-n19":{max:4,solution:`Sposób 1.
+Niech d1 będzie odległością (w km) zastępu „Tropiciele” od miejscowości A.
+Wyznaczamy zależność d1 od czasu t (w godzinach), jaki upłynął od chwili wyruszenia
+zastępu z miejscowości A:
+d (t) = 4t dla t ∈ [0,5].
+1
+Niech d2 będzie odległością (w km) zastępu „Korsarze” od miejscowości A.
+Wyznaczamy zależność d2 od czasu t (w godzinach), jaki upłynął od chwili wyruszenia
+zastępu z miejscowości B:
+15
+d (t) = 15 − 2t dla t ∈ [0, ].
+2
+2
+Odległość między zastępami badamy do momentu, gdy pierwszy z nich dotrze do celu.
+Odległość d między zastępami w chwili t jest równa
+d(t) = √d^2 (t) + d^2 (t) = √16t^2 + (15 − 2t)^2 dla t ∈ [0,5].
+1 2
+Badamy, dla jakiego argumentu t ∈ [0,5] funkcja d osiąga wartość najmniejszą.
+Ponieważ funkcja g(x) = √x jest funkcją rosnącą w przedziale [0,+∞), więc funkcja d
+osiąga wartość najmniejszą dla takiego argumentu, dla którego funkcja f określona wzorem
+f(t) = 16t^2 + (15 − 2t)^2 = 20t^2 − 60t + 225 dla t ∈ [0,5]
+osiąga wartość najmniejszą.
+Korzystamy z własności funkcji kwadratowej i obliczamy argument, dla którego funkcja f
+osiąga wartość najmniejszą:
+t = 60/(2⋅20) = 1,5 ∈ [0,5]
+60 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
+więc funkcja f osiąga wartość najmniejszą dla t = 1,5. Zatem funkcja d osiąga wartość
+najmniejszą dla argumentu t = 1,5.
+Odległość między zastępami harcerzy będzie najmniejsza o godzinie 10:30.
+Sposób 2.
+Niech d1 będzie odległością (w km) zastępu „Tropiciele” od miejsc`,levels:[{points:4,alts:["poprawna metoda wyznaczenia chwili, w której odległość między zastępami będzie najmniejsza i poprawna odpowiedź."]},{points:3,alts:["uzasadnienie, że odległość d jest najmniejsza wtedy, gdy wyrażenie podpierwiastkowe 20t^2 − 60t + 225 jest możliwie najmniejsze oraz podanie zakresu zmienności t."]},{points:2,alts:["wyznaczenie odległości d między zastępami w zależności od czasu t, jaki upłynął od momentu wyruszenia zastępów."]}]},"INF-MMAP-R0-n21":{max:5,solution:`Sposób 1.
+Przyjmijmy oznaczenia jak na rysunku 1.
+E
+Rysunek 1.
+b
+S
+D
+α C
+O
+A a
+B
+Przykładowe zadania z rozwiązaniami 69
+Wyznaczamy b w zależności od a.
+Z treści zadania mamy (4a)/(4a+4b) = 1/5 , co daje b = 4a.
+Wyznaczamy |OS| w zależności od a.
+E
+Trójkąt OBE jest prostokątny, punkt S jest środkiem Rysunek 2.
+przeciwprostokątnej, więc S jest środkiem okręgu
+opisanego na trójkącie OBE (zobacz rysunek 2.).
+2a
+Zatem |OS| = 2a.
+Obliczamy stosunek pola przekroju ACS do pola podstawy
+ostrosłupa:
+S
+P 1/2 ⋅ a√2 ⋅ |OS| 1/2 ⋅ a√2 ⋅ 2a
+ACS
+= = = √2 α
+PABCD a^2 a^2 2a
+O B
+Do trójkąta BSO stosujemy twierdzenie cosinusów w celu obliczenia cosinusa kąta BSO:
+2
+((a√2)/(())/2 ) = (2a)^2 + (2a)^2 − 2 ⋅ 2a ⋅ 2a ⋅ cosα
+Z ostatniego równania otrzymujemy cosα = 15/16 , więc α ≈ 20°.
+Sposób 2.
+Przyjmijmy oznaczenia jak na rysunku 1.
+Wyznaczamy b w zależności od a.
+Z treści zadania mamy (4a)/(4a+4b) = 1/5 , co daje b = 4a.
+Stąd i z twierdzenia cosinusów zastosowanego do trójkąta BEC obliczamy cosinus
+kąta BEC:
+a^2 = b^2 + b^2 − 2 ⋅ b ⋅ b ⋅ cos|∡BEC|
+a^2 = 16a^2 + 16a^2 − 2 ⋅ 4a ⋅ 4a ⋅ cos|∡BEC|
+cos|∡BEC| = 31/32
+70 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
+Korzystamy z twierdzenia cosinusów zastosowanego do trójkąta CSE i wyznaczamy
+długość odcinka SC:
+2
+1
+|SC|^2 = b (2 1/(+())/2 b) − 2 ⋅ b ⋅ b ⋅ cos|∡BEC|
+2
+31
+|SC|^2 = 16a^2 + 4a^2 − 16a^2 ⋅
+32
+9
+|SC|^2 = a^2
+2
+|SC| = (3a)/√2
+Stosujemy twierdzenie Pitagorasa do trójkąta OCS w celu wyznaczeni`,levels:[{points:5,alts:["obliczenie miary kąta BSO (w zaokrągleniu do 1°) oraz obliczenie stosunku pola przekroju do pola podstawy ostrosłupa.","obliczenie miary kąta BSO (w zaokrągleniu do 1°) oraz obliczenie stosunku pola przekroju do pola podstawy ostrosłupa."]},{points:4,alts:["obliczenie wartości cosinusa kąta BSO oraz stosunku pola przekroju do pola podstawy ostrosłupa","wyznaczenie miary kąta BSO.","obliczenie cosinusa kąta OEB lub FBS."]},{points:3,alts:["obliczenie stosunku pola przekroju do pola podstawy ostrosłupa","obliczenie wartości cosinusa kąta BSO.","obliczenie stosunku pola przekroju do pola podstawy ostrosłupa."]},{points:2,alts:["wyznaczenie długości odcinka OS w zależności od długości krawędzi podstawy.","wyznaczenie długości odcinków SF i OF."]},{points:1,alts:["wyznaczenie długości krawędzi bocznej w zależności od długości krawędzi podstawy.","wyznaczenie długości krawędzi bocznej w zależności od długości krawędzi podstawy."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania. dla rozwiązania sposobem 3.","rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"INF-MMAP-R0-n26":{max:5,solution:`Sposób 1.
+Wykażemy, że trójkąty BPS i BSC są podobne.
+Punkt S jest równooddalony od boków AB i BC trapezu jako środek okręgu wpisanego
+w trapez, więc leży na dwusiecznej kąta ABC. Zatem |∡PBS| = |∡SBC|.
+Podobna argumentacja prowadzi do stwierdzenia, że |∡BCS| = |∡SCD|.
+Oznaczmy miary kątów PBS oraz BCS jako – odpowiednio – α oraz β (rysunek 1.).
+D C
+β
+β
+Rysunek 1.
+S
+α
+α
+A P B
+88 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
+Ponieważ suma miar kątów przy ramieniu trapezu wynosi 180°, więc 2α + 2β = 180°,
+czyli α + β = 90°. Dlatego:
+|∡BSC| = 180° − (α + β) = 90°
+oraz
+|∡PSB| = 180° − (90° + α) = β
+To oznacza, że ΔBPS ~ ΔBSC (na podstawie cechy kkk podobieństwa trójkątów).
+Obliczymy skalę podobieństwa trójkątów BPS oraz BSC.
+Niech E i F oznaczają punkty styczności okręgu i odcinków – odpowiednio – BC
+oraz CD (rysunek 2.).
+D F C
+E Rysunek 2.
+2
+5
+S
+A P B
+Ponieważ |∡SBE| = |∡CSE| oraz |∡ESB| = |∡ECS|, więc trójkąty prostokątne SBE
+i CSE są podobne (na podstawie cechy kkk podobieństwa trójkątów). Zatem
+(|SE|)/(|BE|) = (|CE|)/(|SE|)
+i dalej
+|SE|^2 = |BE| ⋅ |CE|
+4 = (5 − |CE|) ⋅ |CE|
+|CE|^2 − 5 ⋅ |CE| + 4 = 0
+|CE| = 1 lub |CE| = 4
+Z twierdzenia o odcinkach stycznych mamy |PB| = |BE| oraz |CE| = |CF|.
+Ponieważ |CD| < |AB|, więc |CE| < |EB| i w konsekwencji |CE| = 1 oraz |BE| = 4.
+Po zastosowaniu twierdzenia Pitagorasa do trójkąta BSE otrzymujemy |BS| = 2√5.
+Obliczamy skalę podobieństwa trójkątów BSC i BPS:
+5
+k = (|BC|)/(|BS|) = = √5/`,levels:[{points:5,alts:["obliczenie skali podobieństwa trójkątów BPS oraz BSC."]},{points:4,alts:["obliczenie długości odcinka stycznej (zawierającej odcinek BC) od punktu B do punktu styczności z okręgiem","stwierdzenie, że każdy z obliczonych stosunków odpowiednich boków trójkątów BPS i BSC jest skalą podobieństwa."]},{points:3,alts:["uzasadnienie, że trójkąty BPS i BSC są podobne."]},{points:2,alts:["uzasadnienie, że kąt BSC jest kątem prostym","obliczenie długości boków trójkątów BSC oraz BPS","obliczenie długości boków trójkąta BPS i uzasadnienie równości miar kątów PBS oraz SBC (lub: BCS oraz SCD)."]},{points:1,alts:["uzasadnienie równości miar kątów PBS oraz SBC (lub: BCS oraz SCD)","obliczenie długości boków trójkąta BPS."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"INF-MMAP-R0-n27":{max:4,solution:`Niech l będzie długością tworzącej stożka, a R – długością promienia podstawy stożka.
+Rozwiniemy powierzchnię boczną stożka, na której zaznaczymy kluczowe punkty P, B i S.
+Długość odcinka PB oznaczymy jako d. Jest to długość najkrótszej trasy z punktu P do
+bazy (zobacz rys. 1.).
+Rysunek 1.
+S B
+d
+P
+Powierzchnia boczna stożka po rozwinięciu jest wycinkiem koła o promieniu długości l.
+Wyznaczymy miarę β kąta środkowego tego wycinka.
+Ze wzorów na pole powierzchni bocznej stożka oraz pole wycinka koła otrzymujemy
+β
+π ⋅ R ⋅ l = ⋅ π ⋅ l^2
+2π
+β = 2π ⋅ (R)/(l)
+Zatem
+|∡BSP| = 1/2 β = π ⋅ (R)/(l)
+Kąt rozwarcia stożka jest równy α, więc (R)/(l) = sin (α)/2 , co prowadzi do
+|∡BSP| = π ⋅ sin (α)/2
+Wyrazimy długości odcinków BS oraz PS w zależności od danych podanych w treści
+zadania.
+Rozważmy przekrój osiowy stożka zawierający punkty B, P oraz S (zobacz rys. 2.). Punkt
+S′ na rysunku 2. jest rzutem prostokątnym punktu S na podstawę stożka, natomiast punkt
+Q – punktem przecięcia tworzącej SB z podstawą stożka.
+Przykładowe zadania z rozwiązaniami 95
+Rys. 2.
+S
+α
+2
+T B
+P S' Q
+Z trójkątów SS′Q oraz STB otrzymujemy
+′
+|BS| = oraz
+(((|ST|)/(α))/cos)/2 ((|SQ|= (|SS|)/(α))/cos)/2
+′
+Z treści zadania |ST| = H − H oraz |SS | = H − H , więc
+2 1 2 0
+oraz
+(|PS|=|SQ|= (H2−H0)/(α))/cos
+((|BS|= (H2−H1)/(α))/cos)/2
+2
+Stosujemy twierdzenie cosinusów do trójkąta BSP i obliczamy |PB|:
+|PB|^2 = |PS|^2 + |BS|^2 − 2 ⋅ |PS| ⋅ |BS| ⋅ cos|∡BSP|
+2 2
+H − H H − H 2(H − H )(H − H ) α
+2 0 2 1 2 0 1
+d = √( ) + ( ) − 2/2 ⋅ co`,levels:[{points:4,alts:["zastosowanie poprawnej metody i poprawny wynik."]},{points:3,alts:["obliczenie miary łukowej kąta BSP na siatce stożka i obliczenie długości odcinków BS oraz PS."]},{points:2,alts:["obliczenie miary łukowej kąta BSP na siatce stożka","obliczenie długości odcinków BS oraz PS."]},{points:1,alts:["zapisanie, że najkrótsza droga jest równa długości odcinka PB na siatce stożka."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania. 94 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025"]}]},"INF-MMAP-R0-n28":{max:4,solution:`Wyznaczamy liczbę wszystkich trójelementowych podzbiorów zbioru M:
+( (3n+1)/3 ) = ((3n+1)⋅3n⋅(3n−1))/6 = ((3n+1)n(3n−1))/2
+Wyznaczamy moc zbioru A.
+Zauważmy, że suma trzech liczb naturalnych daje przy dzieleniu przez 3 resztę 1, gdy:
+1) dwie z tych liczb są podzielne przez 3, a jedna z tych liczb daje przy dzieleniu przez 3
+resztę 1
+LUB
+2) dwie z tych liczb dają przy dzieleniu przez 3 resztę 1, a jedna z tych liczb daje przy
+dzieleniu przez 3 resztę 2,
+LUB
+98 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
+3) dwie z tych liczb dają przy dzieleniu przez 3 resztę 2, a jedna z tych liczb jest
+podzielna przez 3.
+Ponieważ w zbiorze M mamy:
+• dokładnie n liczb podzielnych przez 3
+• dokładnie n + 1 liczb, które przy dzieleniu przez 3 dają resztę 1
+• dokładnie n liczb, które przy dzieleniu przez 3 dają resztę 2,
+więc
+|A| = ( (n)/2 ) ⋅ ( (n+1)/1 ) + ( (n+1)/2 ) ⋅ ( (n)/1 ) + ( (n)/2 ) ⋅ ( (n)/1 ) =
+= (n(n−1)(n+1))/2 + ((n+1)⋅n⋅n)/2 + (n(n−1)n)/2 =
+n(n^2 − 1 + n^2 − n) − 1)
+= (+n+n)/2 = (n(3n)/2
+Prawdopodobieństwo zdarzenia A jest równe
+n(3n^2 − 1)
+3n^2 − 1
+P(A) = 2/((3n+1)n(3n−1)) =
+(3n + 1)(3n − 1)
+2`,levels:[{points:4,alts:["zastosowanie poprawnej metody i poprawny wynik."]},{points:3,alts:["rozpatrzenie wszystkich możliwych przypadków, kiedy suma trzech liczb naturalnych daje przy dzieleniu przez 3 resztę 1, tj. zapisanie, że moc zbioru A wynosi ( (n)/2 ) ⋅ ( (n+1)/1 ) + ( (n+1)/2 ) ⋅ ( (n)/1 ) + ( (n)/2 ) ⋅ ( (n)/1 )"]},{points:2,alts:["rozpatrzenie tylko dwóch z wszystkich możliwych przypadków, kiedy suma trzech liczb naturalnych daje przy dzieleniu przez 3 resztę 1 – tj. zapisanie, że moc zbioru A wynosi ( (n)/2 ) ⋅ ( (n+1)/1 ) + ( (n+1)/2 ) ⋅ ( (n)/1 ) LUB ( (n)/2 ) ⋅ ( (n+1)/1 ) + ( (n)/2 ) ⋅ ( (n)/1 ) LUB ( (n+1)/2 ) ⋅ ( (n)/1"]},{points:1,alts:["wyznaczenie liczby wszystkich trójelementowych podzbiorów zbioru M."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"INF-MMAP-R0-n30":{max:3,solution:`Przyjmijmy następujące oznaczenia:
+„+” – zdarzenie polegające na tym, że wylosowana osoba z populacji poddana testowi
+otrzyma wynik pozytywny,
+„–” – zdarzenie polegające na tym, że wylosowana osoba z populacji poddana testowi
+otrzyma wynik negatywny,
+Z – zdarzenie polegające na tym, że wylosowana osoba z populacji jest zdrowa,
+C – zdarzenie polegające na tym, że wylosowana osoba z populacji jest chora.
+Należy obliczyć P(C|+).
+Zgodnie z warunkami zadania:
+P(C) = 0,002, więc P(Z) = 0,998
+P(+|C) = 0,99, więc P(−|C) = 0,01
+P(−|Z) = 0,98, więc P(+|Z) = 0,02.
+102 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
+Stosujemy twierdzenie Bayesa i obliczamy szukane prawdopodobieństwo:
+P(C)
+P(C|+) = P(+|C) ⋅
+P(+|Z) ⋅ P(Z) + P(+|C) ⋅ P(C)
+P(C|+) = 0,99 ⋅ 0,002/(0,02⋅0,998+0,99⋅0,002) = 99/1097 ≈ 0,09`,levels:[{points:3,alts:["zastosowanie poprawnej metody i poprawny wynik."]},{points:2,alts:["zastosowanie wzoru Bayesa."]},{points:1,alts:["obliczenie prawdopodobieństw warunkowych P(−|C) oraz P(+|Z)."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MJAP-P0-100-2203-n3":{max:4,levels:[{points:1,alts:["poprawna odpowiedź. Zad. Odpowiedź oczekiwana Przykłady odpowiedzi akceptowalnych problem with coach (technical) problems with (a/the) bus 3.1. problem with the coach trouble / difficulties with a coach/bus they were technical problems with bus for 30 minutes / 30 min. half hour / half (of) hour hal"]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi. Zad. Przykłady odpowiedzi niepoprawnych Uzasadnienie odpowiedź nie jest wystarczająco coach / bus precyzyjna odpowiedź nie jest wystarczająco some problems precyzyjna schedule odpowiedź niezgodna z tekstem odpowiedź nie jest wystarczająco technical problem"]}]},"MMAP-P0-100-2203-n10-2":{max:1,solution:"(−∞, −1] ∪ [3,+∞)",levels:[{points:1,alts:["rozwiązanie poprawne."]},{points:0,alts:["rozwiązanie niepoprawne lub niepełne albo brak rozwiązania."]}]},"MMAP-P0-100-2203-n13-2":{max:3,solution:`Sposób 1.
+Pacjent przyjmuje jedenastą dawkę leku po 40 dniach, licząc od momentu przyjęcia
+pierwszej dawki.
+Tuż przed przyjęciem jedenastej dawki leku w organizmie pacjenta znajduje się:
+100 ⋅ ( 1/2 ) mg leku z pierwszej dawki,
+9
+100 ⋅ ( 1/2 ) mg leku z drugiej dawki,
+Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom podstawowy)
+8
+100 ⋅ ( 1/2 ) mg leku z trzeciej dawki,
+⋮
+2
+mg leku z dziewiątej dawki,
+(100⋅( 1/2 ))/1
+100 ⋅ ( 1/2 ) mg leku z dziesiątej dawki.
+Łącznie w organizmie pacjenta znajduje się
+1^10
+1 2 9 10
+1 − ( )
+1
+(1/(100⋅())/2 ) (1/(+100⋅())/2 ) (1/(+...+100⋅())/2 ) + 100 ⋅ ( (1/()))/2 = 100 ⋅ ⋅ =
+2
+((2/1)/1−)/2
+= 100(1 − ( 1/2 ) ) ≈ 99,9 mg leku.
+Sposób 2.
+Obliczamy i zapisujemy w lewej tabeli łączną masę leku (w mg), który jest w organizmie
+pacjenta tuż po przyjęciu każdej kolejnej dawki 100 mg tego leku.
+W prawej tabeli obliczamy i zapisujemy masę leku (w mg), który pozostaje w organizmie
+pacjenta tuż przed przyjęciem kolejnej dawki, z uwzględnieniem czasu półtrwania tego leku
+(T = 4 doby) w organizmie pacjenta.
+tuż po przyjęciu tuż przed przyjęciem
+1. dawki 100 50 2. dawki
+2. dawki 150 75 3. dawki
+3. dawki 175 87,5 4. dawki
+4. dawki 187,5 93,75 5. dawki
+5. dawki 193,75 96,88 6. dawki
+6. dawki 196,88 98,44 7. dawki
+7. dawki 198,44 99,22 8. dawki
+8. dawki 199,22 99,61 9. dawki
+9. dawki 199,61 99,81 10. dawki
+10. dawki 199,81 99,9 11. dawki
+Zatem tuż przed przyjęciem jedenastej dawki łączna masa tego leku w organizmie pacjenta
+jest równa 99,9 mg.`,levels:[{points:3,alts:["poprawna metoda obliczenia masy leku tuż przed przyjęciem jedenastej dawki i poprawny wynik: 99,9 mg."]},{points:2,alts:["poprawne zastosowanie wzoru na sumę początkowych kolejnych wyrazów ciągu 1−(^1 geometrycznego i zapisanie sumy w postaci 100 ⋅ 1/2 ⋅ ((2/1)/1−)/2 LUB wypisanie wszystkich mas leku pozostających w organizmie tuż przed przyjęciem jedenastej dawki (z kolejno przyjmowanych dawek) albo mas leku pozostały"]},{points:1,alts:["poprawne wyznaczenie mas leku, jakie pozostały w organizmie z poszczególnych dawek na moment przed przyjęciem jedenastej dawki: 9 8 100 ⋅ ( 1/2 ) mg, 100 ⋅ ( 1/2 ) mg, 100 ⋅ ( 1/2 ) mg, ..., 100 ⋅ ( 1/2 ) mg LUB obliczenie poszczególnych mas leku pozostających w organizmie przed przyjęciem jedenaste"]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MMAP-R0-100-2203-n6-1":{max:2,solution:`Ponieważ R ∈ g, więc R = (x,−0,5(x − 0,5)^2 + 4). Zatem
+2
+√
+|PR| = (x − (−1)) + (−0,5(x − 0,5)^2 + 4 − 1)^2
+Stosując wzór na kwadrat sumy dwóch wyrażeń, otrzymujemy
+|PR| = √x^2 + 2x + 1 + (−0,5(x − 0,5)^2 )^2 + 2 ⋅ (−0,5)(x − 0,5)^2 ⋅ 3 + 9
+1 1 1 1
+√
+|PR| = x^2 + 2x + 1 + (x^2 − x + )(x^2 − x + ) − 3(x^2 − x + ) + 9
+4 4 4 4
+1 3 1 1 3
+√
+|PR| = x^2 + 2x + 1 + (x^4 − 2x^3 + x^2 − x + ) − 3x^2 + 3x − + 9
+4 2 2 16 4
+1 1 13 39 593
+√
+|PR| = x^4 − x^3 − x^2 + x +
+4 2 8 8 64
+To należało pokazać.`,levels:[{points:2,alts:["doprowadzenie wyrażenia określającego długość odcinka PR do postaci 1 1 13 39 593 √ x^4 − x^3 − x^2 + x + . 4 2 8 8 64"]},{points:1,alts:["przyjęcie R = (x,−0,5(x − 0,5)^2 + 4) (lub R = (x,g(x)) ) i zastosowanie wzoru na odległość dwóch punktów do wyznaczenia długości odcinka PR: |PR| = √(x + 1)^2 + (−0,5(x − 0,5)^2 + 4 − 1)^2 (lub |PR| = √(x + 1)^2 + (g(x) − 1)^2 )."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MMAP-R0-100-2203-n11":{max:4,solution:`Próbą Bernoullego jest losowe wybranie przez studenta odpowiedzi w zadaniu. Sukcesem
+w tej próbie jest wybranie odpowiedzi, która jest poprawna.
+Prawdopodobieństwo sukcesu jest równe p = 0,25, natomiast prawdopodobieństwo porażki
+jest równe q = 0,75.
+k
+Niech S oznacza zdarzenie polegające na wybraniu przez studenta poprawnych
+15
+odpowiedzi w dokładnie k zadaniach spośród 15.
+Korzystamy ze schematu Bernoullego. Prawdopodobieństwo zaliczenia przez studenta
+egzaminu jest równe P(S^11 ∪ S^12 ∪ S^13 ∪ S^14 ∪ S^15 ). Zdarzenia S^11 , S^12 ,.S^13 , S^14 , S^15 są
+15 15 15 15 15 15 15 15 15 15
+parami rozłączne, więc
+P(S^11 ∪ S^12 ∪ S^13 ∪ S^14 ∪ S^15 ) = P(S^11 ) + P(S^12 ) + P(S^13 ) + P(S^14 ) + P(S^15 ) =
+15 15 15 15 15 15 15 15 15 15
+15 15
+= ( ) ⋅ (0,25)^11 ⋅ (0,75) (4 15/(+())/12 ) ⋅ (0,25)^12 ⋅ (0,75)^3 + ( ) ⋅ (0,25)^13 ⋅ (0,75)^2 +
+11 13
+15
++( ) ⋅ (0,25)^14 ⋅ (0,75) (1 15/(+())/15 ) ⋅ (0,25)^15 =
+14
+= ( 1/4 ) ⋅ (1365 ⋅ 81 + 455 ⋅ 27 + 105 ⋅ 9 + 15 ⋅ 3 + 1) = ( 1/4 ) ⋅ 123841 ≈ 0,00012
+Prawdopodobieństwo zaliczenia przez studenta egzaminu jest równe
+(123841/3 .)/1024`,levels:[{points:4,alts:["poprawna metoda obliczenia prawdopodobieństwa zaliczenia egzaminu przez studenta i poprawny wynik: (123841/15 .)/4"]},{points:3,alts:["poprawne zastosowanie wzoru na prawdopodobieństwo uzyskania k sukcesów w n próbach i skorzystanie z addytywności prawdopodobieństwa dla zdarzeń parami rozłącznych."]},{points:2,alts:["wyznaczenie zdarzenia odpowiadającego zaliczeniu egzaminu za pomocą zdarzeń S (k)/15 , gdzie k ∈ {11,12,13,14,15}: S^11 ∪ S^12 ∪ S^13 ∪ S^14 ∪ S^15 . 15 15 15 15 15"]},{points:1,alts:["obliczenie prawdopodobieństwa sukcesu i porażki."]},{points:0,alts:["rozwiązanie, w którym zastosowano niepoprawną metodę, albo brak rozwiązania."]}]},"MPOP-P1-P2-2203-nA1-2":{max:1,levels:[{points:1,alts:["poprawne rozstrzygnięcie wraz z uzasadnieniem."]},{points:0,alts:["odpowiedź niepełna lub niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2203-nA1-3":{max:1,levels:[{points:1,alts:["poprawne wyjaśnienie."]},{points:0,alts:["odpowiedź niepełna lub niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2203-nA1-4":{max:2,levels:[{points:2,alts:["odpowiedź poprawna odnosząca się do obu tekstów."]},{points:1,alts:["odpowiedź poprawna odnosząca się do jednego tekstu."]},{points:0,alts:["odpowiedź niepełna lub niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2203-nA1-5":{max:1,levels:[{points:1,alts:["odpowiedź poprawna."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2203-nA1-7":{max:2,levels:[{points:1,alts:["poprawne wyjaśnienie.","poprawne rozstrzygnięcie i uzasadnienie."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi.","odpowiedź niepełna, niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2203-nA1-8":{max:1,levels:[{points:1,alts:["poprawne wyjaśnienie dramatu światopoglądowego w trenie X."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2203-nA1-9":{max:2,levels:[{points:2,alts:["rozstrzygnięcie wraz z uzasadnieniem odwołującym się do opinii Piszczkowskiego oraz satyry."]},{points:1,alts:["rozstrzygnięcie wraz z uzasadnieniem odwołującym się do opinii Piszczkowskiego ALBO satyry."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2203-nA1-10":{max:2,levels:[{points:1,alts:["poprawne rozstrzygnięcie i uzasadnienie, odnoszące się do obu utworów.","poprawne uzupełnienie tabeli: wypisanie z każdego utworu po jednym przykładzie właściwego środka językowego i podanie nazwy tego środka."]},{points:0,alts:["odpowiedź niepełna lub niepoprawna albo brak odpowiedzi.","odpowiedź niepełna lub niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2203-nA1-11":{max:2,levels:[{points:2,alts:["rozstrzygnięcie wraz z przytoczeniem dwóch przykładów z dramatu."]},{points:1,alts:["rozstrzygnięcie wraz z przytoczeniem jednego przykładu z dramatu."]},{points:0,alts:["odpowiedź niepełna lub niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2203-nA1-12":{max:1,levels:[{points:1,alts:["odpowiedź poprawna."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2203-nA1-14":{max:1,levels:[{points:1,alts:["poprawne wypisanie dwóch zdrobnień z tekstu oraz określenie kontrastu jako ich funkcji."]},{points:0,alts:["odpowiedź niepełna lub niepoprawna albo brak odpowiedzi."]}]},"MPOP-P1-P2-2203-nA1-16":{max:2,levels:[{points:2,alts:["poprawna interpretacja plakatu z uwzględnieniem dwóch elementów graficznych wyrażających przesłanie Tanga."]},{points:1,alts:["poprawna interpretacja plakatu z uwzględnieniem jednego elementu graficznego wyrażającego przesłanie Tanga."]},{points:0,alts:["odpowiedź niepoprawna albo brak odpowiedzi."]}]}};export{a as default};
