@@ -1265,10 +1265,7 @@ P(4√3) = = 12√3 (m^2 )
 Funkcja P jest różniczkowalna, więc jest ciągła. Ponadto lim P(x) = +∞ oraz
 x→4^(+)
 lim P(x) = 500/21 , więc uwzględniając wartość funkcji P w punkcie stacjonarnym
-x→10^(−)`],"MMAP-P0-100-2308-n4":[`Przekształcamy równoważnie wyrażenie 3n^3 + 18n^2 + 15n do postaci iloczynu
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`(ę)/Wi + 15n = 3n(n^2 + 6n + 5) = 3n(n + 1)(n + 5)
-(3n)/(n) (+18n)/(n+1)`,`Ponieważ liczby oraz są kolejnymi liczbami naturalnymi, to jedna z nich jest liczbą
-parzystą, zatem iloczyn n(n + 1) jest liczbą parzystą, więc iloczyn 3n(n + 1)(n + 5) jest`,"podzielny przez 6. To należało wykazać."],"MMAP-P0-100-2308-n9":[`Przekształcamy równanie równoważnie i stosujemy metodę grupowania wyrazów:
+x→10^(−)`],"MMAP-P0-100-2308-n4":["Przekształcamy równoważnie wyrażenie 3n^3 + 18n^2 + 15n do postaci iloczynu","3n^3 + 18n^2 + 15n = 3n(n^2 + 6n + 5) = 3n(n + 1)(n + 5)","Ponieważ liczby n oraz n + 1 są kolejnymi liczbami naturalnymi, to jedna z nich jest liczbą","parzystą, zatem iloczyn n(n + 1) jest liczbą parzystą, więc iloczyn 3n(n + 1)(n + 5) jest","podzielny przez 6. To należało wykazać."],"MMAP-P0-100-2308-n9":[`Przekształcamy równanie równoważnie i stosujemy metodę grupowania wyrazów:
 3x^3 − 2x^2 − 3x + 2 = 0`,`x^2 (3x − 2) − (3x − 2) = 0
 (3x − 2)(x^2 − 1) = 0`,`(3x − 2)(x − 1)(x + 1) = 0
 3x − 2 = 0 lub x − 1 = 0 lub x + 1 = 0`,`x = 2/3 lub x = 1 lub x = −1
@@ -1293,57 +1290,47 @@ Przekształcamy wzór funkcji Z do postaci kanonicznej:
 Z(x) = −4x^2 + 192x − 240 = −4(x^2 − 48x) − 240 = −4[(x − 24)^2 − 24^2 ] − 240 =`,`= −4(x − 24)^2 + 2064
 Z postaci kanonicznej odczytujemy współrzędne wierzchołka paraboli: W = (24,2064).
 Ponieważ 24 należy do dziedziny funkcji Z, więc funkcja zysku przyjmuje największą`,"wartość, równą 2 064, dla argumentu 24."],"MMAP-P0-100-2406-n5":[`Przekształcamy wyrażenie 5n^3 − 5n do postaci iloczynu
-5n^3 − 5n = 5n(n^2 − 1) = 5n(n − 1)(n + 1)`,`cej arkuszy znajdziesz na stronie: arkusze.plJeden z czynników w rozkładzie jest równy 5, więc liczba jest podzielna
-(5n(n−1)(n+1))/(n−1,)`,`(ę)/Wi przez 5. Wśród każdych trzech kolejnych liczb całkowitych n + 1 co najmniej
-(n,)/3.`,`jedna jest podzielna przez 2 i dokładnie jedna jest podzielna przez
+5n^3 − 5n = 5n(n^2 − 1) = 5n(n − 1)(n + 1)`,`Jeden z czynników w rozkładzie jest równy 5, więc liczba 5n(n − 1)(n + 1) jest podzielna
+przez 5. Wśród każdych trzech kolejnych liczb całkowitych n − 1, n, n + 1 co najmniej`,`jedna jest podzielna przez 2 i dokładnie jedna jest podzielna przez 3.
 Zatem liczba 5n(n − 1)(n + 1) dzieli się przez 5 oraz przez 2 oraz przez 3.`,`Ponadto liczby 2, 3, 5 są parami względnie pierwsze.
-Zatem liczba 5n^3 − 5n = 5n(n^2 − 1) = 5n(n − 1)(n + 1) jest podzielna przez 30.`,"To kończy dowód."],"MMAP-P0-100-2406-n10":[`cej arkuszy znajdziesz na stronie: arkusze.pl
-ę Przekształcamy równanie równoważnie i stosujemy metodę grupowania wyrazów:`,`Wi
+Zatem liczba 5n^3 − 5n = 5n(n^2 − 1) = 5n(n − 1)(n + 1) jest podzielna przez 30.`,"To kończy dowód."],"MMAP-P0-100-2406-n10":[`Przekształcamy równanie równoważnie i stosujemy metodę grupowania wyrazów:
 4x^3 − 12x^2 − x + 3 = 0`,`4x^2 (x − 3) − (x − 3) = 0
 (x − 3)(4x^2 − 1) = 0`,`(x − 3)(2x − 1)(2x + 1) = 0
 x − 3 = 0 lub 2x − 1 = 0 lub 2x + 1 = 0`,`x = 3 lub x = 1/2 lub x = − 1/2
-Rozwiązaniami równania są liczby: (− 1/2 ), 1/2 , 3.`],"MMAP-P0-100-2406-n14":[`cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi Sposób I`,`Ponieważ punkt N = (3,0) jest jedynym punktem wspólnym wykresu funkcji f i osi Ox,
+Rozwiązaniami równania są liczby: (− 1/2 ), 1/2 , 3.`],"MMAP-P0-100-2406-n14":[`Ponieważ punkt N = (3,0) jest jedynym punktem wspólnym wykresu funkcji f i osi Ox,
 więc jest to wierzchołek paraboli będącej wykresem funkcji f.`,`Zapisujemy wzór funkcji f w postaci kanonicznej:
 f(x) = a(x − 3)^2 , gdzie a ≠ 0`,`Punkt M = (0,18) leży na wykresie funkcji f, zatem
 f(0) = 18`,`a(0 − 3)^2 = 18
 9a = 18`,`a = 2
-Zatem f(x) = 2(x − 3)^2 .`],"MMAP-P0-100-2406-n22":[`cej arkuszy znajdziesz na stronie: arkusze.pl
-ę Sposób I
-Wi
-Punkt S jest środkiem odcinka BC, więc |BS| = 6.`,`Trójkąt ABS jest prostokątny. Odcinek BP jest wysokością trójkąta ABS poprowadzoną
-na przeciwprostokątną AS (jak na rysunku).
-D C
-S`,`P
-6
+Zatem f(x) = 2(x − 3)^2 .`],"MMAP-P0-100-2406-n22":[`Punkt S jest środkiem odcinka BC, więc |BS| = 6.
+Trójkąt ABS jest prostokątny. Odcinek BP jest wysokością trójkąta ABS poprowadzoną
+na przeciwprostokątną AS (jak na rysunku).`,`D C
+S
+P`,`6
 A 12 B
 Z twierdzenia Pitagorasa obliczamy długość odcinka AS`,`|AS|^2 = 12^2 + 6^2
 |AS|^2 = 180
-|AS| = √180 = 6√5
-Ponieważ odcinek BP jest wysokością trójkąta prostokątnego poprowadzoną na`,`przeciwprostokątną, więc
-12 ⋅ 6 12
-|BP| = (|AB|⋅|BS|)/(|AS|) = = = 12√5/5
-6√5 √5`,"Długość odcinka BP jest równa 12√5/5 ."],"MMAP-P0-100-2406-n24":[`Obliczamy współczynnik kierunkowy prostej AB:
+|AS| = √180 = 6√5`,`Ponieważ odcinek BP jest wysokością trójkąta prostokątnego poprowadzoną na
+przeciwprostokątną, więc
+12 ⋅ 6 12`,`|BP| = (|AB|⋅|BS|)/(|AS|) = = = 12√5/5
+6√5 √5
+Długość odcinka BP jest równa 12√5/5 .`],"MMAP-P0-100-2406-n24":[`Obliczamy współczynnik kierunkowy prostej AB:
 aAB = 2−8/10−2 = − 3/4
 Zatem współczynnik kierunkowy symetralnej k odcinka AB jest równy
-ak = 4/3
-Symetralna k przechodzi przez środek M odcinka AB. Obliczamy współrzędne punktu M:`,`M = ( (2+10)/2 , (8+2)/2 ) = (6,5)
+ak = 4/3`,`Symetralna k przechodzi przez środek M odcinka AB. Obliczamy współrzędne punktu M:
+M = ( (2+10)/2 , (8+2)/2 ) = (6,5)
 Zatem prosta k ma równanie postaci
-y = 4/3 (x − 6) + 5
-y = 4/3 x − 3
-Punkt P jest punktem przecięcia symetralnej k z osią Ox, więc współrzędne`,`punktu P = (xp,yp) spełniają równania
-yp = 4/3 xp − 3 oraz yp = 0
-Stąd otrzymujemy:
+y = 4/3 (x − 6) + 5`,`y = 4/3 x − 3
+Punkt P jest punktem przecięcia symetralnej k z osią Ox, więc współrzędne
+punktu P = (xp,yp) spełniają równania
+yp = 4/3 xp − 3 oraz yp = 0`,`Stąd otrzymujemy:
 0 = 4/3 xp − 3 oraz yp = 0
-cej arkuszy znajdziesz na stronie: arkusze.pl 9`,`ę
-xp = oraz yp = 0
-4
-Wi
+xp = 9/4 oraz yp = 0
 Zatem P = ( 9/4 ,0)`,`Obliczamy długość odcinka AP:
 2
 1 1025 5√41
-√
-|AP| = (√ 9/(())/4 − 2) + (0 − 8)^2 = (√ 1/(())/4 ) + (−8)^2 = √/16 + 64 = =`,"16 4"],"MMAP-P0-100-2406-n31":[`W tabeli literą A zaznaczamy zdarzenia elementarne sprzyjające zdarzeniu A.
+√`,`|AP| = (√ 9/(())/4 − 2) + (0 − 8)^2 = (√ 1/(())/4 ) + (−8)^2 = √/16 + 64 = =
+16 4`],"MMAP-P0-100-2406-n31":[`W tabeli literą A zaznaczamy zdarzenia elementarne sprzyjające zdarzeniu A.
 1 2 3 4 5 6`,`1
 2 A`,`3 A A
 4 A A A`,`5 A A A A
@@ -1353,87 +1340,75 @@ x^3 + 5x^2 − 2x − 10 = 0`,`x^2 (x + 5) − 2(x + 5) = 0
 (x + 5)(x^2 − 2) = 0`,`(x + 5)(x − √2)(x + √2) = 0
 x + 5 = 0 lub x − √2 = 0 lub x + √2 = 0`,`x = −5 lub x = √2 lub x = −√2
 Rozwiązaniami równania są liczby: (−5), (−√2), √2.`],"MMAP-P0-100-2408-n20":[`Trójkąty ABE oraz DCE są podobne na podstawie cechy kąt – kąt – kąt podobieństwa
-trójkątów. Stąd
-(|AE|)/(|AB|) = (|DE|)/(|CD|)`,`cej arkuszy znajdziesz na stronie: arkusze.pl
-ę
-Wi`,`(|AE|)/12 = (24−|AE|)/6
-|AE| = 48 − 2|AE|
+trójkątów. Stąd`,`(|AE|)/(|AB|) = (|DE|)/(|CD|)
+(|AE|)/12 = (24−|AE|)/6`,`|AE| = 48 − 2|AE|
 3|AE| = 48`,`|AE| = 16
-Korzystamy z twierdzenia Pitagorasa i obliczamy długość odcinka BE:
-|BE|^2 = |AB|^2 + |AE|^2`,`|BE|^2 = 12^2 + 16^2
-|BE|^2 = 400
+Korzystamy z twierdzenia Pitagorasa i obliczamy długość odcinka BE:`,`|BE|^2 = |AB|^2 + |AE|^2
+|BE|^2 = 12^2 + 16^2`,`|BE|^2 = 400
 |BE| = 20`],"MMAP-P0-100-2408-n21":[`Punkt A jest punktem wspólnym prostych AB i AD, zatem współrzędne tego punktu są
 rozwiązaniem układu równań
 y = 1/2 x − 1
 {
-y = 2x − 4
-Stąd`,`2x − 4 = 1/2 x − 1
+y = 2x − 4`,`Stąd
+2x − 4 = 1/2 x − 1
 3/2 x = 3
 x = 2
-y = 0
-Zatem A = (2,0).
-Punkt S jest środkiem odcinka AC, więc`,`(2+xc)/2 = 9 oraz (0+yc)/2 = 11
+y = 0`,`Zatem A = (2,0).
+Punkt S jest środkiem odcinka AC, więc
+(2+xc)/2 = 9 oraz (0+yc)/2 = 11
 xc = 16 oraz yc = 22
-Zatem C = (16,22).
-Prosta BC jest równoległa do prostej AD, zatem współczynnik kierunkowy prostej BC jest
+Zatem C = (16,22).`,`Prosta BC jest równoległa do prostej AD, zatem współczynnik kierunkowy prostej BC jest
 równy 2. Wyznaczamy równanie prostej BC:
-y = 2(x − 16) + 22`,`cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi y = 2x − 10
-Punkt B jest punktem wspólnym prostych AB i BC, zatem współrzędne tego punktu są
-rozwiązaniem układu równań
+y = 2(x − 16) + 22
+y = 2x − 10
+Punkt B jest punktem wspólnym prostych AB i BC, zatem współrzędne tego punktu są`,`rozwiązaniem układu równań
 y = 1/2 x − 1
-{`,`y = 2x − 10
-Stąd
-2x − 10 = 1/2 x − 1
+{
+y = 2x − 10
+Stąd`,`2x − 10 = 1/2 x − 1
 3/2 x = 9
 x = 6
-y = 2`,"Zatem B = (6,2)."],"MMAP-P0-100-2408-n29":[`Zdarzeniami elementarnymi są wszystkie uporządkowane pary liczb (x,y), gdzie
+y = 2
+Zatem B = (6,2).`],"MMAP-P0-100-2408-n29":[`Zdarzeniami elementarnymi są wszystkie uporządkowane pary liczb (x,y), gdzie
 x ∈ {0,4,5,7,9} oraz y ∈ {1,2,3}.`,`Liczbę wszystkich zdarzeń elementarnych obliczamy, korzystając z reguły mnożenia.
 Moc zbioru Ω jest równa 5 ∙ 3 = 15.`,`Zdarzeniu A sprzyjają następujące zdarzenia elementarne: (7,3),(9,1),(9,2),(9,3), więc
 moc zbioru A jest równa 4.`,"Zatem prawdopodobieństwo zdarzenia A jest równe 4/15 ."],"MMAP-P0-100-2408-n30":[`Ponieważ x + y = 12, więc y = 12 − x.
 Wyrażenie 2x^2 + y^2 zapisujemy jako funkcję f jednej zmiennej x. W tym celu
 podstawiamy y = 12 − x i otrzymujemy`,`f(x) = 2x^2 + (12 − x)^2 = 2x^2 + 144 − 24x + x^2 = 3x^2 − 24x + 144
-cej arkuszy znajdziesz na stronie: arkusze.plWyznaczamy dziedzinę funkcji f. Z warunków zadania wynika, że
-ę`,`Wi x ≥ 0 i y ≥ 0
-Zatem
-x ≥ 0 oraz 12 − x ≥ 0`,`x ≥ 0 oraz x ≤ 12
-Zmienna x może przyjmować wartości z przedziału [0,12].
-Wykresem funkcji f jest fragment paraboli skierowanej ramionami do góry.`,`Obliczamy pierwszą współrzędną wierzchołka paraboli:
-p = − −24/(2⋅3) = 4 ∈ [0,12]
-Zatem funkcja f przyjmuje wartość najmniejszą dla argumentu 4.`,`Wobec tego wartość wyrażenia 2x^2 + y^2 jest najmniejsza dla x = 4 oraz y = 12 − 4 = 8.
-Obliczamy najmniejszą wartość wyrażenia 2x^2 + y^2 :
+Wyznaczamy dziedzinę funkcji f. Z warunków zadania wynika, że
+x ≥ 0 i y ≥ 0`,`Zatem
+x ≥ 0 oraz 12 − x ≥ 0
+x ≥ 0 oraz x ≤ 12`,`Zmienna x może przyjmować wartości z przedziału [0,12].
+Wykresem funkcji f jest fragment paraboli skierowanej ramionami do góry.
+Obliczamy pierwszą współrzędną wierzchołka paraboli:`,`p = − −24/(2⋅3) = 4 ∈ [0,12]
+Zatem funkcja f przyjmuje wartość najmniejszą dla argumentu 4.
+Wobec tego wartość wyrażenia 2x^2 + y^2 jest najmniejsza dla x = 4 oraz y = 12 − 4 = 8.`,`Obliczamy najmniejszą wartość wyrażenia 2x^2 + y^2 :
 f(4) = 3 ⋅ 4^2 − 24 ⋅ 4 + 144 = 96`],"MMAP-P0-100-2506-n5":[`Ponieważ liczba całkowita a przy dzieleniu przez 5 daje resztę 1, natomiast liczba
 całkowita b przy dzieleniu przez 5 daje resztę 4, więc liczby a i b możemy zapisać`,`w postaci: a = 5k + 1, gdzie k ∈ Z, oraz b = 5l + 4, gdzie l ∈ Z.
-Wtedy`,`cej arkuszy znajdziesz na stronie: arkusze.pla^2 − b^2 = (5k + 1)^2 − (5l + 4)^2 = 25k^2 + 10k + 1 − 25l^2 − 40l − 16 =
-ę`,`Wi
+Wtedy`,`a^2 − b^2 = (5k + 1)^2 − (5l + 4)^2 = 25k^2 + 10k + 1 − 25l^2 − 40l − 16 =
 = 25k^2 + 10k − 25l^2 − 40l − 15 = 5 ⋅ (5k^2 + 2k − 5l^2 − 8l − 3)`,`Liczba 5k^2 + 2k − 5l^2 − 8l − 3 jest całkowita, co oznacza, że liczba a^2 − b^2 jest
 podzielna przez 5.`,"To należało wykazać."],"MMAP-P0-100-2506-n8":[`Oznaczmy:
-x – liczba drzew posadzonych w pierwszym sadzie,
-y – liczba drzew posadzonych w drugim sadzie.`,`Po uwzględnieniu warunków zadania otrzymujemy:
-x + y = 1410 oraz 0,85y = 0,70 ⋅ 0,80x
+x – liczba drzew posadzonych w pierwszym sadzie,`,`y – liczba drzew posadzonych w drugim sadzie.
+Po uwzględnieniu warunków zadania otrzymujemy:`,`x + y = 1410 oraz 0,85y = 0,70 ⋅ 0,80x
 Z pierwszego z tych równań wyznaczamy y = 1410 − x i podstawiamy w miejsce y do`,`drugiego z równań, dzięki czemu otrzymujemy:
-0,85 ⋅ (1410 − x) = 0,70 ⋅ 0,80x
-1198,5 − 0,85x = 0,56x`,`1,41x = 1198,5
-x = 850
-W maju 2024 roku w pierwszym sadzie posadzono 850 drzew.`,`cej arkuszy znajdziesz na stronie: arkusze.pl
-ę
-Wi`],"MMAP-P0-100-2506-n13":[`Wykres funkcji f jest symetryczny względem prostej o równaniu x = −1, zatem drugie
-cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi miejsce zerowe funkcji f jest równe x2 = −3.
-Korzystamy ze wzoru na postać iloczynową funkcji kwadratowej i zapisujemy:`,`f(x) = a(x − 1)(x + 3), gdzie a ≠ 0
-Punkt (2,15) leży na wykresie funkcji f, zatem dla argumentu 2 funkcja f przyjmuje
+0,85 ⋅ (1410 − x) = 0,70 ⋅ 0,80x`,`1198,5 − 0,85x = 0,56x
+1,41x = 1198,5`,`x = 850
+W maju 2024 roku w pierwszym sadzie posadzono 850 drzew.`],"MMAP-P0-100-2506-n13":[`Wykres funkcji f jest symetryczny względem prostej o równaniu x = −1, zatem drugie
+miejsce zerowe funkcji f jest równe x2 = −3.
+Korzystamy ze wzoru na postać iloczynową funkcji kwadratowej i zapisujemy:
+f(x) = a(x − 1)(x + 3), gdzie a ≠ 0`,`Punkt (2,15) leży na wykresie funkcji f, zatem dla argumentu 2 funkcja f przyjmuje
 wartość 15. Stąd otrzymujemy:
-f(2) = 15`,`a(2 − 1)(2 + 3) = 15
-5a = 15
+f(2) = 15
+a(2 − 1)(2 + 3) = 15`,`5a = 15
 a = 3
-Zapisujemy wzór funkcji f w postaci iloczynowej:`,`f(x) = 3(x − 1)(x + 3)
-Przekształcamy wzór funkcji f do postaci kanonicznej:
+Zapisujemy wzór funkcji f w postaci iloczynowej:
+f(x) = 3(x − 1)(x + 3)`,`Przekształcamy wzór funkcji f do postaci kanonicznej:
 f(x) = 3(x − 1)(x + 3) = 3(x^2 + 2x − 3) = 3(x^2 + 2x + 1 − 4) =
-= 3[(x + 1)^2 − 4] = 3(x + 1)^2 − 12`,`Uwaga.
-Postać kanoniczną funkcji f możemy też uzyskać, obliczając współrzędne wierzchołka
+= 3[(x + 1)^2 − 4] = 3(x + 1)^2 − 12
+Uwaga.`,`Postać kanoniczną funkcji f możemy też uzyskać, obliczając współrzędne wierzchołka
 paraboli będącej wykresem tej funkcji. Ponieważ osią symetrii tej paraboli jest prosta
-o równaniu x = −1, więc pierwsza współrzędna wierzchołka paraboli jest równa p = −1.`,`Druga współrzędna wierzchołka paraboli jest równa
-q = f(−1) = 3(−1 − 1)(−1 + 3) = −12
+o równaniu x = −1, więc pierwsza współrzędna wierzchołka paraboli jest równa p = −1.
+Druga współrzędna wierzchołka paraboli jest równa`,`q = f(−1) = 3(−1 − 1)(−1 + 3) = −12
 Stąd otrzymujemy postać kanoniczną funkcji f: f(x) = 3(x + 1)^2 − 12.`],"MMAP-P0-100-2506-n22":["Prosta l jest równoległa do prostej k, zatem współczynnik kierunkowy prostej l jest równy 5.","Ponadto prosta l przecina oś Oy w punkcie (0,−4), zatem równanie prostej l ma","postać: y = 5x − 4.","Punkt o współrzędnych (p,2) należy do prostej l, stąd:","2 = 5p − 4","p = 6/5"],"MMAP-P0-100-2506-n24":[`Przyjmijmy oznaczenia jak na rysunku, przy czym niech a < b < c.
 c
 b`,`a
@@ -1458,9 +1433,7 @@ Stąd:`,`x1 = (−(−38)−√4)/(2⋅15) = 6/5 ∉ ( 5/4 ,+∞)
 x2 = (−(−38)+√4)/(2⋅15) = 4/3 ∈ ( 5/4 ,+∞)
 Ponadto oraz 4/3 ≠ 8. Zatem jedynym rozwiązaniem równania 3/(3x−7) = (5x)/(x−8)`,`((4/3 ≠ 7/3)/5)/(()
 w zbiorze ,+∞) jest liczba 4/3 .
-4`,`cej arkuszy znajdziesz na stronie: arkusze.pl
-ę
-Wi`],"MMAP-P0-100-2508-n11":[`Po uwzględnieniu warunków zadania otrzymujemy:
+4`],"MMAP-P0-100-2508-n11":[`Po uwzględnieniu warunków zadania otrzymujemy:
 x + y = 75 oraz 11x + 7,98y = 752,52`,`Z pierwszego z tych równań wyznaczamy y = 75 − x i podstawiamy w miejsce y do
 drugiego z równań, w wyniku czego otrzymujemy:`,`11x + 7,98 ⋅ (75 − x) = 752,52
 11x + 598,5 − 7,98x = 752,52`,`3,02x = 154,02
@@ -1470,8 +1443,8 @@ H – wysokość graniastosłupa.
 F
 D E`,`H
 C
-cej arkuszy znajdziesz na stronie: arkusze.pl 2√3
-(ę)/Wi 60°
+2√3
+60°
 A a B`,`Zauważamy, że a > 0 i H > 0.
 Podstawą graniastosłupa jest trójkąt równoboczny, stąd:
 2√3 = (a√3)/2
@@ -1503,59 +1476,49 @@ x + x 80 + (−24)
 1 2`,`p = = = 28 ∈ {0,1,2,... ,80}
 2 2
 To oznacza, że dobowy przychód hotelu będzie największy, gdy x = 28.`,`Obliczamy cenę wynajęcia pokoju, dla której przychód hotelu będzie największy:
-120 + 5x = 120 + 5 ⋅ 28 = 260 zł
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`ę
-Wi`],"MMAP-P0-100-2603-n5":[`Korzystamy z własności działań na potęgach oraz ze wzoru na różnicę kwadratów
+120 + 5x = 120 + 5 ⋅ 28 = 260 zł`],"MMAP-P0-100-2603-n5":[`Korzystamy z własności działań na potęgach oraz ze wzoru na różnicę kwadratów
 i otrzymujemy:`,`2501^4 − 2499^4 = (2501^2 )^2 − (2499^2 )^2 = (2501^2 − 2499^2 )(2501^2 + 2499^2 ) =
 = (2501 − 2499)(2501 + 2499)(2501^2 + 2499^2 ) =`,`= 2 ⋅ 5000 ⋅ (2501^2 + 2499^2 ) = 10000 ⋅ (2501^2 + 2499^2 )
 Liczba 2501^2 + 2499^2 jest liczbą całkowitą, zatem liczba 2501^4 − 2499^4 jest podzielna`,"przez 10000."],"MMAP-P0-100-2603-n12":[`Zauważmy, że trójkąt ABC jest równoramienny. Podstawą tego trójkąta jest odcinek AB,
 natomiast wysokością jest odcinek, którego długość jest równa rzędnej punktu C.
 Obliczamy wyróżnik trójmianu −16x^2 + 40x + 11:`,`Δ = 40^2 − 4 ⋅ (−16) ⋅ 11 = 1600 + 704 = 2304
-cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi Obliczamy miejsca zerowe funkcji f:`,`x1 = −40−√2304/(2⋅(−16)) = −88/−32 = 11/4
-x2 = (−40+√2304)/(2⋅(−16)) = 8/−32 = − 1/4
-Obliczamy długość podstawy AB trójkąta ABC:`,`|AB| = 11/4 − (− 1/4 ) = 12/4 = 3
-Korzystamy ze wzoru na drugą współrzędną wierzchołka paraboli i obliczamy rzędną punktu
-C = (p,q):`,`q = −2304/(4⋅(−16)) = −2304/−64 = 36
-Próbny egzamin maturalny z matematyki na poziomie podstawowym – marzec 2026 r.
-Obliczamy pole trójkąta ABC:`,"PABC = 1/2 ⋅ 3 ⋅ 36 = 54"],"MMAP-P0-100-2603-n14":[`Obliczamy piąty wyraz ciągu (a ):
+Obliczamy miejsca zerowe funkcji f:
+x1 = −40−√2304/(2⋅(−16)) = −88/−32 = 11/4`,`x2 = (−40+√2304)/(2⋅(−16)) = 8/−32 = − 1/4
+Obliczamy długość podstawy AB trójkąta ABC:
+|AB| = 11/4 − (− 1/4 ) = 12/4 = 3`,`Korzystamy ze wzoru na drugą współrzędną wierzchołka paraboli i obliczamy rzędną punktu
+C = (p,q):
+q = −2304/(4⋅(−16)) = −2304/−64 = 36`,`Obliczamy pole trójkąta ABC:
+PABC = 1/2 ⋅ 3 ⋅ 36 = 54`],"MMAP-P0-100-2603-n14":[`Obliczamy piąty wyraz ciągu (a ):
 n`,`a5 = (3⋅5+9)/(5+1) = 24/6 = 4
 Z warunków zadania wynika, że liczby 4, 2x^2 , 3x^2 + 5 są kolejnymi wyrazami ciągu`,`arytmetycznego. Z własności ciągu arytmetycznego otrzymujemy:
 4 + 3x^2 + 5`,`= 2x^2
 2`,`3x^2 + 9 = 4x^2
 x^2 = 9`,"Zatem x = −3 lub x = 3."],"MMAP-P0-100-2603-n17":[`Korzystamy z jedynki trygonometrycznej i obliczamy cosα:
 2
-1
-( ) + cos^2 α = 1`,`√3
-1
-+ cos^2 α = 1
-3`,`cej arkuszy znajdziesz na stronie: arkusze.pl
-ę
-2
-Wi cos^2 α =`,`3
-Ponieważ kąt o mierze α jest rozwarty, to cosα < 0. Zatem
-cosα = −√ 2/3 = − √2/√3 ⋅ √3/√3 = − √6/3
-Korzystamy ze związku między funkcjami trygonometrycznymi tego samego kąta i obliczamy`,`wartość wyrażenia (3sinα)/(tgα) :
-(3sinα)/(tgα) = 3sinα ⋅ 1/(tgα) = 3sinα ⋅ (cosα)/(sinα) = 3cosα = 3 ⋅ (− √6/3 ) = −√6
-Próbny egzamin maturalny z matematyki na poziomie podstawowym – marzec 2026 r.`],"MMAP-P0-100-2603-n21":[`Przyjmijmy następujące oznaczenia:
+1`,`( ) + cos^2 α = 1
+√3
+1`,`+ cos^2 α = 1
+3
+2`,`cos^2 α =
+3
+Ponieważ kąt o mierze α jest rozwarty, to cosα < 0. Zatem`,`cosα = −√ 2/3 = − √2/√3 ⋅ √3/√3 = − √6/3
+Korzystamy ze związku między funkcjami trygonometrycznymi tego samego kąta i obliczamy
+wartość wyrażenia (3sinα)/(tgα) :`,"(3sinα)/(tgα) = 3sinα ⋅ 1/(tgα) = 3sinα ⋅ (cosα)/(sinα) = 3cosα = 3 ⋅ (− √6/3 ) = −√6"],"MMAP-P0-100-2603-n21":[`Przyjmijmy następujące oznaczenia:
 |CD| = a (zatem |AB| = 2a)
 |∡DAB| = |∡ABC| = 2α.
-Ponieważ przekątna AC zawiera się w dwusiecznej kąta DAB, to |∡DAC| = |∡CAB| = α.
-Kąty CAB i ACD są naprzemianległe oraz AB||CD, zatem |∡ACD| = α.`,`Oznacza to, że trójkąt ACD jest równoramienny oraz |AD| = |CD| = a.
+Ponieważ przekątna AC zawiera się w dwusiecznej kąta DAB, to |∡DAC| = |∡CAB| = α.`,`Kąty CAB i ACD są naprzemianległe oraz AB||CD, zatem |∡ACD| = α.
+Oznacza to, że trójkąt ACD jest równoramienny oraz |AD| = |CD| = a.
 Zatem również |BC| = a.
-Niech E będzie spodkiem wysokości trapezu ABCD poprowadzonej z wierzchołka C
-(zobacz rysunek). Z własności trapezu równoramiennego obliczamy długość odcinka EB:
-|EB| = (|AB|−|CD|)/2 = (2a−a)/2 = 1/2 a`,`D a C
+Niech E będzie spodkiem wysokości trapezu ABCD poprowadzonej z wierzchołka C`,`(zobacz rysunek). Z własności trapezu równoramiennego obliczamy długość odcinka EB:
+|EB| = (|AB|−|CD|)/2 = (2a−a)/2 = 1/2 a
+D a C
+α`,`a a
 α
-a a
-α
-2α`,`α
-A 2a E B
+2α
+α`,`A 2a E B
 1/2 a
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę W trójkącie prostokątnym EBC mamy`,`Wi
-|EB| 1/2 a 1
-cos2α = = =
+W trójkącie prostokątnym EBC mamy
+|EB| 1/2 a 1`,`cos2α = = =
 |BC| a 2
 Zatem kąt ostry DAB ma miarę równą 60°. To należało wykazać.`],"MMAP-P0-100-2603-n24":[`Punkty A oraz C przekształcamy przez symetrię osiową względem osi Oy i otrzymujemy
 współrzędne punktów A′ oraz C′, które są końcami przekątnej kwadratu A′B′C′D′:
@@ -1598,42 +1561,35 @@ Obliczamy wyróżnik Δ trójmianu kwadratowego 8x^2 + 10x + 3:
 Δ = 10^2 − 4 ⋅ 8 ⋅ 3 = 100 − 96 = 4`,`Stąd:
 x1 = −10−√4/(2⋅8) = − 3/4 ∈ (−∞,− 2/3 )
 x2 = (−10+√4)/(2⋅8) = − 1/2 ∉ (−∞,− 2/3 )`,`Zatem jedynym rozwiązaniem równania (3x+4)/(x−1) = (x+3)/(3x) w zbiorze (−∞,− 2/3 )
-jest liczba (− 3/4 ).`],"MMAP-P0-100-2606-n15":[`cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi Sposób I`,`Z treści zadania wynika, że 7 + a2 + a3 + a4 = 54.
+jest liczba (− 3/4 ).`],"MMAP-P0-100-2606-n15":[`Z treści zadania wynika, że 7 + a2 + a3 + a4 = 54.
 Stąd i ze wzoru na n-ty wyraz ciągu arytmetycznego otrzymujemy równanie:`,`7 + 7 + r + 7 + 2r + 7 + 3r = 54
 28 + 6r = 54`,`6r = 26
 r = 13/3`,`Zatem:
 a2 = 7 + r = 7 + 13/3 = 34/3`],"MMAP-P0-100-2606-n20":[`Niech |∡CAB| = α oraz |∡ABE| = β (zobacz rysunek). Wtedy tezę możemy zapisać
 w postaci α = 2β.
 C
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę`,`Wi
-E
-α
+E`,`α
 β
-A D B`,`Z równości |DB| = |DE| wynika, że trójkąt DBE jest równoramienny. Stąd:
-|∡BED| = |∡DBE| = β
+A D B
+Z równości |DB| = |DE| wynika, że trójkąt DBE jest równoramienny. Stąd:`,`|∡BED| = |∡DBE| = β
 Zatem z twierdzenia o sumie miar kątów wewnętrznych trójkąta wynika, że:
 |∡EDB| = 180° − 2β
 Trójkąt ADC jest prostokątny i punkt E jest środkiem jego przeciwprostokątnej (tzn. że`,`punkt E jest środkiem okręgu opisanego na trójkącie ADC), więc:
 |AE| = |DE| = |CE|
 Stąd wynika, że trójkąt ADE jest równoramienny, zatem:
-|∡ADE| = |∡EAD| = α
-Kąty ADE i EDB są przyległe, więc:`,`α = |∡ADE| = 180° − |∡EDB| = 180° − (180° − 2β) = 2β
+|∡ADE| = |∡EAD| = α`,`Kąty ADE i EDB są przyległe, więc:
+α = |∡ADE| = 180° − |∡EDB| = 180° − (180° − 2β) = 2β
 Zatem α = 2β. To kończy dowód.
-Uwaga.
-Równość |∡ADE| = 2β możemy też otrzymać, korzystając z twierdzenia o kącie
+Uwaga.`,`Równość |∡ADE| = 2β możemy też otrzymać, korzystając z twierdzenia o kącie
 zewnętrznym trójkąta.`],"MMAP-P0-100-2606-n22":[`Punkt A jest punktem wspólnym prostych AB i AD, zatem współrzędne tego punktu są
 rozwiązaniem układu równań:
-y = 1/2 x + 9
-{`,`cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi y = 4x − 5
-Stąd:
-1/2 x + 9 = 4x − 5`,`7/2 x = 14
-x = 4
-y = 11
-Zatem A = (4,11).`,`Punkt K jest środkiem odcinka AB, więc:
-(4+xB)/2 = 10 oraz (11+yB)/2 = 14
+y = 1/2 x + 9`,`{
+y = 4x − 5
+Stąd:`,`1/2 x + 9 = 4x − 5
+7/2 x = 14
+x = 4`,`y = 11
+Zatem A = (4,11).
+Punkt K jest środkiem odcinka AB, więc:`,`(4+xB)/2 = 10 oraz (11+yB)/2 = 14
 xB = 16 oraz yB = 17
 Zatem B = (16,17).`,`Punkt S = (xS,yS) jest środkiem odcinka BD, więc:
 xS = (16+6)/2 = 11 oraz (17+19)/2 = 18
@@ -1656,10 +1612,8 @@ r
 cos30° = (|AB|)/(|BD|) = (2r)/4 =`,`3 2 3
 √ √
 Stąd:
-cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi`,`r = 2√3 ⋅ cos30° = 2√3 ⋅ √3/2 = 3
-Obliczamy objętość V walca:
-V = πr^2 H = π ⋅ 3^2 ⋅ 2√3 = 18π√3
+r = 2√3 ⋅ cos30° = 2√3 ⋅ √3/2 = 3
+Obliczamy objętość V walca:`,`V = πr^2 H = π ⋅ 3^2 ⋅ 2√3 = 18π√3
 Obliczamy pole powierzchni całkowitej Pc walca:
 Pc = 2πr^2 + 2πrH = 2π ⋅ 3^2 + 2π ⋅ 3 ⋅ 2√3 = 18π + 12π√3`],"MMAP-P0-100-2606-n31":[`Zdarzeniami elementarnymi są wszystkie uporządkowane pary liczb (x,y), gdzie
 x,y ∈ {2,3,4,5,6,7} i x ≠ y.`,`Liczbę wszystkich zdarzeń elementarnych obliczamy, korzystając z reguły mnożenia:
@@ -1669,33 +1623,27 @@ x,y ∈ {2,3,4,5,6,7} i x ≠ y.`,`Liczbę wszystkich zdarzeń elementarnych obl
 D 4 C
 |CF| = x
 (|EB|=2x)/(|AE|=4−2x) x
-|BF| = 4 − x
-F`,`(zobacz rysunek).
+|BF| = 4 − x`,`F
+(zobacz rysunek).
 4
 4 − x
 A 4 − 2x E 2x B
-Wówczas pola trójkątów EBF, FCD, DAE w zależności od zmiennej x są równe:
-1
-P = ⋅ 2x ⋅ (4 − x) = 4x − x^2`,`EBF
+Wówczas pola trójkątów EBF, FCD, DAE w zależności od zmiennej x są równe:`,`1
+P = ⋅ 2x ⋅ (4 − x) = 4x − x^2
+EBF
 2
-1
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę P = ⋅ 4 ⋅ x = 2x
-FCD
-Wi 2/1`,`P = ⋅ 4 ⋅ (4 − 2x) = 8 − 4x
+PFCD = 1/2 ⋅ 4 ⋅ x = 2x
+1`,`P = ⋅ 4 ⋅ (4 − 2x) = 8 − 4x
 DAE
 2
 Pole P trójkąta DEF jest różnicą pola kwadratu ABCD i sumy pól trójkątów EBF, FCD
 oraz DAE. Zatem:
-P(x) = 4^2 − (4x − x^2 + 2x + 8 − 4x)
-P(x) = 16 − (−x^2 + 2x + 8)`,`P(x) = x^2 − 2x + 8
+P(x) = 4^2 − (4x − x^2 + 2x + 8 − 4x)`,`P(x) = 16 − (−x^2 + 2x + 8)
+P(x) = x^2 − 2x + 8
 Wykresem funkcji P jest fragment paraboli skierowanej ramionami do góry.
 Obliczamy pierwszą współrzędną wierzchołka tej paraboli:
 p = (−(−2))/(2⋅1) = 1 ∈ (0,2)
-Zatem funkcja P przyjmuje wartość najmniejszą dla argumentu 1.
-Pole trójkąta DEF jest najmniejsze, gdy |CF| = 1.
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`ę
-Wi`],"MMAP-P0-100-2608-n5":["Ponieważ liczba n jest nieparzysta, więc zapisujemy ją w postaci n = 2l + 1, gdzie l ∈ Z.","Wówczas:","3n^2 + 6n + 15 = 3(2l + 1)^2 + 6(2l + 1) + 15 = 3(4l^2 + 4l + 1) + 12l + 6 + 15 =","= 12l^2 + 12l + 3 + 12l + 21 = 12l^2 + 24l + 24 = 12 ⋅ (l^2 + 2l + 2)","Ponieważ l ∈ Z, więc również suma l^2 + 2l + 2 jest liczbą całkowitą.","Zatem iloczyn 12 ⋅ (l^2 + 2l + 2) jest podzielny przez 12. To należało wykazać."],"MMAP-P0-100-2608-n10":[`Po uwzględnieniu warunków zadania otrzymujemy:
+Zatem funkcja P przyjmuje wartość najmniejszą dla argumentu 1.`,"Pole trójkąta DEF jest najmniejsze, gdy |CF| = 1."],"MMAP-P0-100-2608-n5":["Ponieważ liczba n jest nieparzysta, więc zapisujemy ją w postaci n = 2l + 1, gdzie l ∈ Z.","Wówczas:","3n^2 + 6n + 15 = 3(2l + 1)^2 + 6(2l + 1) + 15 = 3(4l^2 + 4l + 1) + 12l + 6 + 15 =","= 12l^2 + 12l + 3 + 12l + 21 = 12l^2 + 24l + 24 = 12 ⋅ (l^2 + 2l + 2)","Ponieważ l ∈ Z, więc również suma l^2 + 2l + 2 jest liczbą całkowitą.","Zatem iloczyn 12 ⋅ (l^2 + 2l + 2) jest podzielny przez 12. To należało wykazać."],"MMAP-P0-100-2608-n10":[`Po uwzględnieniu warunków zadania otrzymujemy:
 8x + 4y = 82 oraz 3x + 9y = 60`,`Z pierwszego z tych równań wyznaczamy y = 20,5 − 2x i podstawiamy w miejsce y do
 drugiego z równań, w wyniku czego otrzymujemy:`,`3x + 9 ⋅ (20,5 − 2x) = 60
 3x + 184,5 − 18x = 60`,`15x = 124,5
@@ -1714,9 +1662,7 @@ Zatem:
 9`,`a = 9 − ⋅ (−6) = 36
 1
 2
-Pierwszy wyraz ciągu (an) jest równy 36, a różnica tego ciągu jest równa (−6).`,`cej arkuszy znajdziesz na stronie: arkusze.pl
-ę
-Wi`],"MMAP-P0-100-2608-n19":[`We wszystkich poniższych rozwiązaniach przyjmujemy następujące oznaczenia (zobacz
+Pierwszy wyraz ciągu (an) jest równy 36, a różnica tego ciągu jest równa (−6).`],"MMAP-P0-100-2608-n19":[`We wszystkich poniższych rozwiązaniach przyjmujemy następujące oznaczenia (zobacz
 rysunek):
 • a = |AB|
 • b = |CD|
@@ -1730,41 +1676,32 @@ h
 A E B
 a`,`Z treści zadania wiemy, że cosα = 12/13 , więc:
 (|EB|)/(|BD|) = 12/13
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę Zatem:
-Wi`,`|EB| = 12/13 ⋅ 39 = 36
-Z twierdzenia Pitagorasa dla trójkąta EBD obliczamy wysokość trapezu ABCD:
-√
+Zatem:
+|EB| = 12/13 ⋅ 39 = 36
+Z twierdzenia Pitagorasa dla trójkąta EBD obliczamy wysokość trapezu ABCD:`,`√
 h = |DE| = √|BD|^2 − |EB|^2 = 39^2 − 36^2 = √225 = 15
-Długości podstaw trapezu różnią się o 40, stąd otrzymujemy długość odcinka AE:`,`|AE| = (a−b)/2 = 40/2 = 20
-Z twierdzenia Pitagorasa dla trójkąta AED obliczamy długość ramienia trapezu:
-c = |AD| = √|AE|^2 + |DE|^2 = √20^2 + 15^2 = √625 = 25`],"MMAP-P0-100-2608-n30":[`Z warunków zadania otrzymujemy:
+Długości podstaw trapezu różnią się o 40, stąd otrzymujemy długość odcinka AE:
+|AE| = (a−b)/2 = 40/2 = 20
+Z twierdzenia Pitagorasa dla trójkąta AED obliczamy długość ramienia trapezu:`,"c = |AD| = √|AE|^2 + |DE|^2 = √20^2 + 15^2 = √625 = 25"],"MMAP-P0-100-2608-n30":[`Z warunków zadania otrzymujemy:
 2r + H = 10
-H = 10 − 2r
-cej arkuszy znajdziesz na stronie: arkusze.plPole P powierzchni bocznej walca jest równe:`,`ę
-Wi
+H = 10 − 2r`,`Pole P powierzchni bocznej walca jest równe:
 P = 2πrH
 więc wzór funkcji P zmiennej r ma postać:`,`P(r) = 2πr ⋅ (10 − 2r)
 P(r) = −4πr^2 + 20πr
-Wyznaczamy dziedzinę funkcji P. Z warunków zadania wynika, że:
-r > 0 oraz H = 10 − 2r > 0`,`Zatem:
-r > 0 oraz r < 5
-Zmienna r może przyjmować wartości z przedziału (0,5).
-Ponieważ we wzorze funkcji P współczynnik przy drugiej potędze zmiennej r jest ujemny,`,`więc wykresem funkcji P jest fragment paraboli skierowanej ramionami do dołu.
-Obliczamy pierwszą współrzędną wierzchołka tej paraboli:
+Wyznaczamy dziedzinę funkcji P. Z warunków zadania wynika, że:`,`r > 0 oraz H = 10 − 2r > 0
+Zatem:
+r > 0 oraz r < 5`,`Zmienna r może przyjmować wartości z przedziału (0,5).
+Ponieważ we wzorze funkcji P współczynnik przy drugiej potędze zmiennej r jest ujemny,
+więc wykresem funkcji P jest fragment paraboli skierowanej ramionami do dołu.`,`Obliczamy pierwszą współrzędną wierzchołka tej paraboli:
 p = (−20π)/(2⋅(−4π)) = 5/2 ∈ (0,5)
-Zatem funkcja P przyjmuje wartość największą dla argumentu 5/2 .`,`cej arkuszy znajdziesz na stronie: arkusze.pl
-ę
-Wi`],"MMAP-R0-100-2306-n1":[`Obliczamy a:
-log2 45 log2 45 log2 45^2
-a = 4 = (2^2 ) = 2 = 45^2 = 2025`,`Więcej arkuszy znajdziesz na stronie: arkusze.pl
-Stosujemy wzór na zamianę postawy logarytmu i obliczamy b:
-b = log32023/log = log32023/log32023 = log3 9 = 2`,`2023
-9
+Zatem funkcja P przyjmuje wartość największą dla argumentu 5/2 .`],"MMAP-R0-100-2306-n1":[`Obliczamy a:
+log2 45 log2 45 log2 45^2`,`a = 4 = (2^2 ) = 2 = 45^2 = 2025
+Stosujemy wzór na zamianę postawy logarytmu i obliczamy b:`,`b = log32023/log = log32023/log32023 = log3 9 = 2
+2023`,`9
 log3 9`,`Zatem a − b = 2023.
-1
-Rozporządzenie Ministra Edukacji i Nauki z dnia 10 czerwca 2022 r. w sprawie wymagań egzaminacyjnych dla`,"egzaminu maturalnego przeprowadzanego w roku szkolnym 2022/2023 i 2023/2024 (Dz.U. poz. 1246)."],"MMAP-R0-100-2306-n2":[`Liczba wszystkich sposobów ustawienia n osób w kolejce jest równa n!.
-Więcej arkuszy znajdziesz na stronie: arkusze.plLiczbę wszystkich tych ciągów, w których Ania i jej dwóch znajomych zajmują trzy sąsiednie
+1`,`Rozporządzenie Ministra Edukacji i Nauki z dnia 10 czerwca 2022 r. w sprawie wymagań egzaminacyjnych dla
+egzaminu maturalnego przeprowadzanego w roku szkolnym 2022/2023 i 2023/2024 (Dz.U. poz. 1246).`],"MMAP-R0-100-2306-n2":[`Liczba wszystkich sposobów ustawienia n osób w kolejce jest równa n!.
+Liczbę wszystkich tych ciągów, w których Ania i jej dwóch znajomych zajmują trzy sąsiednie
 miejsca, możemy obliczyć, traktując Anię i jej dwóch znajomych jak „jedną osobę”.
 W rezultacie mamy ustawić ciąg złożony z n − 2 osób, co można zrobić na (n − 2)!`,`sposobów. Na ustalonych trzech miejscach Anię i jej dwóch znajomych możemy ustawić na
 3! sposobów, więc liczba wszystkich tych ciągów, w których Ania i jej dwóch znajomych
@@ -1778,40 +1715,36 @@ Uwaga.
 Liczbę wszystkich ciągów, w których Ania i jej dwóch znajomych zajmują trzy kolejne miejsca,`,`możemy obliczyć też w następujący sposób.
 Trzy kolejne miejsca spośród n miejsc możemy wybrać na n − 2 sposoby. Na wybranych
 trzech miejscach Anię i jej dwóch znajomych możemy ustawić na 3! sposobów, a na
-pozostałych n − 3 miejscach możemy pozostałe osoby ustawić na (n − 3)! sposobów.`,`Zatem liczba szukanych ciągów jest równa (n − 2) ∙ 3! ∙ (n − 3)! = (n − 2)! ∙ 3!
-Więcej arkuszy znajdziesz na stronie: arkusze.pl`],"MMAP-R0-100-2306-n3":[`Określamy prawdopodobieństwo sukcesu (p) i porażki (q): p = 1/10 , q = 1 − p = 9/10 .
-Więcej arkuszy znajdziesz na stronie: arkusze.pl
-k`,`Niech S oznacza zdarzenie polegające na wystąpieniu awarii w godzinach porannych
-7
-dokładnie w k dniach spośród siedmiu rozpatrywanych (k ∈ {0,1,2}).`,`Obliczamy prawdopodobieństwo P wystąpienia awarii w godzinach porannych w co
-najwyżej dwóch dniach spośród siedmiu:
-P(A) = P(S^0 ) + P(S^1 ) + P(S^2 ) =`,`7 7 7
-0 7 1 6 2 5
-1 9 1 9 1 9`,`= ( 7/0 ) ⋅ ( ) ⋅ ( ) + ( 7/1 ) ⋅ ( ) ⋅ ( ) + ( 7/2 ) ⋅ ( ) ⋅ ( ) =
-10 10 10 10 10 10
-9^7 + 7 ⋅ 9^6 9^5 9 743 085`,`= = ≈ 0,97
-((+21⋅9)/7)/10 ((⋅165)/7 =)/10
+pozostałych n − 3 miejscach możemy pozostałe osoby ustawić na (n − 3)! sposobów.`,"Zatem liczba szukanych ciągów jest równa (n − 2) ∙ 3! ∙ (n − 3)! = (n − 2)! ∙ 3!"],"MMAP-R0-100-2306-n3":[`Określamy prawdopodobieństwo sukcesu (p) i porażki (q): p = 1/10 , q = 1 − p = 9/10 .
+k
+Niech S oznacza zdarzenie polegające na wystąpieniu awarii w godzinach porannych`,`7
+dokładnie w k dniach spośród siedmiu rozpatrywanych (k ∈ {0,1,2}).
+Obliczamy prawdopodobieństwo P wystąpienia awarii w godzinach porannych w co`,`najwyżej dwóch dniach spośród siedmiu:
+P(A) = P(S^0 ) + P(S^1 ) + P(S^2 ) =
+7 7 7`,`0 7 1 6 2 5
+1 9 1 9 1 9
+= ( 7/0 ) ⋅ ( ) ⋅ ( ) + ( 7/1 ) ⋅ ( ) ⋅ ( ) + ( 7/2 ) ⋅ ( ) ⋅ ( ) =`,`10 10 10 10 10 10
+9^7 + 7 ⋅ 9^6 9^5 9 743 085
+= = ≈ 0,97`,`((+21⋅9)/7)/10 ((⋅165)/7 =)/10
 10 000 000`],"MMAP-R0-100-2306-n4":[`Obliczamy odciętą x0 punktu P:
 18 = 2x^3 − 4x^2 + 9x0
 0 0
-2x^3 − 4x^2 + 9x0 − 18 = 0
-0 0`,`2x^2 (x − 2) + 9(x − 2) = 0
+2x^3 − 4x^2 + 9x0 − 18 = 0`,`0 0
+2x^2 (x − 2) + 9(x − 2) = 0
 0 0 0
-(2x^2 + 9)(x − 2) = 0
+(2x^2 + 9)(x − 2) = 0`,`0 0
+2x^2 + 9 = 0 lub x0 − 2 = 0
 0
-Więcej arkuszy znajdziesz na stronie: arkusze.pl^0`,`2x^2 + 9 = 0 lub x0 − 2 = 0
-0
-Ponieważ 2x^2 + 9 > 0 dla każdej liczby rzeczywistej x0, więc x0 = 2.
-0
-Wyznaczamy pochodną funkcji f:`,`′
-f (x) = 6x^2 − 8x + 9
-Wyznaczamy równanie kierunkowe stycznej do wykresu funkcji f w punkcie P.Obliczamy
+Ponieważ 2x^2 + 9 > 0 dla każdej liczby rzeczywistej x0, więc x0 = 2.`,`0
+Wyznaczamy pochodną funkcji f:
+′
+f (x) = 6x^2 − 8x + 9`,`Wyznaczamy równanie kierunkowe stycznej do wykresu funkcji f w punkcie P.Obliczamy
 współczynnik kierunkowy a w równaniu stycznej:
-′`,`a = f (2) = 17
-Obliczamy współczynnik b w równaniu stycznej:
+′
+a = f (2) = 17`,`Obliczamy współczynnik b w równaniu stycznej:
 18 = 17 ∙ 2 + b
 b = −16
-Styczna ma równanie y = 17x − 16.`,"Więcej arkuszy znajdziesz na stronie: arkusze.pl"],"MMAP-R0-100-2306-n5":[`16
+Styczna ma równanie y = 17x − 16.`],"MMAP-R0-100-2306-n5":[`16
 Przekształcamy nierówność a^2 + ≥ 12:
 a
 (a)/(a) + 16/(a) − (12a)/(a) ≥ 0`,`a^3
@@ -1832,13 +1765,12 @@ Z twierdzenia o odcinkach stycznych wnioskujemy, że |BD| = |BP| = x.
 Z założenia |CD| = 2 ∙ |BD| otrzymujemy |CD| = 2x. Z twierdzenia o odcinkach stycznych`,`wnioskujemy, że |CQ| = |CD| = 2x (zobacz rysunek).
 Q
 okrąg O`,`2x
-Więcej arkuszy znajdziesz na stronie: arkusze.pl
-C`,`2x
-D
-x`,`A B x P
-Ponieważ |AQ| = 5 ∙ |BP|, więc |AQ| = 5x. Ponownie z twierdzenia o odcinkach stycznych
-wnioskujemy, że |AP| = |AQ| = 5x.`,`Zatem |AC| = |AQ| − |CQ| = 5x − 2x = 3x oraz |BC| = |BD| + |CD| = x + 2x = 3x.
-Wobec tego |AC| = |BC|, więc trójkąt ABC jest równoramienny. To należało wykazać.`],"MMAP-R0-100-2306-n7":[`Pierwszy wyraz i iloraz tego szeregu są równe, odpowiednio, a1 = 2x oraz
+C
+2x`,`D
+x
+A B x P`,`Ponieważ |AQ| = 5 ∙ |BP|, więc |AQ| = 5x. Ponownie z twierdzenia o odcinkach stycznych
+wnioskujemy, że |AP| = |AQ| = 5x.
+Zatem |AC| = |AQ| − |CQ| = 5x − 2x = 3x oraz |BC| = |BD| + |CD| = x + 2x = 3x.`,"Wobec tego |AC| = |BC|, więc trójkąt ABC jest równoramienny. To należało wykazać."],"MMAP-R0-100-2306-n7":[`Pierwszy wyraz i iloraz tego szeregu są równe, odpowiednio, a1 = 2x oraz
 q = − 3/(x−1) . Ponieważ x ≠ 1 i x ≠ 0, to szereg ten jest zbieżny wtedy i tylko wtedy, gdy
 |− 3/(x−1) | < 1, czyli |x − 1| > 3. Stąd x ∈ (−∞,−2) ∪ (4,+∞).`,`Wtedy suma S tego szeregu jest skończona i równa
 a 2x 2x(x − 1)
@@ -1848,7 +1780,7 @@ Rozwiązujemy równanie (2x(x−1))/(x+2) =^15 w zbiorze (−∞,−2) ∪ (4,+�
 (2x(x−1))/(x+2) = 15/2
 4x(x − 1) = 15(x + 2)`,`4x^2 − 19x − 30 = 0
 x = − 5/4 ∉ (−∞,−2) ∪ (4,+∞) lub x = 6 ∈ (−∞,−2) ∪ (4,+∞)
-Zatem x = 6.`,"Więcej arkuszy znajdziesz na stronie: arkusze.pl"],"MMAP-R0-100-2306-n8":[`Zapisujemy równanie w postaci równoważnej, w której występuje tylko jedna funkcja
+Zatem x = 6.`],"MMAP-R0-100-2306-n8":[`Zapisujemy równanie w postaci równoważnej, w której występuje tylko jedna funkcja
 trygonometryczna zmiennej x:
 sin(5x) + cosx = 0`,`sin(5x) + sin( (π)/2 − x) = 0
 sin(5x) = −sin( (π)/2 − x)
@@ -1872,7 +1804,7 @@ rzeczywiste, gdy m ∈ (−∞,0) ∪ (0,^1 ) ∪ (1,+∞).
 9
 II etap
 1`,`Wyznaczymy wszystkie wartości m, dla których jest spełniony warunek: +^1 < 1.
-Więcej arkuszy znajdziesz na stronie: arkusze.pl x^21 x^22
+x^21 x^22
 1
 Przekształcamy nierówność +^1 < 1 do postaci, która pozwoli na bezpośrednie
 x^21 x^22
@@ -1928,30 +1860,29 @@ Z twierdzenia Pitagorasa dla trójkąta ASP otrzymujemy
 |AS|^2 = |AP|^2 + |PS|^2
 4^2 = h^2 + 1^2`,`h^2 = 15
 Z twierdzenia Pitagorasa dla trójkątów ABP i ADP otrzymujemy
-|AB|^2 = |AP|^2 + |PB|^2 oraz + |PD|^2
-Więcej arkuszy znajdziesz na stronie: arkusze.pl (|AD|)/2 (=|AP|)/2
-a^2 = h^2 + 5^2 oraz d = h + 3^2
+|AB|^2 = |AP|^2 + |PB|^2 oraz |AD|^2 = |AP|^2 + |PD|^2
+a^2 = h^2 + 5^2 oraz d^2 = h^2 + 3^2
 a^2 = 15 + 25 oraz d^2 = 15 + 9
-a = √40 = 2√10 oraz d = √24 = 2√6`,`Kąty DCA i ABD są równe, gdyż są to kąty wpisane oparte na tym samym łuku AD. Kąty
-DEC i BEA są równe, gdyż są to kąty wierzchołkowe. Zatem trójkąty DEC i BEA są
+a = √40 = 2√10 oraz d = √24 = 2√6
+Kąty DCA i ABD są równe, gdyż są to kąty wpisane oparte na tym samym łuku AD. Kąty`,`DEC i BEA są równe, gdyż są to kąty wierzchołkowe. Zatem trójkąty DEC i BEA są
 podobne (cecha kkk). Wynika stąd, że
 (|CD|)/(|DE|) = (|AB|)/(|AE|)
 (c)/2 = 2√10/4
 c = √10
-Z twierdzenia Pitagorasa dla trójkąta BCD otrzymujemy`,`|BD|^2 = |CD|^2 + |BC|^2
-8^2 = c^2 + b^2
+Z twierdzenia Pitagorasa dla trójkąta BCD otrzymujemy
+|BD|^2 = |CD|^2 + |BC|^2`,`8^2 = c^2 + b^2
 2
 64 = (√10) + b^2
-b = √54 = 3√6`],"MMAP-R0-100-2406-n2":[`Przekształcamy wyrażenie (|x−3|)/2 , korzystając ze wzoru na różnicę kwadratów i definicji
+b = √54 = 3√6
+Uwagi:`],"MMAP-R0-100-2406-n2":[`Przekształcamy wyrażenie (|x−3|)/2 , korzystając ze wzoru na różnicę kwadratów i definicji
 x −9
 wartości bezwzględnej:`,`−(x − 3) −1
 =
 ((|x−3|)/2 =)/(x)`,`− 9 (x − 3)(x + 3) x + 3
 dla każdego x ∈ (−3,3).
-Ponieważ lim (x + 3) = 6 oraz lim (−1) = −1, więc`,`cej arkuszy znajdziesz na stronie: arkusze.plx→3^(−) x→3^(−)
-ę
-Wi 1`,`lim/− ((|x−3|)/2 =−)/(x)
-− 9 6
+Ponieważ lim (x + 3) = 6 oraz lim (−1) = −1, więc`,`x→3^(−) x→3^(−)
+1
+lim/− ((|x−3|)/2 =−)/(x)`,`− 9 6
 x→3`],"MMAP-R0-100-2406-n3":[`Obliczamy odciętą x0 punktu P:
 5 = (2x0+1)/(x0−4)
 5x0 − 20 = 2x0 + 1
@@ -1967,35 +1898,29 @@ w punkcie P. Obliczamy współczynnik kierunkowy a w równaniu stycznej:
 ′`,`a = f (7) = −1
 Obliczamy współczynnik b w równaniu stycznej:
 5 = −1 ∙ 7 + b
-b = 12`,`Styczna ma równanie y = −x + 12.
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę
-Wi`],"MMAP-R0-100-2406-n4":[`Przyjmijmy następujące oznaczenia:
+b = 12`,"Styczna ma równanie y = −x + 12."],"MMAP-R0-100-2406-n4":[`Przyjmijmy następujące oznaczenia:
 A – zdarzenie polegające na wyrzuceniu trzech orłów z rzędu w dziesięciu rzutach monetą,
 B – zdarzenie polegające na wyrzuceniu trzech orłów w dziesięciu rzutach monetą,
 Ω – zbiór wszystkich zdarzeń elementarnych.
-Wynikiem każdego rzutu jest orzeł (o) lub reszka (r). Wynikiem doświadczenia losowego
-jest dziesięciowyrazowy ciąg o wyrazach ze zbioru {o,r}. Zatem liczba elementów zbioru Ω`,`jest równa 2^10 = 1024.
+Wynikiem każdego rzutu jest orzeł (o) lub reszka (r). Wynikiem doświadczenia losowego`,`jest dziesięciowyrazowy ciąg o wyrazach ze zbioru {o,r}. Zatem liczba elementów zbioru Ω
+jest równa 2^10 = 1024.
 Obliczamy liczbę elementów zbioru B: |B| = (^10 ) = 120.
 3
-Zdarzenie A ∩ B polega na wyrzuceniu w dziesięciu rzutach dokładnie trzech orłów i to
-trzech orłów z rzędu. Obliczamy liczbę elementów zbioru A ∩ B: |A ∩ B| = 8.
-Obliczamy prawdopodobieństwo P(A|B):`,`|A ∩ B|
+Zdarzenie A ∩ B polega na wyrzuceniu w dziesięciu rzutach dokładnie trzech orłów i to`,`trzech orłów z rzędu. Obliczamy liczbę elementów zbioru A ∩ B: |A ∩ B| = 8.
+Obliczamy prawdopodobieństwo P(A|B):
+|A ∩ B|
 P(A ∩ B) |Ω| 8/1024 8 1
-P(A|B) = = = = =
-P(B) |B| 120 120 15
+P(A|B) = = = = =`,`P(B) |B| 120 120 15
 |Ω| 1024
-Uwagi:`,`1. Zdający może rozwiązać zadanie poprzez obliczenie prawdopodobieństw zdarzeń B oraz
-A ∩ B.
-2. Zdający może obliczyć prawdopodobieństwo zdarzenia B, korzystając ze schematu
+Uwagi:
+1. Zdający może rozwiązać zadanie poprzez obliczenie prawdopodobieństw zdarzeń B oraz
+A ∩ B.`,`2. Zdający może obliczyć prawdopodobieństwo zdarzenia B, korzystając ze schematu
 Bernoullego. Sukcesem w pojedynczej próbie jest wyrzucenie orła. Prawdopodobieństwo
 p sukcesu jest równe p = 1/2 . Przy liczbie prób n = 10 oraz liczbie sukcesów k = 3
-otrzymujemy`,`n 120
-k n−k 10/(=() 1/()⋅() 1/())
+otrzymujemy
+n 120`,`k n−k 10/(=() 1/()⋅() 1/())
 P(B) = ( ) ⋅ p ⋅ (1 − p) ) ⋅ (1 − =
-k 3 2 2 2^10
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę`,"Wi"],"MMAP-R0-100-2406-n5":[`Ponieważ a > 0 i b > 0, więc (2a + b)(a + 2b) > 0.
+k 3 2 2 2^10`],"MMAP-R0-100-2406-n5":[`Ponieważ a > 0 i b > 0, więc (2a + b)(a + 2b) > 0.
 Przekształcamy równoważnie nierówność 1/(2a+b) + 1/(a+2b) ≥ 4/3 i otrzymujemy:
 1/(+b) + 1/(+2b) ≥ 4/3`,`2a a
 (3(a+2b))/(3(2a) + (3(2a+b))/(+2b)(2a+b)) − (4(a+2b)(2a+b))/(3(a+2b)(2a+b)) ≥ 0
@@ -2018,13 +1943,10 @@ a − b
 2`,`2 2
 ((a−b)/(())/2 ) + h (2 (a+b)/(=())/2 ) /⋅ 4
 a^2 − 2ab + b^2 + 4h^2 = a^2 + 2ab + b^2
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`(ę)/Wi
-a+b ((h=√ab)/(a+b))/(⋅h=)
-Pole P trapezu jest równe P = ⋅ √ab.
-2 2`,`Ponieważ a > b, więc z nierówności między średnimi arytmetyczną i geometryczną liczb
+h = √ab`,`Pole P trapezu jest równe P = (a+b)/2 ⋅ h = (a+b)/2 ⋅ √ab.
+Ponieważ a > b, więc z nierówności między średnimi arytmetyczną i geometryczną liczb
 dodatnich a oraz b otrzymujemy (a+b)/2 > √ab. Stąd
-P = (a+b)/2 ⋅ √ab > √ab ⋅ √ab
-czyli P > ab, co należało wykazać.`],"MMAP-R0-100-2406-n7":[`5
+P = (a+b)/2 ⋅ √ab > √ab ⋅ √ab`,"czyli P > ab, co należało wykazać."],"MMAP-R0-100-2406-n7":[`5
 Niech q oznacza iloraz ciągu geometrycznego (a ). Z warunku a + a = a oraz
 n 1 3 2
 2
@@ -2053,52 +1975,27 @@ Gdy q = 2, to warunek |q^2 | < 1 nie jest spełniony.
 2
 1−(^1 )
 2
-1
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`Nieskończony ciąg geometryczny o pierwszym wyrazie równym 12 i ilorazie spełnia
-(ę)/Wi 2
-n−1
-1
-warunki zadania. Wzór ogólny na n–ty wyraz ciągu (a ) ma postać a = 12 ⋅ ( .`],"MMAP-R0-100-2406-n8":[`Oznaczmy przez R promień okręgu opisanego na trójkącie ABC.
+Nieskończony ciąg geometryczny o pierwszym wyrazie równym 12 i ilorazie 1/2 spełnia
+n−1`,`1
+warunki zadania. Wzór ogólny na n–ty wyraz ciągu (a ) ma postać a = 12 ⋅ ( .
+n n ())/2`],"MMAP-R0-100-2406-n8":[`Oznaczmy przez R promień okręgu opisanego na trójkącie ABC.
 Stosujemy do trójkąta ABC twierdzenie sinusów i otrzymujemy:
-(|BC|)/(sin|∡BAC|) = 2R
-4√3/(sin|∡BAC|) = 8
+(|BC|)/(sin|∡BAC|) = 2R`,`4√3/(sin|∡BAC|) = 8
 Stąd |∡BAC| = 60° lub |∡BAC| = 120°.
-Długość boku trójkąta równobocznego wpisanego w okrąg o promieniu R jest równa
-R√3 = 4√3 = |BC|. Niech D będzie wierzchołkiem trójkąta równobocznego BCD`,`wpisanego w dany okrąg. Ponieważ |AB| = 6, więc A ≠ D. Gdyby wierzchołek A leżał na
-krótszym z łuków BD, to wówczas AC byłby najdłuższym bokiem trójkąta ABC. Gdyby
-wierzchołek A leżał na krótszym z łuków CD, to wówczas AB byłby najdłuższym bokiem
+Długość boku trójkąta równobocznego wpisanego w okrąg o promieniu R jest równa`,`R√3 = 4√3 = |BC|. Niech D będzie wierzchołkiem trójkąta równobocznego BCD
+wpisanego w dany okrąg. Ponieważ |AB| = 6, więc A ≠ D. Gdyby wierzchołek A leżał na
+krótszym z łuków BD, to wówczas AC byłby najdłuższym bokiem trójkąta ABC. Gdyby`,`wierzchołek A leżał na krótszym z łuków CD, to wówczas AB byłby najdłuższym bokiem
 trójkąta ABC. Zatem A leży na krótszym z łuków BC okręgu i |∡BAC| = 120°.
-Stosujemy do trójkąta ABC twierdzenie cosinusów i obliczamy długość boku AC:
-|BC|^2 = |AC|^2 + |AB|^2 − 2 ⋅ |AB| ⋅ |AC| ⋅ cos|∡BAC|
-2`,`(4√3) = |AC|^2 + 6^2 − 2 ⋅ 6 ⋅ |AC| ⋅ (− (1/()))/2
-|AC|^2 + 6 ⋅ |AC| − 12 = 0
+Stosujemy do trójkąta ABC twierdzenie cosinusów i obliczamy długość boku AC:`,`|BC|^2 = |AC|^2 + |AB|^2 − 2 ⋅ |AB| ⋅ |AC| ⋅ cos|∡BAC|
+2
+(4√3) = |AC|^2 + 6^2 − 2 ⋅ 6 ⋅ |AC| ⋅ (− (1/()))/2`,`|AC|^2 + 6 ⋅ |AC| − 12 = 0
 |AC| = −3 + √21 ∨ |AC| = −3 − √21 < 0
-Zatem |AC| = −3 + √21.
-cej arkuszy znajdziesz na stronie: arkusze.plSposób II
-(ę)/Wi Oznaczmy przez R promień okręgu opisanego na trójkącie ABC.
-Stosujemy do trójkąta ABC twierdzenie sinusów i otrzymujemy:`,`(|AB|)/(sin|∡ACB|) = 2R
-6/(sin|∡ACB|) = 8
-Stąd sin|∡ACB| = 3/4 .
-Niech E będzie spodkiem wysokości poprowadzonej w trójkącie ABC z wierzchołka A na
-bok BC.
-Oznaczmy |AE| = 3x. Wtedy |AC| = 4x, |EC| = √7x, |BE| = 4√3 − √7x (zobacz
-rysunek).`,`4√3 − √7x E √7x
-B C
-3x 4x
-6
-A
-Stosujemy do trójkąta AEB twierdzenie Pitagorasa i otrzymujemy
-2`,`(4√3 − √7x) + (3x)^2 = 6^2
-16x^2 − 8√21x + 12 = 0
-4x^2 − 2√21x + 3 = 0
-x = 2√21−6/8 ∨ x = (2√21+6)/8
-4x = √21 − 3 ∨ 4x = √21 + 3`],"MMAP-R0-100-2406-n9":[`Stosujemy wzory na sinus sumy oraz różnicy kątów i przekształcamy równanie równoważnie,
+Zatem |AC| = −3 + √21.`],"MMAP-R0-100-2406-n9":[`Stosujemy wzory na sinus sumy oraz różnicy kątów i przekształcamy równanie równoważnie,
 otrzymując:`,`sin(6x) + √3 ⋅ sin(5x) + sin(4x) = 0
 sin(5x + x) + √3 ⋅ sin(5x) + sin(5x − x) = 0`,`sin(5x)cosx + cos(5x)sinx + √3 ⋅ sin(5x) + sin(5x)cosx − cos(5x)sinx = 0
 sin(5x) ⋅ (2cosx + √3) = 0`,`sin(5x) = 0 ∨ 2cosx + √3 = 0
 5x = kπ ∨ cosx = − √3/2`,`x = (kπ)/5 ∨ x = − 5/6 π + 2πk ∨ x = 5/6 π + 2πk
-gdzie k ∈ Z.`],"MMAP-R0-100-2406-n10":[`cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi Przyjmijmy oznaczenia jak na rysunku.
+gdzie k ∈ Z.`],"MMAP-R0-100-2406-n10":[`Przyjmijmy oznaczenia jak na rysunku.
 F
 α
 D E
@@ -2106,60 +2003,51 @@ C`,`A a B
 Oznaczmy ponadto przez H wysokość graniastosłupa.
 Korzystamy z tożsamości sin^2 α + cos^2 α = 1 i obliczamy cosα:
 2
-( (√11/()))/6 + cos^2 α = 1
-25`,`cos^2 α =
+( (√11/()))/6 + cos^2 α = 1`,`25
+cos^2 α =
 36
 więc cosα = 5/6 , gdyż α jest kątem ostrym.
-Stosujemy do trójkąta ABF twierdzenie cosinusów, a następnie korzystamy z twierdzenia
-Pitagorasa i otrzymujemy:
-|AF|^2 + |BF|^2 − 2 ⋅ |AF| ⋅ |BF| ⋅ cosα = a^2`,`5
+Stosujemy do trójkąta ABF twierdzenie cosinusów, a następnie korzystamy z twierdzenia`,`Pitagorasa i otrzymujemy:
+|AF|^2 + |BF|^2 − 2 ⋅ |AF| ⋅ |BF| ⋅ cosα = a^2
+5
 (H^2 + a^2 ) + (H^2 + a^2 ) − 2 ⋅ √H^2 + a^2 ⋅ √H^2 + a^2 ⋅ = a^2
-6
-1
+6`,`1
 ⋅ (H^2 + a^2 ) = a^2
-3`,`H = a√2
-Obliczamy pole P powierzchni całkowitej graniastosłupa:
-a^2 √3 √3a^2
+3
+H = a√2
+Obliczamy pole P powierzchni całkowitej graniastosłupa:`,`a^2 √3 √3a^2
 P = 2 ⋅ + 3 ⋅ a ⋅ a√2 = + 3√2a^2
-4 2
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`ę
-Wi`],"MMAP-R0-100-2406-n11":[`Obliczamy współrzędne punktów przecięcia paraboli z prostą o równaniu 3x + y + 2 = 0:
+4 2`],"MMAP-R0-100-2406-n11":[`Obliczamy współrzędne punktów przecięcia paraboli z prostą o równaniu 3x + y + 2 = 0:
 − 2x − 8
 { (y=x)/(3x+y+2=0)
 y = x^2
-{
-((−2x−8)/2)/(−2x−8+2=0)`,`3x + x
+{`,`((−2x−8)/2)/(−2x−8+2=0)
+3x + x
 − 2x − 8
 ({ (y=x)/2)/(x)
-+ x − 6 = 0
-{ (y=x)/(x=−3) (−2x−8)/(∨)
-x = 2`,`Stąd A = (−3 ,7) oraz B = (2 ,−8).
++ x − 6 = 0`,`{ (y=x)/(x=−3) (−2x−8)/(∨)
+x = 2
+Stąd A = (−3 ,7) oraz B = (2 ,−8).
 Punkt C leży na prostej o równaniu y = − 1/2 x + 1 i ma pierwszą współrzędną dodatnią,
-więc C = (c,− 1/2 c + 1) przy pewnym c > 0.
-Korzystamy ze wzoru na odległość punktu od prostej i otrzymujemy kolejno:
+więc C = (c,− 1/2 c + 1) przy pewnym c > 0.`,`Korzystamy ze wzoru na odległość punktu od prostej i otrzymujemy kolejno:
 1
-|3c + (− c + 1) + 2|`,`9√10
-=
-(2/2)/√3 5
+|3c + (− c + 1) + 2|
+9√10
+=`,`(2/2)/√3 5
 + 1^2
 (|2,5c+3|)/√10 = 9√10/5
-|2,5c + 3| = 18`,`c = 6 ∨ c = − 42/5
-Zatem C = (6,−2).
+|2,5c + 3| = 18
+c = 6 ∨ c = − 42/5`,`Zatem C = (6,−2).
 Obliczamy długość boku BC:
-|BC| = √(6 − 2)^2 + (−2 + 8)^2 = 2√13
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę`,"Wi"],"MMAP-R0-100-2406-n12":[`I etap
+|BC| = √(6 − 2)^2 + (−2 + 8)^2 = 2√13`],"MMAP-R0-100-2406-n12":[`I etap
 Równanie (3 − m)x^2 + (m + 1)x − (m + 1)^2 = 0 ma dwa różne rozwiązania rzeczywiste
 tylko wtedy, gdy 3 − m ≠ 0 i wyróżnik trójmianu (3 − m)x^2 + (m + 1)x − (m + 1)^2 jest
 dodatni. Rozwiązujemy warunek ∆> 0:
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę`,`(m + 1)^2 > 0
-Wi (+4∙(3−m)(m+1))/2
-(m + 1) [1 + 4 ⋅ (3 − m)] > 0
+(m + 1)^2 + 4 ∙ (3 − m)(m + 1)^2 > 0`,`(m + 1)^2 [1 + 4 ⋅ (3 − m)] > 0
 (m + 1)^2 ⋅ (13 − 4m) > 0
 13
-−4 ⋅ (m + 1)^2 ⋅ (m − ) > 0`,`4
-m ∈ (−∞,−1) ∪ (−1, 13/4 )
+−4 ⋅ (m + 1)^2 ⋅ (m − ) > 0
+4`,`m ∈ (−∞,−1) ∪ (−1, 13/4 )
 II etap
 Wyznaczamy wszystkie wartości parametru m, dla których jest spełniony warunek
 x^2 + x^2 = x1x2 + 7, korzystając ze wzorów Viète’a:
@@ -2167,13 +2055,13 @@ x^2 + x^2 = x1x2 + 7, korzystając ze wzorów Viète’a:
 1 2 1 2 1 2
 (− (m+1)/(3−m) ) − 2 ⋅ (−(m+1))/(3−m) = (−(m+1))/(3−m) + 7
 ( (m+1)/(m−3) ) − 3 ⋅ ((m+1))/(m−3) − 7 = 0
-(m + 1)^2 − 3 ⋅ (m + 1)^2
-= 0`,`(((m−3)−7(m−3))/2)/((m−3))
+(m + 1)^2 − 3 ⋅ (m + 1)^2`,`= 0
+(((m−3)−7(m−3))/2)/((m−3))
 m^2 + 2m + 1 − 3(m^2 + 2m + 1)(m − 3) − 7(m^2 − 6m + 9) = 0 ∧ m ≠ 3
 −3m^3 − 3m^2 + 59m − 53 = 0 ∧ m ≠ 3
-−3m^3 + 3m − 3m^2 + 3m + 53m − 53 = 0 ∧ m ≠ 3
-−3m(m^2 − 1) − 3m(m − 1) + 53(m − 1) = 0 ∧ m ≠ 3
-(m − 1)[−3m(m + 1) − 3m + 53] = 0 ∧ m ≠ 3`,`(m − 1)[−3m^2 − 6m + 53] = 0 ∧ m ≠ 3
+−3m^3 + 3m − 3m^2 + 3m + 53m − 53 = 0 ∧ m ≠ 3`,`−3m(m^2 − 1) − 3m(m − 1) + 53(m − 1) = 0 ∧ m ≠ 3
+(m − 1)[−3m(m + 1) − 3m + 53] = 0 ∧ m ≠ 3
+(m − 1)[−3m^2 − 6m + 53] = 0 ∧ m ≠ 3
 (m = 1 ∨ m = −3−2√42/3 ∨ m = (−3+2√42)/3 ) ∧ m ≠ 3
 m = 1 ∨ m = −3−2√42/3 ∨ m = (−3+2√42)/3`],"MMAP-R0-100-2406-n13-1":[`Przyjmijmy następujące oznaczenia:
 A, B, C – wierzchołki podstawy ostrosłupa,
@@ -2181,13 +2069,11 @@ S – wierzchołek ostrosłupa,`,`H – wysokość ostrosłupa poprowadzona z wi
 a – długość krawędzi podstawy ostrosłupa.
 Podstawa ABC ostrosłupa jest trójkątem równobocznym, więc promień R okręgu`,`opisanego na podstawie jest równy R = (a√3)/3 . Stąd a = R√3. Zatem pole Pp podstawy
 2
-√ √`,`(R 3) ⋅ 3 3√3R^2
-cej arkuszy znajdziesz na stronie: arkusze.pljest równe P = = .
-p`,`(ę)/Wi 4 4
-Ponieważ H + R = 6, więc H = 6 − R.
-Wyznaczamy objętość V ostrosłupa w zależności od R:`,`1 3√3R^2 √3
-V = ⋅ ⋅ (6 − R) = ⋅ (6R^2 − R^3 )
-3 4 4`],"MMAP-R0-100-2406-n13-2":[`√3
+√ √`,`(R ⋅ 3
+jest równe Pp = (3))/4 = (3√3R)/4 .
+Ponieważ H + R = 6, więc H = 6 − R.`,`Wyznaczamy objętość V ostrosłupa w zależności od R:
+1 3√3R^2 √3
+V = ⋅ ⋅ (6 − R) = ⋅ (6R^2 − R^3 )`,"3 4 4"],"MMAP-R0-100-2406-n13-2":[`√3
 ′
 Wyznaczamy pochodną funkcji V: V (R) = ⋅ (12R − 3R^2 ) dla R ∈ (0,6).
 4`,`Obliczamy miejsca zerowe pochodnej funkcji V:
@@ -2196,13 +2082,13 @@ V (R) = 0
 √3`,`⋅ (12R − 3R^2 ) = 0
 4
 3R ⋅ (4 − R) = 0
-R = 0 ∉ (0,6) lub R = 4 ∈ (0,6)`,`cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi Badamy znak pochodnej:
+R = 0 ∉ (0,6) lub R = 4 ∈ (0,6)`,`Badamy znak pochodnej:
 V (′)/(′) (R) > 0 dla R ∈ (0,4),
-V (R) < 0 dla R ∈ (4,6).`,`Zatem funkcja V jest rosnąca w przedziale (0,4] oraz jest malejąca w przedziale [4,6).
-Stąd dla R = 4 funkcja V osiąga wartość największą równą
+V (R) < 0 dla R ∈ (4,6).
+Zatem funkcja V jest rosnąca w przedziale (0,4] oraz jest malejąca w przedziale [4,6).`,`Stąd dla R = 4 funkcja V osiąga wartość największą równą
 √3
-V(4) = ⋅ (6 ⋅ 4^2 − 4^3 ) = 8√3`,"4"],"MMAP-R0-100-2506-n1":[`Sukcesem w pojedynczej próbie Bernoullego jest uszkodzenie pralki podczas transportu.
+V(4) = ⋅ (6 ⋅ 4^2 − 4^3 ) = 8√3
+4`],"MMAP-R0-100-2506-n1":[`Sukcesem w pojedynczej próbie Bernoullego jest uszkodzenie pralki podczas transportu.
 Określamy prawdopodobieństwo sukcesu (p) i porażki (q) w pojedynczej próbie Bernoullego:
 p = 0,02 , q = 1 − p = 0,98.`,`k
 Niech S oznacza zdarzenie polegające na tym, że wśród dziesięciu wysłanych przez
@@ -2211,9 +2097,7 @@ Obliczamy prawdopodobieństwo P zdarzenia polegającego na tym, że wśród dzie
 wysłanych pralek uszkodzeniu podczas transportu ulegnie co najwyżej jedna:`,`10 10
 P = P(S^0 ) + P(S^1 ) = ( ) ⋅ (0,02)^0 ⋅ (0,98)^10 + ( ) ⋅ (0,02)^1 ⋅ (0,98)^9 =
 10 10`,`0 1
-= (0,98)^9 ⋅ (0,98 + 10 ⋅ 0,02) = (0,98)^9 ⋅ 1,18 ≈ 0,984
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`ę
-Wi`],"MMAP-R0-100-2506-n2":[`Przekształcamy wyrażenie log7 54, stosując wzór na zamianę podstawy logarytmu,
+= (0,98)^9 ⋅ (0,98 + 10 ⋅ 0,02) = (0,98)^9 ⋅ 1,18 ≈ 0,984`],"MMAP-R0-100-2506-n2":[`Przekształcamy wyrażenie log7 54, stosując wzór na zamianę podstawy logarytmu,
 a następnie wzory na logarytm iloczynu oraz logarytm ilorazu:`,`log 27
 √2`,`b
 + 1`,`log 54 log 27 + log 2 log 2 + 1 b + 2
@@ -2242,193 +2126,174 @@ m(x^2 + x^2 ) = 3m ⋅ x ⋅ x + 2
 m ⋅ [(x + x )^2 − 2x ⋅ x ] = 3m ⋅ x ⋅ x + 2
 1 2 1 2 1 2`,`m ⋅ [(−2m)^2 − 2 ⋅ (2m − 1)] = 3m ⋅ (2m − 1) + 2
 4m^3 − 10m^2 + 5m − 2 = 0
-cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi
-4m^3 − 8m^2 − 2m^2 + 4m + m − 2 = 0`,`4m^2 (m − 2) − 2m(m − 2) + (m − 2) = 0
-(m − 2)(4m^2 − 2m + 1) = 0
-m − 2 = 0 ∨ 4m^2 − 2m + 1 = 0
+4m^3 − 8m^2 − 2m^2 + 4m + m − 2 = 0
+4m^2 (m − 2) − 2m(m − 2) + (m − 2) = 0
+(m − 2)(4m^2 − 2m + 1) = 0`,`m − 2 = 0 ∨ 4m^2 − 2m + 1 = 0
 m = 2
-Ponieważ 4m^2 − 2m + 1 = 3m^2 + (m − 1)^2 > 0, więc równanie 4m^2 − 2m + 1 = 0 nie`,`ma rozwiązań rzeczywistych.
-Zatem warunek m(x^2 + x^2 ) = 3m ⋅ x ⋅ x + 2 jest spełniony tylko dla m = 2.
-1 2 1 2
+Ponieważ 4m^2 − 2m + 1 = 3m^2 + (m − 1)^2 > 0, więc równanie 4m^2 − 2m + 1 = 0 nie
+ma rozwiązań rzeczywistych.
+Zatem warunek m(x^2 + x^2 ) = 3m ⋅ x ⋅ x + 2 jest spełniony tylko dla m = 2.`,`1 2 1 2
 Ponieważ 2 ∈ (−∞,1) ∪ (1,+∞), więc warunki zadania są spełnione tylko dla m = 2.`],"MMAP-R0-100-2506-n6":[`Przekształcamy równanie cos(2x) + 2cos^2 (3x) + cos(4x) = 0 równoważnie, stosując
 wzory na cosinus sumy oraz cosinus różnicy argumentów:
 cos(3x − x) + 2cos^2 (3x) + cos(3x + x) = 0
-cos(3x)cosx + sin(3x)sinx + 2cos^2 (3x) + cos(3x)cosx − sin(3x)sinx = 0
-2cos(3x)(cosx + cos(3x)) = 0`,`cos(3x) = 0 ∨ cosx + cos(3x) = 0
+cos(3x)cosx + sin(3x)sinx + 2cos^2 (3x) + cos(3x)cosx − sin(3x)sinx = 0`,`2cos(3x)(cosx + cos(3x)) = 0
+cos(3x) = 0 ∨ cosx + cos(3x) = 0
 Rozwiązujemy równanie cos(3x) = 0 w zbiorze liczb rzeczywistych:
-cos(3x) = 0
-3x = (π)/2 + kπ
-x = (π)/6 + (π)/3 ⋅ k`,`gdzie k ∈ Z.
-Stąd otrzymujemy rozwiązania równania cos(3x) = 0 w zbiorze [0,π]: (π)/6 , (π)/2 , (5π)/6 .
-Rozwiązujemy równanie cosx + cos(3x) = 0 w zbiorze liczb rzeczywistych:
-cosx + cos(3x) = 0
-cos(3x) = −cosx`,`cos(3x) = cos(π + x)
-3x = π + x + 2kπ ∨ 3x = −π − x + 2kπ
-π π π
-x = + kπ ∨ x = − + ⋅ k
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`ę 2 4 2
-Wi
+cos(3x) = 0`,`3x = (π)/2 + kπ
+x = (π)/6 + (π)/3 ⋅ k
 gdzie k ∈ Z.
-Stąd otrzymujemy rozwiązania równania cosx + cos(3x) = 0 w zbiorze [0,π]: (π)/4 , (π)/2 , (3π)/4 .
-Zatem rozwiązaniami równania cos(2x) + 2cos^2 (3x) + cos(4x) = 0 w zbiorze [0,π] są`,"liczby: (π)/6 , (π)/4 , (π)/2 , (3π)/4 , (5π)/6 ."],"MMAP-R0-100-2506-n7":[`Przyjmijmy następujące oznaczenia:
+Stąd otrzymujemy rozwiązania równania cos(3x) = 0 w zbiorze [0,π]: (π)/6 , (π)/2 , (5π)/6 .`,`Rozwiązujemy równanie cosx + cos(3x) = 0 w zbiorze liczb rzeczywistych:
+cosx + cos(3x) = 0
+cos(3x) = −cosx
+cos(3x) = cos(π + x)`,`3x = π + x + 2kπ ∨ 3x = −π − x + 2kπ
+x = (π)/2 + kπ ∨ x = − (π)/4 + (π)/2 ⋅ k
+gdzie k ∈ Z.
+Stąd otrzymujemy rozwiązania równania cosx + cos(3x) = 0 w zbiorze [0,π]: (π)/4 , (π)/2 , (3π)/4 .`,`Zatem rozwiązaniami równania cos(2x) + 2cos^2 (3x) + cos(4x) = 0 w zbiorze [0,π] są
+liczby: (π)/6 , (π)/4 , (π)/2 , (3π)/4 , (5π)/6 .`],"MMAP-R0-100-2506-n7":[`Przyjmijmy następujące oznaczenia:
 R – promień okręgu opisanego na czworokącie ABCD,
 d – długość przekątnej BD,
 α – miara kąta BAD,
 γ – miara kąta BCD.`,`3 (C)/(γ)
-cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi B
+B
 5
-d`,`3
-α 8
+d
+3`,`α 8
 A D
 R
-Stosujemy twierdzenie cosinusów do trójkątów ABD oraz BCD i otrzymujemy`,`d^2 = 3^2 + 8^2 − 2 ⋅ 3 ⋅ 8 ⋅ cosα ∧ d^2 = 3^2 + 5^2 − 2 ⋅ 3 ⋅ 5 ⋅ cosγ
-Stąd i z twierdzenia o czworokącie wpisanym w okrąg mamy
+Stosujemy twierdzenie cosinusów do trójkątów ABD oraz BCD i otrzymujemy
+d^2 = 3^2 + 8^2 − 2 ⋅ 3 ⋅ 8 ⋅ cosα ∧ d^2 = 3^2 + 5^2 − 2 ⋅ 3 ⋅ 5 ⋅ cosγ`,`Stąd i z twierdzenia o czworokącie wpisanym w okrąg mamy
 73 − 48cosα = 34 − 30cos(180° − α)
 Po zastosowaniu wzorów redukcyjnych otrzymujemy
-73 − 48cosα = 34 + 30cosα`,`cosα = 1/2
-1
+73 − 48cosα = 34 + 30cosα
+cosα = 1/2`,`1
 Zatem α = 60° i d^2 = 73 − 48 ⋅ = 49, czyli d = 7.
 2
-Okrąg opisany na czworokącie ABCD jest jednocześnie okręgiem opisanym na trójkącie`,`ABD. Stosując do tego trójkąta twierdzenie sinusów, otrzymujemy
-(d)/(sinα) = 2R
+Okrąg opisany na czworokącie ABCD jest jednocześnie okręgiem opisanym na trójkącie
+ABD. Stosując do tego trójkąta twierdzenie sinusów, otrzymujemy`,`(d)/(sinα) = 2R
 (7/√3 =2R)/2
 R = 7√3/3`],"MMAP-R0-100-2506-n8":[`Wzór wielomianu f ma postać f(x) = x^3 + ax^2 + bx + c przy pewnych a, b, c ∈ R.
 Styczna jest prostą, na której leżą punkty A = (−2,0) i P = (1,9).
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`Obliczamy współczynnik kierunkowy μ tej prostej: μ = 9−0/(1−(−2)) = 3.
-(ę)/Wi
-Korzystając z geometrycznej interpretacji pochodnej, mamy f (′)/2 (−2) = 3.`,`′
-Obliczając pochodną wielomianu f, otrzymujemy f (x) = 3x + 2ax + b.
-Zatem 3 = 3 ⋅ (−2)^2 + 2a ⋅ (−2) + b. Stąd b = 4a − 9.`,`Ponieważ f(−2) = 0, więc (−2)^3 + a ⋅ (−2)^2 + b ⋅ (−2) + c = 0, czyli
-−8 + 4a + (4a − 9) ⋅ (−2) + c = 0
-c = 4a − 10`,`Ponieważ f(1) = 9, więc 9 = 1^3 + a ⋅ 1^2 + b ⋅ 1 + c, czyli
-9 = 1 + a + (4a − 9) + (4a − 10)
-a = 3`,`Zatem b = 4 ⋅ 3 − 9 = 3 oraz c = 4 ⋅ 3 − 10 = 2.
-Wielomian f jest określony wzorem f(x) = x^3 + 3x^2 + 3x + 2.`],"MMAP-R0-100-2506-n9":[`Oznaczmy przez r różnicę ciągu arytmetycznego (a ), natomiast przez q – iloraz ciągu
+Obliczamy współczynnik kierunkowy μ tej prostej:`,`(μ= 9−0/(1−(−2)) =3.)/(′)
+Korzystając z geometrycznej interpretacji pochodnej, mamy f (−2) = 3.
+′`,`Obliczając pochodną wielomianu f, otrzymujemy f (x) = 3x^2 + 2ax + b.
+Zatem 3 = 3 ⋅ (−2)^2 + 2a ⋅ (−2) + b. Stąd b = 4a − 9.
+Ponieważ f(−2) = 0, więc (−2)^3 + a ⋅ (−2)^2 + b ⋅ (−2) + c = 0, czyli`,`−8 + 4a + (4a − 9) ⋅ (−2) + c = 0
+c = 4a − 10
+Ponieważ f(1) = 9, więc 9 = 1^3 + a ⋅ 1^2 + b ⋅ 1 + c, czyli`,`9 = 1 + a + (4a − 9) + (4a − 10)
+a = 3
+Zatem b = 4 ⋅ 3 − 9 = 3 oraz c = 4 ⋅ 3 − 10 = 2.`,"Wielomian f jest określony wzorem f(x) = x^3 + 3x^2 + 3x + 2."],"MMAP-R0-100-2506-n9":[`Oznaczmy przez r różnicę ciągu arytmetycznego (a ), natomiast przez q – iloraz ciągu
 n
 geometrycznego (b ).
-n
-Ponieważ a6 = 15 oraz a15 = a3 ⋅ (a8 − 6), więc stąd i z własności ciągu arytmetycznego`,`otrzymujemy
+n`,`Ponieważ a6 = 15 oraz a15 = a3 ⋅ (a8 − 6), więc stąd i z własności ciągu arytmetycznego
+otrzymujemy
 a6 + 9r = (a6 − 3r) ⋅ (a6 + 2r − 6)
-15 + 9r = (15 − 3r)(15 + 2r − 6)
-15 + 9r = (15 − 3r)(2r + 9)
-6r^2 + 6r − 120 = 0`,`r^2 + r − 20 = 0
-r = −5 ∨ r = 4
-Ciąg (a ) jest rosnący, więc r = 4.
+15 + 9r = (15 − 3r)(15 + 2r − 6)`,`15 + 9r = (15 − 3r)(2r + 9)
+6r^2 + 6r − 120 = 0
+r^2 + r − 20 = 0
+r = −5 ∨ r = 4`,`Ciąg (a ) jest rosnący, więc r = 4.
 n
-b 3`,`2
-Zatem b1 = a6 + 5r = 15 + 5 ⋅ 4 = 35, b2 = 15 oraz q = = .
+b 3
+2`,`Zatem b1 = a6 + 5r = 15 + 5 ⋅ 4 = 35, b2 = 15 oraz q = = .
 b 7
 3 1/((b)
 Ponieważ | < 1, więc suma S wszystkich wyrazów ciągu ) istnieje i jest równa`,`(|)/7 n
 35
 S = (b1)/(1−q) = = 245/4
-1 − 3/7
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`ę
-Wi`],"MMAP-R0-100-2506-n10":[`cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi
-Ponieważ (|CE|)/(|ED|) = 3/11 , więc |CE| = 3x oraz |ED| = 11x przy pewnym x > 0 (zobacz
+1 − 3/7`],"MMAP-R0-100-2506-n10":[`Ponieważ (|CE|)/(|ED|) = 3/11 , więc |CE| = 3x oraz |ED| = 11x przy pewnym x > 0 (zobacz
 rysunki).
 D
 D
-11x`,`E
-3x
 11x
+E
+3x`,`11x
 C
 E
 3x
-A`,`B B C
-Stosujemy twierdzenie Pitagorasa do trójkąta BED i otrzymujemy:
-|BE|^2 + |ED|^2 = |BD|^2
+A
+B B C
+Stosujemy twierdzenie Pitagorasa do trójkąta BED i otrzymujemy:`,`|BE|^2 + |ED|^2 = |BD|^2
 |BE|^2 + (11x)^2 = (14x)^2
 |BE| = 5√3x
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę Stosujemy twierdzenie Pitagorasa do trójkąta BCE i otrzymujemy:`,`Wi
+Stosujemy twierdzenie Pitagorasa do trójkąta BCE i otrzymujemy:
 |BC|^2 = |CE|^2 + |BE|^2
 2
-|BC|^2 = (3x)^2 + (5√3x)
-|BC| = 2√21x
+|BC|^2 = (3x)^2 + (5√3x)`,`|BC| = 2√21x
 Wyznaczamy pole Pb powierzchni bocznej ostrosłupa prawidłowego ABCD:
-1 3`,`P = 3 ⋅ ⋅ |CD| ⋅ |BE| = ⋅ 14x ⋅ 5√3x = 105√3x^2
+1 3
+P = 3 ⋅ ⋅ |CD| ⋅ |BE| = ⋅ 14x ⋅ 5√3x = 105√3x^2
 b
 2 2
-Wyznaczamy pole Pp podstawy ABC:
-2
+Wyznaczamy pole Pp podstawy ABC:`,`2
 |BC|^2 ⋅ √3 (2√21x) ⋅ √3
-Pp = = = 21√3x^2`,`4 4
+Pp = = = 21√3x^2
+4 4
 Obliczamy stosunek η pola powierzchni całkowitej ostrosłupa do pola podstawy ABC
 ostrosłupa:
-105√3x^2
-= 6`],"MMAP-R0-100-2506-n11":[`Środek symetrii równoległoboku jest punktem przecięcia przekątnych równoległoboku.
+105√3x^2`,`= 6
+(η= (Pb+Pp)/(P) =)/(p) ((+21√3x)/2)/(21√3x)`],"MMAP-R0-100-2506-n11":[`Środek symetrii równoległoboku jest punktem przecięcia przekątnych równoległoboku.
 Zatem punkt M jest środkiem odcinka AC oraz środkiem odcinka BD. Stosujemy wzory
 na współrzędne środka odcinka i obliczamy współrzędne wierzchołka B:
 (xB+(−13))/2 = − 9/2 ∧ (yB+9)/2 = 1
 B = (4,−7)
 Stosujemy wzory na współrzędne środka odcinka i obliczamy współrzędne wierzchołka C:
-(−8+xC)/2 = − 9/2 ∧ (−1+yC)/2 = 1`,`cej arkuszy znajdziesz na stronie: arkusze.pl
-(ę)/Wi C = (−1,3)
+(−8+xC)/2 = − 9/2 ∧ (−1+yC)/2 = 1`,`C = (−1,3)
 y
 D
 C
 M
-1`,`0 1 x
-A
+1
+0 1 x`,`A
 B
 Obliczamy |AB|: |AB| = √(4 − (−8))^2 + (−7 − (−1))^2 = √180.
 Wyznaczamy równanie prostej BC: y = (3−(−7))/−1−4 ⋅ (x − 4) + (−7), czyli y = −2x + 1.
 Niech E będzie punktem na boku BC równoległoboku (lub na przedłużeniu tego boku
-w stronę C) takim, że |BE| = |BA|. Obliczamy współrzędne punktu E:`,`(x − 4)^2 + (y + 7)^2 = 180 ∧ y = −2x + 1
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę
-Wi
-(x − 4)^2 + (−2x + 7 + 1)^2 = 180 ∧ y = −2x + 1
+w stronę C) takim, że |BE| = |BA|. Obliczamy współrzędne punktu E:
+(x − 4)^2 + (y + 7)^2 = 180 ∧ y = −2x + 1`,`(x − 4)^2 + (−2x + 7 + 1)^2 = 180 ∧ y = −2x + 1
 5x^2 − 40x − 100 = 0 ∧ y = −2x + 1
-(x,y) = (−2,5) ∨ (x,y) = (10,−19)`,`Punkt (10,−19) nie spełnia warunku narzuconego na E (bowiem 10 > xB),
+(x,y) = (−2,5) ∨ (x,y) = (10,−19)
+Punkt (10,−19) nie spełnia warunku narzuconego na E (bowiem 10 > xB),
 więc E = (−2,5).
 Okrąg O jest styczny do prostych AB oraz BC, więc jego środek S leży na dwusiecznej
-kąta ABC równoległoboku ABCD. Ponieważ trójkąt ABE jest równoramienny, więc środek
-F odcinka AE leży na prostej BS i odcinek AE jest prostopadły do prostej BS.
+kąta ABC równoległoboku ABCD. Ponieważ trójkąt ABE jest równoramienny, więc środek`,`F odcinka AE leży na prostej BS i odcinek AE jest prostopadły do prostej BS.
 Obliczamy współrzędne punktu F:
-xA yA`,`xF = (+xE)/2 = −8−2/2 = −5 ∧ yF = (+yE)/2 = (−1+5)/2 = 2
+xA yA
+xF = (+xE)/2 = −8−2/2 = −5 ∧ yF = (+yE)/2 = (−1+5)/2 = 2
 Wyznaczamy równanie prostej BS: y = −7−2/(4−(−5)) ⋅ (x − 4) + (−7), czyli y = −x − 3.
 Zatem S = (xS ,−xS − 3).
-Niech T będzie punktem styczności okręgu O z prostą BC.
-1`],"MMAP-R0-100-2506-n12-1":[`Rozpatrzmy dowolny z rozważanych graniastosłupów. Oznaczmy przez H jego wysokość.
-Pole powierzchni całkowitej tej bryły jest równe 24√3, więc
-a^2`,`24√3 = 2 ⋅ (⋅√3)/4 + 3aH
-Stąd
+Niech T będzie punktem styczności okręgu O z prostą BC.`,`1
+Wyznaczamy równanie prostej ST: y = ⋅ (x − x ) + (−x − 3).
+S S
+2
+Wyznaczamy współrzędne punktu T:`],"MMAP-R0-100-2506-n12-1":[`Rozpatrzmy dowolny z rozważanych graniastosłupów. Oznaczmy przez H jego wysokość.
+Pole powierzchni całkowitej tej bryły jest równe 24√3, więc`,`a^2
+24√3 = 2 ⋅ (⋅√3)/4 + 3aH`,`Stąd
 ⋅ √3`,`H = (48√3−a)/(6a)
-Zatem objętość V graniastosłupa jest równa
-a^2 ⋅ √3 a^2 ⋅ √3 48√3 − a^2 ⋅ √3 1`,`cej arkuszy znajdziesz na stronie: arkusze.pl
-V = ⋅ H = ⋅ = 6a − a^3
-(ę)/Wi 4 4 6a 8`,"To należało wykazać."],"MMAP-R0-100-2506-n12-2":[`1
+Zatem objętość V graniastosłupa jest równa`,`a^2 ⋅ √3 a^2 ⋅ √3 48√3 − a^2 ⋅ √3 1
+V = ⋅ H = ⋅ = 6a − a^3`,`4 4 6a 8
+To należało wykazać.`],"MMAP-R0-100-2506-n12-2":[`1
 Obliczamy argument, dla którego funkcja V określona wzorem V(a) = 6a − a^3 dla
 8
 a ∈ (0,4√3) osiąga wartość największą.
-3
-′`,`Wyznaczamy pochodną funkcji V: V (a) = 6 − a^2 dla a ∈ (0,4√3).
+3`,`′
+Wyznaczamy pochodną funkcji V: V (a) = 6 − a^2 dla a ∈ (0,4√3).
 8
 Obliczamy miejsca zerowe pochodnej funkcji V:
-′
-V (a) = 0
-3`,`6 − a^2 = 0
+′`,`V (a) = 0
+3
+6 − a^2 = 0
 8
-a = −4 ∉ (0,4√3) ∨ a = 4 ∈ (0,4√3)
-Badamy znak pochodnej:
+a = −4 ∉ (0,4√3) ∨ a = 4 ∈ (0,4√3)`,`Badamy znak pochodnej:
 ′
-V (a) < 0`,`3
-6 − a^2 < 0 ∧ a ∈ (0,4√3)
-8
+V (a) < 0
+3
+6 − a^2 < 0 ∧ a ∈ (0,4√3)`,`8
 a ∈ (4,4√3)
 ′ ′
-więc V (a) < 0 dla a ∈ (4,4√3) oraz V (h) > 0 dla a ∈ (0,4).`,`Zatem funkcja V jest rosnąca w przedziale (0,4] i malejąca w przedziale [4,4√3).
-Stąd funkcja V osiąga wartość największą dla a = 4. Wtedy
+więc V (a) < 0 dla a ∈ (4,4√3) oraz V (h) > 0 dla a ∈ (0,4).
+Zatem funkcja V jest rosnąca w przedziale (0,4] i malejąca w przedziale [4,4√3).`,`Stąd funkcja V osiąga wartość największą dla a = 4. Wtedy
 1
 V(4) = 6 ⋅ 4 − ⋅ 4^3 = 16
-8
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`ę
-Wi`],"MMAP-R0-100-2606-n1":[`Stosujemy wzór na logarytm potęgi oraz wzór na różnicę logarytmów i obliczamy a:
+8`],"MMAP-R0-100-2606-n1":[`Stosujemy wzór na logarytm potęgi oraz wzór na różnicę logarytmów i obliczamy a:
 1/2 ⋅ log4 36−2⋅log4 3 1/2 ⋅ log4 36−2⋅log4 3 36 36
 (`,`log4 36−4⋅log4 3 log/(=4) 4 ())/81
 a = 16 = (4^2 ) = 4 =
@@ -2441,8 +2306,8 @@ Rozporządzenie Ministra Edukacji z dnia 28 czerwca 2024 r. zmieniające rozporz
 a 36`,`= ∶ 12 = 3^(−3)
 2b 81`],"MMAP-R0-100-2606-n2":[`Cyfrę 2 umieszczamy na pierwszej pozycji kodu.
 Spośród ośmiu dostępnych pozycji w kodzie wybieramy trzy pozycje, na których umieścimy
-czwórki. Liczba wszystkich takich wyborów jest równa (^8 ).`,`cej arkuszy znajdziesz na stronie: arkusze.pl 3
-(ę)/Wi Po umieszczeniu czwórek w kodzie mamy pięć dostępnych pozycji. Spośród nich wybieramy
+czwórki. Liczba wszystkich takich wyborów jest równa (^8 ).`,`3
+Po umieszczeniu czwórek w kodzie mamy pięć dostępnych pozycji. Spośród nich wybieramy
 dwie, na których umieścimy ósemki. Liczba wszystkich takich wyborów jest równa (^5 ).`,`2
 Pozostały jeszcze trzy nieobsadzone pozycje, na których należy umieścić trzy – parami
 różne – cyfry nieparzyste. Liczba wszystkich takich możliwych obsadzeń tych trzech pozycji`,`jest równa 5 ⋅ 4 ⋅ 3.
@@ -2455,12 +2320,11 @@ dla każdego x ≠ 1.
 1
 ′`,`Stąd i z warunku f (a) = − a otrzymujemy:
 2
-a^3 − 2a^2 − 1 1
-cej arkuszy znajdziesz na stronie: arkusze.pl`,`ę = − a ∧ a ≠ 1
-(a − 1)^2 2
-Wi
-2a^3 − 4a^2 − 2 = −a(a − 1)^2 ∧ a ≠ 1`,`3a^3 − 6a^2 + a − 2 = 0 ∧ a ≠ 1
-3a^2 (a − 2) + (a − 2) = 0 ∧ a ≠ 1
+a^3 − 2a^2 1
+a ∧ a ≠ 1`,`(−1/2 =−)/((a−1))
+2
+2a^3 − 4a^2 − 2 = −a(a − 1)^2 ∧ a ≠ 1
+3a^3 − 6a^2 + a − 2 = 0 ∧ a ≠ 1`,`3a^2 (a − 2) + (a − 2) = 0 ∧ a ≠ 1
 (3a^2 + 1)(a − 2) = 0 ∧ a ≠ 1
 a = 2`],"MMAP-R0-100-2606-n4":[`Przekształcamy nierówność równoważnie i otrzymujemy:
 xy + x + y ≤ x^2 + y^2 + 1`,`2xy + 2x + 2y ≤ 2x^2 + 2y^2 + 2
@@ -2506,27 +2370,27 @@ r^2 − 2r + 1 = x
 Stąd z i zależności r^2 = 4x otrzymujemy:
 r^2 = 4(r^2 − 2r + 1)`,`0 = 3r^2 − 8r + 4
 r = 2 ∨ r = 2/3
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę
-Gdy r = 2, to − 2r + 1 = 1, y = x + r = 3 oraz
-Wi (x=r)/((x,y,z)=(1,3,9)) (z=x+2r+4=9.)/((x,y,z−4)=(1,3,5))
-Ponieważ ciąg jest geometryczny, ciąg jest`,`arytmetyczny, a ciąg (x,y − 1,z − 5) = (1,2,4) jest geometryczny, więc trójka liczb
+Gdy r = 2, to x = r^2 − 2r + 1 = 1, y = x + r = 3 oraz z = x + 2r + 4 = 9.
+Ponieważ ciąg (x,y,z) = (1,3,9) jest geometryczny, ciąg (x,y,z − 4) = (1,3,5) jest
+arytmetyczny, a ciąg (x,y − 1,z − 5) = (1,2,4) jest geometryczny, więc trójka liczb
 (x,y,z) = (1,3,9) spełnia warunki zadania.
-2 1 7 49
-Gdy r = , to x = r^2 , y = x + r = oraz z = x + 2r + 4 =
+2 1 7 49`,`Gdy r = , to x = r^2 , y = x + r = oraz z = x + 2r + 4 =
 3 (−2r+1=)/1 9 9 9 ./7
 Ponieważ ciąg (x,y,z) = ( , 7/9 , 49/9 ) jest geometryczny, ciąg (x,y,z − 4) = ( 1/9 , , 13/9 )
-9`,`jest arytmetyczny, a ciąg (9/((x,y−1,z−5)=() 1)/9 ,− 2/9 , 4/9 ) jest geometryczny, więc trójka
+9
+jest arytmetyczny, a ciąg (9/((x,y−1,z−5)=() 1)/9 ,− 2/9 , 4/9 ) jest geometryczny, więc trójka
 liczb (x,y,z) = ( 1/9 , 7/9 , 49/9 ) także spełnia warunki zadania.
-Ostatecznie rozwiązaniami zadania są dwie trójki liczb: (x,y,z) = (1,3,9) oraz
-(x,y,z) = ( 1/9 , 7/9 , 49/9 ).
+Ostatecznie rozwiązaniami zadania są dwie trójki liczb: (x,y,z) = (1,3,9) oraz`,`(x,y,z) = ( 1/9 , 7/9 , 49/9 ).
 Niech r oznacza różnicę ciągu arytmetycznego (x,y,z − 4). Wówczas x = y − r oraz
 z = y + r + 4. Ponieważ ciąg (x,y,z) jest geometryczny, więc korzystamy z własności
-ciągu geometrycznego i otrzymujemy:`,`y^2 = (y − r)(y + r + 4)
+ciągu geometrycznego i otrzymujemy:
+y^2 = (y − r)(y + r + 4)
 y^2 = y^2 − r^2 + 4(y − r)
-r^2 + 4r = 4y
-Ponieważ ciąg (x,y − 1,z − 5) jest geometryczny, więc ciąg (y − r,y − 1,y + r − 1)
-jest geometryczny. Korzystamy z własności ciągu geometrycznego i otrzymujemy:`],"MMAP-R0-100-2606-n9":[`Przyjmijmy następujące oznaczenia: c = |CD| oraz d = |AD|.
+r^2 + 4r = 4y`,`Ponieważ ciąg (x,y − 1,z − 5) jest geometryczny, więc ciąg (y − r,y − 1,y + r − 1)
+jest geometryczny. Korzystamy z własności ciągu geometrycznego i otrzymujemy:
+(y − 1)^2 = (y − r)(y + r − 1)
+y^2 − 2y + 1 = y^2 − r^2 − (y − r)
+r^2 − r + 1 = y`],"MMAP-R0-100-2606-n9":[`Przyjmijmy następujące oznaczenia: c = |CD| oraz d = |AD|.
 Ponieważ czworokąt ABCD jest wpisany w okrąg i odcinki AB oraz CD są prostopadłe,
 więc trójkąt ABC jest prostokątny, a odcinek AC jest średnicą tego okręgu. Wobec tego
 trójkąt ACD również jest prostokątny.
@@ -2539,21 +2403,19 @@ A B
 Pole trójkąta ABC jest równe 1/2 ⋅ 4 ⋅ 7 = 14. Pole czworokąta ABCD jest równe 18, więc`,`pole trójkąta ACD jest równe 4. Zatem
 1/2 cd = 4
 Z twierdzenia Pitagorasa dla trójkątów ABC i ACD otrzymujemy:
-cej arkuszy znajdziesz na stronie: arkusze.pl|AB|^2 + |BC|^2 = |AC|^2 = |CD|^2 + |AD|^2
-ę
-Wi`,`4^2 + 7^2 = c^2 + d^2
-Stąd i z zależności 1/2 cd = 4 otrzymujemy dalej:
-c^2 + d^2 = 65
+|AB|^2 + |BC|^2 = |AC|^2 = |CD|^2 + |AD|^2
+4^2 + 7^2 = c^2 + d^2
+Stąd i z zależności 1/2 cd = 4 otrzymujemy dalej:`,`c^2 + d^2 = 65
 c^2 + 2cd + d^2 = 65 + 4 ⋅ 4
 (c + d)^2 = 81
-c + d = 9`,`gdyż c i d to liczby dodatnie.
-Wyznaczając z tego równania d = 9 − c i wstawiając do równania 1/2 cd = 4, otrzymujemy:
-1/2 c(9 − c) = 4
+c + d = 9
+gdyż c i d to liczby dodatnie.
+Wyznaczając z tego równania d = 9 − c i wstawiając do równania 1/2 cd = 4, otrzymujemy:`,`1/2 c(9 − c) = 4
 0 = c^2 − 9c + 8
 c = 1 ∨ c = 8
-Gdy c = 1, to d = 8.`,`Gdy c = 8, to d = 1.
-Otrzymaliśmy dwa czworokąty spełniające warunki zadania. Obwód L każdego z nich jest
-równy
+Gdy c = 1, to d = 8.
+Gdy c = 8, to d = 1.
+Otrzymaliśmy dwa czworokąty spełniające warunki zadania. Obwód L każdego z nich jest`,`równy
 L = 4 + 7 + 1 + 8 = 20`],"MMAP-R0-100-2606-n10":[`Przekształcamy równanie sinx + sin(2x) − cosx = 1/2 równoważnie, stosując wzór na
 sinus podwojonego argumentu:`,`sinx + sin(2x) − cosx = 1/2
 sinx + 2sinxcosx − cosx − 1/2 = 0`,`sinx(1 + 2cosx) − 1/2 ⋅ (2cosx + 1) = 0
@@ -2577,9 +2439,8 @@ m^4 − m^2 + 3m^2 − 3 ≥ 0
 (m^2 − 1)(m^2 + 3) ≥ 0`,`(m − 1)(m + 1)(m^2 + 3) ≥ 0
 m ∈ (−∞,−1] ∪ [1,+∞)
 Wyznaczamy wszystkie wartości parametru m, które jednocześnie spełniają warunki Δ > 0
-cej arkuszy znajdziesz na stronie: arkusze.ploraz x^4 + x^4 + 4 ⋅ x^3 ⋅ x^3 ≥ 3: m ∈ (−∞,−1] ∪ (4,+∞).
-1 2 1 2`,`ę
-Wi`],"MMAP-R0-100-2606-n12":[`Przyjmijmy następujące oznaczenia:
+oraz x^4 + x^4 + 4 ⋅ x^3 ⋅ x^3 ≥ 3: m ∈ (−∞,−1] ∪ (4,+∞).
+1 2 1 2`],"MMAP-R0-100-2606-n12":[`Przyjmijmy następujące oznaczenia:
 P – środek odcinka KL,
 Q – środek krawędzi CD,
 R – środek odcinka MN,
@@ -2609,19 +2470,16 @@ Ponieważ objętość ostrosłupa jest równa 36√3, więc:
 1 a√3
 ⋅ a^2 ⋅ = 36√3
 3 2
-a = 6`,`cej arkuszy znajdziesz na stronie: arkusze.plTrójkąty DCS i NMS są podobne na mocy cechy kąt-kąt-kąt, więc stąd:
-ę
-Wi
+a = 6`,`Trójkąty DCS i NMS są podobne na mocy cechy kąt-kąt-kąt, więc stąd:
 (|NM|)/(|DC|) = (|RS|)/(|QS|)
-|NM| 3/4 a`],"MMAP-R0-100-2606-n13-1":[`Prosta AB przechodzi przez punkty B oraz K = (1,2) o różnych pierwszych
-współrzędnych, więc równanie tej prostej można zapisać w postaci kierunkowej
-y = a(x − 1) + 2, czyli y = ax + (2 − a).`,`Ponieważ punkt B leży na dodatniej półosi Oy, więc B = (0,2 − a) i 2 − a > 0, czyli
-a < 2.
+|NM| 3/4 a
+=
+a a`],"MMAP-R0-100-2606-n13-1":[`Prosta AB przechodzi przez punkty B oraz K = (1,2) o różnych pierwszych
+współrzędnych, więc równanie tej prostej można zapisać w postaci kierunkowej`,`y = a(x − 1) + 2, czyli y = ax + (2 − a).
+Ponieważ punkt B leży na dodatniej półosi Oy, więc B = (0,2 − a) i 2 − a > 0, czyli`,`a < 2.
 Ponieważ punkt A leży na dodatniej półosi Ox, więc A = ( (a−2)/(a) ,0) oraz (a−2)/(a) > 0.`,`Wyznaczamy pole P trójkąta ABC:
-a −a^2
-P = 1/2 ⋅ |AC| ⋅ |BC| = 1/2 ⋅ | (a−2)/(a) | ⋅ |2 − a| = 1/2 ⋅ −2/(a) ⋅ (2 − a) = (+4a−4)/(2a)`,`To należało wykazać.
-cej arkuszy znajdziesz na stronie: arkusze.pl
-ę`,"Wi"],"ZBIOR-MMAP-P0-n1":["Oznaczmy trzy kolejne liczby jako n − 1, n, n + 1, gdzie n ∈ Z.","Wówczas ich suma to","(n − 1) + n + (n + 1) = 3n","Ponieważ n jest liczbą całkowitą, to liczba 3n jest podzielna przez 3."],"ZBIOR-MMAP-P0-n3":[`Z warunków zadania mamy
+a −a^2`,`P = 1/2 ⋅ |AC| ⋅ |BC| = 1/2 ⋅ | (a−2)/(a) | ⋅ |2 − a| = 1/2 ⋅ −2/(a) ⋅ (2 − a) = (+4a−4)/(2a)
+To należało wykazać.`],"ZBIOR-MMAP-P0-n1":["Oznaczmy trzy kolejne liczby jako n − 1, n, n + 1, gdzie n ∈ Z.","Wówczas ich suma to","(n − 1) + n + (n + 1) = 3n","Ponieważ n jest liczbą całkowitą, to liczba 3n jest podzielna przez 3."],"ZBIOR-MMAP-P0-n3":[`Z warunków zadania mamy
 a√2 + b√3 = 0`,`Wynika stąd, że
 a√2 = −b√3`,`Mamy zatem zależność
 (a)/(b) = − √3/√2 oraz (b)/(a) = − √2/√3`,`Podstawiając te wartości do wyrażenia (a)/(b) + (b)/(a) mamy:
@@ -3115,8 +2973,7 @@ parzystą,`,`• przez 3, ponieważ wśród trzech kolejnych liczb całkowitych 
 przez 3.
 Wynika stąd, że iloczyn (k − 1)k(k + 1) jest podzielny przez 6.
 Jednym z czynników w rozkładzie iloczynu abc jest liczba 49, a iloczyn (k − 1)k(k + 1)`,`jest podzielny przez 6, zatem iloczyn abc jest podzielny przez 49 ∙ 6 = 294.
-To należało wykazać.
-Zbiór zadań z matematyki. Zasady oceniania`],"ZBIOR-MMAP-R0-n3":[`Wyznaczając b^2 z warunku zadania, mamy
+To należało wykazać.`],"ZBIOR-MMAP-R0-n3":[`Wyznaczając b^2 z warunku zadania, mamy
 b^2 = 2a^2 + a − 2b^2 − b = 2(a^2 − b^2 ) + (a − b) = 2(a − b)(a + b) + (a − b)
 Wyciągając przed nawias wyrażenie (a − b), otrzymujemy równość`,`b^2 = (a − b)(2a + 2b + 1)
 Zakładając, że 5 jest dzielnikiem różnicy (a − b), możemy stwierdzić, że jest ona również
@@ -3144,11 +3001,11 @@ Zatem`,`k 2k k(l−1) k 2k k(l−1)
 a = b + 10 · b + 10 · b + ...+ 10 · b = b(1 + 10 + 10 + ...+ 10 )
 Oznacza to, że liczba a ma co najmniej dwa naturalne dzielniki większe od 1, zatem jest
 złożona. Dochodzimy więc do sprzeczności, co pokazuje, że niemożliwa jest sytuacja, gdy
-liczba pierwsza a posiada w swoim zapisie n jedynek i n nie jest liczbą pierwszą.`,`Zbiór zadań z matematyki. Zasady oceniania
-Komentarz
+liczba pierwsza a posiada w swoim zapisie n jedynek i n nie jest liczbą pierwszą.`,`Komentarz
 Zauważmy, że z tego, że n jest liczbą pierwszą, wcale nie musi wynikać, że a będzie
 pierwsza.
-Liczba 11 111 = 41 · 271 została zapisana za pomocą pięciu jedynek, a jest, jak widać,`,"liczbą złożoną. Podobnie 1 111 111 = 239 · 4 649."],"ZBIOR-MMAP-R0-n5":[`Zapisujemy sumę liczb x i y w postaci
+Liczba 11 111 = 41 · 271 została zapisana za pomocą pięciu jedynek, a jest, jak widać,
+liczbą złożoną. Podobnie 1 111 111 = 239 · 4 649.`],"ZBIOR-MMAP-R0-n5":[`Zapisujemy sumę liczb x i y w postaci
 x + y = 3k, k ∈ Z
 Stosujemy wzór na sumę sześcianów liczb x i y, kolejno przekształcając wyrażenie`,`x^3 + y^3 = (x + y)[x^2 − xy + y^2 ] = (x + y)[(x + y)^2 − 3xy]
 Z założenia mamy x + y = 3k, zatem możemy przekształcić dalej
@@ -3166,8 +3023,7 @@ Zapisując sumę współczynników przy odpowiednich potęgach, otrzymujemy rów
 Stosujemy wzór na symbol Newtona ( (n)/(k) ), skąd po przekształceniach otrzymujemy kolejno:
 ((n−1)n)/2 + n = 66`,`n^2 + n − 132 = 0
 Rozwiązujemy równanie kwadratowe i sprawdzamy, które z rozwiązań jest liczbą naturalną:
-n = −12 ∉ N oraz n = 11 ∈ N`,`Szukanym wykładnikiem jest n = 11.
-Zbiór zadań z matematyki. Zasady oceniania`],"ZBIOR-MMAP-R0-n7":[`Z równości a√2 + b√3 + c√6 = 0 wynika, że
+n = −12 ∉ N oraz n = 11 ∈ N`,"Szukanym wykładnikiem jest n = 11."],"ZBIOR-MMAP-R0-n7":[`Z równości a√2 + b√3 + c√6 = 0 wynika, że
 2a^2 = 3b^2 + 6bc√2 + 6c^2`,`Rozważmy możliwe współczynniki przy liczbie √2.
 Jeśli bc ≠ 0, to √2 = (2a−3b−6c)/(6bc) byłaby liczbą wymierną, dochodzimy więc do`,`sprzeczności. Wynika z tego, że b = 0 lub c = 0.
 Jeśli b = 0, to a√2 + c√6 = 0, czyli, dzieląc obie strony równania przez √2, mamy`,`a + c√3 = 0. Jeśli założymy, że c ≠ 0, to √3 = − (a)/(c) , ale to przeczy niewymierności liczby
@@ -3201,8 +3057,7 @@ Powyższa suma zawiera tylko parzyste potęgi liczby √5, zatem jest liczbą wy
 2022 2022 2022`,`( ) ⋅ 5^1011 ⋅ 2^1 + ( ) ⋅ 5^1009 ⋅ 2^5 + ...+ ( ) ⋅ 5^1 ⋅ 2^2021 +
 0 (+( (2022/()⋅5) 1010)/2 ⋅2)/2022 4 2020
 +( ) ⋅ 5^0 ⋅ 2^2023
-2022
-Zbiór zadań z matematyki. Zasady oceniania`],"ZBIOR-MMAP-R0-n9":[`Korzystając z definicji wartości bezwzględnej, zapisujemy wyrażenie |2x − 1| bez użycia
+2022`],"ZBIOR-MMAP-R0-n9":[`Korzystając z definicji wartości bezwzględnej, zapisujemy wyrażenie |2x − 1| bez użycia
 symbolu wartości bezwzględnej:
 2x − 1,gdy x ≥ 1/2
 ((|2x−1|={)/(−2x+1,gdyx<) 1)/2
@@ -3258,12 +3113,11 @@ m^2
 2( (2m+7)/6 ) = (−3m+21)/2
 4m^2 m^2`,`2 ⋅ (+28m+49)/36 = (−3m+21)/2
 4m^2 + 28m + 49 = 9m^2 − 27m + 189
-Zbiór zadań z matematyki. Zasady oceniania
-5m^2 − 55m + 140 = 0`,`m^2 − 11m + 28 = 0
-Obliczamy wyróżnik trójmianu kwadratowego: Δ = 9.
+5m^2 − 55m + 140 = 0
+m^2 − 11m + 28 = 0`,`Obliczamy wyróżnik trójmianu kwadratowego: Δ = 9.
 Pierwiastkami tego równania są liczby 4 oraz 7.
-Dla m = 4 zadane równanie ma postać 2x^2 − 15x + 25 = 0, a jego pierwiastkami są`,`liczby 5 i^5 , więc warunki zadania są spełnione.
-Dla (2/(m=7))/7 zadane równanie ma postać 2x^2 − 21x + 49 = 0, a jego pierwiastkami są
+Dla m = 4 zadane równanie ma postać 2x^2 − 15x + 25 = 0, a jego pierwiastkami są
+liczby 5 i^5 , więc warunki zadania są spełnione.`,`Dla (2/(m=7))/7 zadane równanie ma postać 2x^2 − 21x + 49 = 0, a jego pierwiastkami są
 liczby 7 i , więc warunki zadania są spełnione.
 2`],"ZBIOR-MMAP-R0-n12":[`Musimy wykazać prawdziwość dwóch nierówności. Zaczynając od lewej strony, mamy
 2(√n + 2 − √n + 1) = (2(√n+2−√n+1)⋅(√n+2+√n+1))/((√n+2+√n+1)) =`,`= (2[(n+2)−(n+1)])/((√n+2+√n+1)) = 2/((√n+2+√n+1))
@@ -3314,8 +3168,7 @@ y = f(x)
 −4`,`−5
 −6
 −7
-Równanie f(x) = m nie ma rozwiązań dla m ∈ [−6,0).
-Zbiór zadań z matematyki. Zasady oceniania`],"ZBIOR-MMAP-R0-n16":[`Z warunków zadania wynika, że liczby a1a2, a2a3 oraz a3a1 tworzą ciąg geometryczny.
+Równanie f(x) = m nie ma rozwiązań dla m ∈ [−6,0).`],"ZBIOR-MMAP-R0-n16":[`Z warunków zadania wynika, że liczby a1a2, a2a3 oraz a3a1 tworzą ciąg geometryczny.
 Stosujemy własność ciągu geometrycznego.
 (a a )^2 = a a ⋅ a a
 2 3 1 2 3 1
@@ -3415,12 +3268,11 @@ x x x^2 − h^2
 h + l
 =
 ((2hx)/2)/(−h) 2`,`x x
-Zbiór zadań z matematyki. Zasady oceniania
 (x^2 − h^2 )(h + l) = 2hx^2
 x^2 (l − h) = h^2 (h + l)
 h^2 (h + l)
-x^2 =`,`l − h
-h^2
+x^2 =
+l − h`,`h^2
 x = √ ((h+l))/(l−h)
 Odległość punktu O od podnóża wieży jest równa x = h√ (h+l)/(l−h) .`],"ZBIOR-MMAP-R0-n20":[`D 30° C
 6
@@ -3434,29 +3286,29 @@ uwzględniamy, że |BC| = |BD| :
 Z twierdzenia cosinusów otrzymujemy zależność:
 |CD|^2 = |BD|^2 + |BC|^2 − 2|BD| ⋅ |BC|cos∡CBD =
 = 2|BC|^2 − 2|BC|^2 cos30° = 2|BC|^2 (1 − (√3/()=|BC|) 2)/2 (2 − √3)
-Zbiór zadań z matematyki. Zasady oceniania`,`Zatem
-|CD|^2 6^2 36 36 ∙ (2 + √3)
+Zatem`,`|CD|^2 6^2 36 36 ∙ (2 + √3)
 |BC|^2 = = = = =
 2 − √3 2 − √3 2 − √3 (2 − √3) ∙ (2 + √3)
 = (9∙(8+4√3))/4−3 = 9 ∙ (8 + 4√3)
 2 2 2
-|BC|^2 = 9 ∙ (6 + 2 + 4√3) = 9 ∙ [(√6) + 2 ∙ √6 ∙ √2 + (√2) ] = [3 ∙ (√6 + √2)]`,`|BC| = 3 ∙ (√6 + √2)
-Z własności czworokąta wpisanego w okrąg wiemy, że
+|BC|^2 = 9 ∙ (6 + 2 + 4√3) = 9 ∙ [(√6) + 2 ∙ √6 ∙ √2 + (√2) ] = [3 ∙ (√6 + √2)]
+|BC| = 3 ∙ (√6 + √2)`,`Z własności czworokąta wpisanego w okrąg wiemy, że
 |∡BAD| = 180° − |∡BCD|
 Stąd
 sin∡BAD = sin(180° − |∡BCD|) = sin∡BCD
 Zatem:
-sin∡BAD = sin75° = sin(45° + 30°) = sin45°cos30° + cos45°sin30° =`,`= √2/2  √3/2 + √2/2  1/2 = (√6+√2)/4
-Pole czworokąta ABCD jest równe sumie pól trójkątów ABD i BCD. W celu obliczenia pól
+sin∡BAD = sin75° = sin(45° + 30°) = sin45°cos30° + cos45°sin30° =
+= √2/2  √3/2 + √2/2  1/2 = (√6+√2)/4`,`Pole czworokąta ABCD jest równe sumie pól trójkątów ABD i BCD. W celu obliczenia pól
 tych trójkątów stosujemy wzór
 P = 1/2 absin
 gdzie a, b są długościami dwóch boków trójkąta oraz  jest kątem między tymi bokami.
 Mamy więc
-1`,`P =  |AB| |BD| sin∡ABD
-ΔABD
+1
+P =  |AB| |BD| sin∡ABD`,`ΔABD
 2
 1
-P =  |BC| |BD| sin∡CBD`],"ZBIOR-MMAP-R0-n21":[`Oznaczmy: |CD| = x. Ponieważ kąty BDC i DBA są naprzemianległe, więc trójkąt BCD
+P =  |BC| |BD| sin∡CBD
+ΔBCD`],"ZBIOR-MMAP-R0-n21":[`Oznaczmy: |CD| = x. Ponieważ kąty BDC i DBA są naprzemianległe, więc trójkąt BCD
 jest równoramienny, a co za tym idzie, |CB| = |CD| = x. Wysokość |DE| trapezu
 oznaczmy h.
 x C
@@ -3547,8 +3399,7 @@ i f(3):
 f(0) = −1
 f( 1/2 ) = − 15/16`,`f(1) = −1
 Zatem najmniejszą wartością funkcji f w przedziale [−1,3] jest (−1), a największą 35.
-Zbiorem wartości funkcji f jest przedział [−1,35].
-Zbiór zadań z matematyki. Zasady oceniania`],"ZBIOR-MMAP-R0-n26":[`Oznaczmy wierzchołki trójkąta przez A, B, C w taki sposób,
+Zbiorem wartości funkcji f jest przedział [−1,35].`],"ZBIOR-MMAP-R0-n26":[`Oznaczmy wierzchołki trójkąta przez A, B, C w taki sposób,
 C
 że |AC| = |BC|, punkt D niech zaś będzie spodkiem
 wysokości opuszczonej z wierzchołka C. Ponieważ trójkąt
@@ -3574,37 +3425,37 @@ Stąd dziedziną funkcji P jest zbiór (0,R).`],"ZBIOR-MMAP-R0-n27":[`Oznaczmy p
 długość 2x oraz 3R − 3x.
 Korzystając ze wzoru na pole trójkąta P = (abc)/(4R) , otrzymujemy
 P(x) = (x⋅2x⋅(3R−3x))/(4R)
-Zbiór zadań z matematyki. Zasady oceniania
 a po uporządkowaniu
-3 3`,`P(x) = x^2 − x^3
-2 2R
+3 3
+P(x) = x^2 − x^3`,`2 2R
 Wyznaczamy dziedzinę funkcji. Z nierówności trójkąta mamy:
 x < 2x + (3R − 3x) 2x < x + (3R − 3x) 3R − 3x < x + 2x
 x < 3/2 R x < 3/4 R x > 1/2 R
 Dziedziną funkcji P jest zbiór (^1 R,^3 R).
-2 4`,`Szukamy maksimum funkcji P. W tym celu wyznaczamy pochodną:
-3 3 9
+2 4
+Szukamy maksimum funkcji P. W tym celu wyznaczamy pochodną:`,`3 3 9
 ′
 P (x) = ⋅ 2x − ⋅ 3x^2 = 3x − x^2
 2 2R 2R
 Obliczamy miejsca zerowe funkcji pochodnej:
-′`,`P (x) = 0
-9
+′
+P (x) = 0`,`9
 3x − x^2 = 0
 2R
 x = 0 ∉ ( 1/2 R, 3/4 R) lub x = 2/3 R ∈ ( 1/2 R, 3/4 R)
 Badamy znak funkcji pochodnej:
-9`,`3x − x^2 > 0
-2R
+9
+3x − x^2 > 0`,`2R
 3x(1 − 3/(2R) x) > 0
 Pochodna funkcji P jest dodatnia w przedziale (^1 R,^2 R), czyli funkcja jest rosnąca
 2 3 (P)/2
 w przedziale (^1 R,^2 R]. Pochodna funkcji P jest ujemna w przedziale ( R,^3 R), czyli
-2 3 3`,`funkcja P jest malejąca w przedziale [^2 R,^3 R). To oznacza, że w punkcie (4/(x0=) 2)/3 R
-3 4
+2 3 3
+funkcja P jest malejąca w przedziale [^2 R,^3 R). To oznacza, że w punkcie (4/(x0=) 2)/3 R`,`3 4
 funkcja osiąga wartość największą.
 Obliczamy wartość funkcji P dla x0 =^2 R:
-3`],"ZBIOR-MMAP-R0-n28":[`Złożone pudełko będzie miało kształt prostopadłościanu o wymiarach
+3
+2 3`],"ZBIOR-MMAP-R0-n28":[`Złożone pudełko będzie miało kształt prostopadłościanu o wymiarach
 (10 − 2x) × (16 − 2x) × x, zatem jego objętość v możemy opisać funkcją
 v(x) = (10 − 2x) ⋅ (16 − 2x) ⋅ x = 4x^3 − 52x^2 + 160x = 4(x^3 − 13x^2 + 40x)
 Z warunków zadania wynika, że dziedziną tej funkcji jest zbiór (0,5).
@@ -3616,16 +3467,15 @@ v (x) = 0`,`4(3x^2 − 26x + 40) = 0
 4(x − 2)(3x − 20) = 0
 x = 2 ∈ (0,5) lub x =^20 ∉ (0,5)
 3
-Zbiór zadań z matematyki. Zasady oceniania`,`Badamy znak funkcji pochodnej:
-′
+Badamy znak funkcji pochodnej:`,`′
 v (x) > 0
 4(3x^2 − 26x + 40) > 0
-4(x − 2)(3x − 20) > 0`,`Funkcja pochodna przyjmuje wartości dodatnie dla x ∈ (0,2) oraz wartości ujemne dla
-x ∈ (2,5).
+4(x − 2)(3x − 20) > 0
+Funkcja pochodna przyjmuje wartości dodatnie dla x ∈ (0,2) oraz wartości ujemne dla`,`x ∈ (2,5).
 Wynika stąd, że maksymalnym przedziałem, na którym funkcja v(x) rośnie, jest (0,2], zaś
 maksymalny przedział, na którym maleje, to [2,5).
-Wnioskujemy zatem, że funkcja v osiąga wartość największą dla x = 2.`,`Obliczamy największą objętość pudełka:
-v(2) = 4(2^3 − 13 ⋅ 2^2 + 40 ⋅ 2) = 4(8 − 52 + 80) = 4 ⋅ 36 = 144
+Wnioskujemy zatem, że funkcja v osiąga wartość największą dla x = 2.
+Obliczamy największą objętość pudełka:`,`v(2) = 4(2^3 − 13 ⋅ 2^2 + 40 ⋅ 2) = 4(8 − 52 + 80) = 4 ⋅ 36 = 144
 Największą objętość – równą 144 cm^3 – otrzymamy, odcinając z rogów prostokąta
 kwadraty o boku 2 cm.`],"ZBIOR-MMAP-R0-n29":[`Niech P będzie punktem drogi leżącym najbliżej domu D. Stosujemy twierdzenie
 Pitagorasa i obliczamy odległość AP: √13^2 − 5^2 = √144 = 12 (km).
@@ -3659,9 +3509,9 @@ t (x) = 0
 ((5x−3√x)/2)/(15√x)
 + 25`,`5x − 3√x^2 + 25 = 0
 5x = 3√x^2 + 25
-Zbiór zadań z matematyki. Zasady oceniania
 25x^2 = 9(x^2 + 25)
-16x^2 − 225 = 0`],"ZBIOR-MMAP-R0-n30":[`Ciężarówka ma do przejechania trasę długości S km w czasie (S)/(v) godzin.
+16x^2 − 225 = 0
+225`],"ZBIOR-MMAP-R0-n30":[`Ciężarówka ma do przejechania trasę długości S km w czasie (S)/(v) godzin.
 Zapisujemy funkcję kosztu K przejechania całej trasy:
 K(v) = (S)/(v) ⋅ [(7 + (v)/400 ) ⋅ 8 + 42] = (S)/(v) ⋅ [98 + (v)/50 ] = (98S)/(v) + (Sv)/50
 Z warunków zadania wynika, że dziedziną tej funkcji jest zbiór [40,80].
@@ -3675,24 +3525,23 @@ K (v) = 0
 S
 = 0`,`(− (98S)/2 +)/(v)
 50
-Zbiór zadań z matematyki. Zasady oceniania
 S
 (= (98S)/2)/(v)
 50
-v^2 = 4900`,`v = 70 lub v = −70
-Do dziedziny funkcji K należy tylko pierwsza z tych liczb.
+v^2 = 4900
+v = 70 lub v = −70`,`Do dziedziny funkcji K należy tylko pierwsza z tych liczb.
 Badamy znak funkcji pochodnej:
 ′
 K (v) > 0
 S
-> 0`,`(− (98S)/2 +)/(v)
-50
+> 0
+(− (98S)/2 +)/(v)`,`50
 S
 (> (98S)/2)/(v)
 50
 v^2 > 4900
-(v − 70)(v + 70) > 0`,`Biorąc pod uwagę dziedzinę funkcji K, stwierdzamy, że pochodna przyjmuje wartości
-ujemne dla v ∈ [40,70), zaś wartości dodatnie dla v ∈ (70,80]. Zatem funkcja K maleje
+(v − 70)(v + 70) > 0
+Biorąc pod uwagę dziedzinę funkcji K, stwierdzamy, że pochodna przyjmuje wartości`,`ujemne dla v ∈ [40,70), zaś wartości dodatnie dla v ∈ (70,80]. Zatem funkcja K maleje
 w przedziale [40,70] i rośnie w przedziale [70,80]. Wynika stąd, że funkcja K osiąga
 wartość najmniejszą, gdy v = 70.
 Koszt przejazdu jest najmniejszy, gdy ciężarówka będzie jechać z prędkością 70 km/h.`],"ZBIOR-MMAP-R0-n31":[`Niech r będzie promieniem podstawy stożka, zaś x odległością
@@ -3718,18 +3567,18 @@ V (r) = ⋅ πr ⋅ [2 + 2√1 − r^2 − ] = πr ⋅
 3 3
 √1 − r^2 √1 − r^2
 Obliczamy miejsca zerowe funkcji pochodnej:
-Zbiór zadań z matematyki. Zasady oceniania
-′`,`V (r) = 0
-2√1 − r^2
+′
+V (r) = 0`,`2√1 − r^2
 1/3 πr ⋅ = 0
 ((+2−3r)/2)/(√1−r)
 2√1 − r^2 + 2 − 3r^2 = 0
 2√1 − r^2 = 3r^2 − 2
-Obie strony równania podnosimy do drugiej potęgi:`,`4(1 − r^2 ) = (3r^2 − 2)^2
-4 − 4r^2 = 9r^4 − 12r^2 + 4
+Obie strony równania podnosimy do drugiej potęgi:
+4(1 − r^2 ) = (3r^2 − 2)^2`,`4 − 4r^2 = 9r^4 − 12r^2 + 4
 9r^4 − 8r^2 = 0
 9r^2 (r^2 − (8/()=0))/9
-Równanie to posiada trzy pierwiastki: r1 = 0, r2 = − 2√2/3 oraz r3 = 2√2/3 .`],"ZBIOR-MMAP-R0-n32-1":[`S
+Równanie to posiada trzy pierwiastki: r1 = 0, r2 = − 2√2/3 oraz r3 = 2√2/3 .
+Tylko ostatni należy do dziedziny funkcji V(r).`],"ZBIOR-MMAP-R0-n32-1":[`S
 Niech r będzie promieniem podstawy stożka, a h jego
 wysokością (zobacz rysunek).
 Z twierdzenia Pitagorasa dla trójkąta OBS mamy:
@@ -3766,10 +3615,9 @@ Jedynym miejscem zerowym pochodnej funkcji V jest liczba 4.`,`Badamy znak pochod
 ((hπ(h−4))/2 >0)/(3(h−2))
 h(h − 4) > 0
 Funkcja pochodna V′ przyjmuje wartości ujemne dla h ∈ (2,4) oraz wartości dodatnie`,`dla h ∈ (4,+∞).
-Zbiór zadań z matematyki. Zasady oceniania
 Funkcja V maleje w przedziale (2,4], zaś rośnie w przedziale [4,+∞). Oznacza to, że
-w punkcie h = 4 osiąga wartość najmniejszą równą`,`π
-V(4) = 4/(3(4−2)) = (16π)/6 = 8/3 π`],"INF-MMAP-P0-n3":[`Powołamy się na definicję reszty z dzielenia dwóch liczb całkowitych. Liczba całkowita W
+w punkcie h = 4 osiąga wartość najmniejszą równą
+π`,"V(4) = 4/(3(4−2)) = (16π)/6 = 8/3 π"],"INF-MMAP-P0-n3":[`Powołamy się na definicję reszty z dzielenia dwóch liczb całkowitych. Liczba całkowita W
 przy dzieleniu przez liczbę całkowitą P daje resztę całkowitą R wtedy, gdy istnieje liczba`,`całkowita Q taka, że W = P ⋅ Q + R oraz 0 ≤ R < |P|.
 (Np. liczba 22 przy dzieleniu przez 5 daje resztę równą 2, ponieważ 22 = 5 ⋅ 4 + 2,`,`gdzie 4 jest liczbą całkowitą oraz 2 < 5).
 Liczbę określoną w zadaniu przekształcimy do postaci 5 ⋅ Q + 2:`,`(3n + 5)^2 + 11n^2 − 18 = 9n^2 + 30n + 25 + 11n^2 − 18 = 20n^2 + 30n + 7 =
@@ -3799,12 +3647,11 @@ liczb podzielnych przez 9. To należało udowodnić.`,"Przykładowe zadania z ro
 Obliczamy wyróżnik trójmianu n^2 + 3n + 2 (zobacz w Wybranych wzorach matematycznych):
 Δ = 3^2 − 4 ⋅ 1 ⋅ 2 = 1`,`i stąd obliczamy jego pierwiastki:
 n1 = −3−√1/(2⋅1) = −2
-n2 = (−3+√1)/(2⋅1) = −1`,`18 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025
-Zatem
-n(n^2 + 3n + 2) = n(n + 1)(n + 2)`,`Wśród każdych trzech kolejnych liczb naturalnych n, n + 1, n + 2 co najmniej jedna jest
-podzielna przez 2 i dokładnie jedna jest podzielna przez 3.
-Zatem liczba n(n + 1)(n + 2) dzieli się przez 2 oraz przez 3.`,`Ponadto liczby 2 oraz 3 są względnie pierwsze.
-Zatem liczba n(n^2 + 3n + 2) = n(n + 1)(n + 2) jest podzielna przez 6.`],"INF-MMAP-P0-n7":["Korzystając z własności działań na potęgach, otrzymujemy","3^45 + 9^22 + 27^14 = 3^45 + (3^2 )^22 + (3^314 ) = 3^45 + 3^44 + 3^42","Wyłączamy wspólny czynnik przed nawias","3^45 + 3^44 + 3^42 = 3^42 (3^3 + 3^2 + 1) = 3^42 ⋅ 37","Liczba 3^42 jest liczbą całkowitą, zatem liczba 3^45 + 9^22 + 27^14 jest podzielna przez 37.","20 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025"],"INF-MMAP-P0-n13":[`(x+y)/(x) = 1 + (y)/(x) = 1 + 2/(1+√5) = (1+√5+2)/(1+√5) = (3+√5)/(1+√5) = (3+√5)/(1+√5) ⋅ 1−√5/1−√5 =
+n2 = (−3+√1)/(2⋅1) = −1`,`Zatem
+n(n^2 + 3n + 2) = n(n + 1)(n + 2)
+Wśród każdych trzech kolejnych liczb naturalnych n, n + 1, n + 2 co najmniej jedna jest`,`podzielna przez 2 i dokładnie jedna jest podzielna przez 3.
+Zatem liczba n(n + 1)(n + 2) dzieli się przez 2 oraz przez 3.
+Ponadto liczby 2 oraz 3 są względnie pierwsze.`,"Zatem liczba n(n^2 + 3n + 2) = n(n + 1)(n + 2) jest podzielna przez 6."],"INF-MMAP-P0-n7":["Korzystając z własności działań na potęgach, otrzymujemy","3^45 + 9^22 + 27^14 = 3^45 + (3^2 )^22 + (3^314 ) = 3^45 + 3^44 + 3^42","Wyłączamy wspólny czynnik przed nawias","3^45 + 3^44 + 3^42 = 3^42 (3^3 + 3^2 + 1) = 3^42 ⋅ 37","Liczba 3^42 jest liczbą całkowitą, zatem liczba 3^45 + 9^22 + 27^14 jest podzielna przez 37."],"INF-MMAP-P0-n13":[`(x+y)/(x) = 1 + (y)/(x) = 1 + 2/(1+√5) = (1+√5+2)/(1+√5) = (3+√5)/(1+√5) = (3+√5)/(1+√5) ⋅ 1−√5/1−√5 =
 = (3−3√5+√5−5)/1−5 = −2−2√5/−4 = (1+√5)/2
 (x+y)/(x) = 1 + (y)/(x) = 1 + 2/(1+√5) = 1 + 2/(1+√5) ⋅ 1−√5/1−√5 = 1 + 2−2√5/−4 =
 = 1 + √5−1/2 = (2+√5−1)/2 = (1+√5)/2
@@ -3831,14 +3678,13 @@ a ⋅ b √a − √b a ⋅ b a − b a ⋅ b ⋅ (a − b)
 2`,`a + √b a − b a + √b a − √b a − b
 √ √ √ ( a) − (√b)
 √
-28 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`,`Podstawiamy wartości a i b do otrzymanego wyrażenia i obliczamy jego wartość:
-2
+Podstawiamy wartości a i b do otrzymanego wyrażenia i obliczamy jego wartość:`,`2
 a ⋅ b = (√5 − 2 )(√5 + 2 ) = (√5) − 2^2 = 5 − 4 = 1
-Zauważmy, że:`,`2
-a ⋅ b = (√5 − 2 ) ⋅ (√5 + 2 ) = (√5) − 2^2 = 5 − 4 = 1
+Zauważmy, że:
+2`,`a ⋅ b = (√5 − 2 ) ⋅ (√5 + 2 ) = (√5) − 2^2 = 5 − 4 = 1
 zatem liczby a i b są wzajemnie odwrotne. Zauważamy także, że:
-(√a + √b) ⋅ (√a−√b)/(a−b) = (a−b)/(a−b) = 1`,`co oznacza, że liczby √a + √b i (√a−√b)/(a−b) także są wzajemnie odwrotne, tj. (√a−√b)/(a−b) = 1/(√a+√b)
-Z powyższych zależności wynika
+(√a + √b) ⋅ (√a−√b)/(a−b) = (a−b)/(a−b) = 1
+co oznacza, że liczby √a + √b i (√a−√b)/(a−b) także są wzajemnie odwrotne, tj. (√a−√b)/(a−b) = 1/(√a+√b)`,`Z powyższych zależności wynika
 (a⋅b)/(a+√b) ∶ (√a−√b)/(a−b) = ab · 1/(a+√b) ∶ 1/(a+√b) = 1 ⋅ 1 = 1
 √ √ √`],"INF-MMAP-P0-n18":[`Równanie 2/(2x+1) = (x−1)/(x+2) ma sens liczbowy dla x ≠ − 1/2 i x ≠ −2.
 Przekształcamy równanie:
@@ -3860,13 +3706,12 @@ pełnego kwadratu. Przekształcimy równoważnie trójmian kwadratowy 2x^2 − 3
 2(x − 3/4 ) = 49/8
 (x − 3/4 ) = 49/16
 |x − 3/4 | = 7/4
-34 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`,`x − 3/4 = 7/4 lub x − 3/4 = − 7/4
-x = 7/4 + 3/4 = 10/4 = 5/2 lub x = − 7/4 + 3/4 = − 4/4 = −1
+x − 3/4 = 7/4 lub x − 3/4 = − 7/4`,`x = 7/4 + 3/4 = 10/4 = 5/2 lub x = − 7/4 + 3/4 = − 4/4 = −1
 Rozwiążemy równanie kwadratowe, wykorzystując metodę grupowania wyrazów:
 2x^2 − 5x + 2x − 5 = 0
 2x(x − 5/2 ) + 2(x − 5/2 ) = 0
-(x − 5/2 )(2x + 2) = 0`,`x − 5/2 = 0 lub 2x + 2 = 0
-x = 5/2 lub x = −1
+(x − 5/2 )(2x + 2) = 0
+x − 5/2 = 0 lub 2x + 2 = 0`,`x = 5/2 lub x = −1
 Otrzymane pierwiastki są różne od liczby (− 1/2 ) oraz od liczby (−2), więc są
 rozwiązaniami danego równania.`],"INF-MMAP-P0-n19":[`Przekształcamy nierówność:
 (3x − 4)(x − 1) < x
@@ -3877,8 +3722,7 @@ x1 = (−(−8)−√16)/(2⋅3) = 2/3
 x2 = (−(−8)+√16)/(2⋅3) = 2`,`Podajemy zbiór rozwiązań nierówności: x ∈ ( 2/3 ,2) lub zaznaczamy zbiór rozwiązań na osi
 liczbowej:
 2 x`,`2
-3
-36 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`],"INF-MMAP-P0-n20":[`Równanie podane w zadaniu przekształcamy w sposób równoważny.
+3`],"INF-MMAP-P0-n20":[`Równanie podane w zadaniu przekształcamy w sposób równoważny.
 a^3 + b^3 = (a + b)(a^2 + 3ab + b^2 )
 a^3 + b^3 = a^3 + 3a^2 b + ab^2 + a^2 b + 3ab^2 + b^3`,`a^3 + b^3 = a^3 + 4a^2 b + 4ab^2 + b^3
 0 = 4a^2 b + 4ab^2
@@ -3887,39 +3731,37 @@ równy 0. Zatem:
 4ab = 0 lub a + b = 0`,`Stąd mamy:
 a = 0 lub b = 0 lub a = −b
 Gdy uwzględnimy warunki zadania a ≠ 0 i b ≠ 0, to pozostaje jedynie możliwość a = −b.`,`Stąd otrzymujemy:
-(a)/(b) = (−b)/(b) = −1
-38 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`],"INF-MMAP-P0-n27-1":["[−5,−1) ∪ (7,8]","Przykładowe zadania z rozwiązaniami 45"],"INF-MMAP-P0-n31":[`Zauważmy, że pierwsza współrzędna punktu przecięcia osi symetrii wykresu funkcji
+(a)/(b) = (−b)/(b) = −1`],"INF-MMAP-P0-n27-1":["[−5,−1) ∪ (7,8]","Przykładowe zadania z rozwiązaniami 45"],"INF-MMAP-P0-n31":[`Zauważmy, że pierwsza współrzędna punktu przecięcia osi symetrii wykresu funkcji
 kwadratowej z osią Ox jest środkiem odcinka, którego końcami są miejsca zerowe tej
 funkcji. Zatem:
 3 = (1+x2)/2 i stąd x2 = 5
 Zapiszemy wzór funkcji g w postaci iloczynowej dla pewnego rzeczywistego
 współczynnika a:
-52 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`,`g(x) = a(x − 1)(x − 5)
-Obliczymy współczynnik a. Wykres funkcji przechodzi przez punkt (2,−6), zatem:
+g(x) = a(x − 1)(x − 5)`,`Obliczymy współczynnik a. Wykres funkcji przechodzi przez punkt (2,−6), zatem:
 −6 = a(2 − 1)(2 − 5), więc − 6 = a ⋅ (−3) i stąd a = 2
 Wzór funkcji g w postaci iloczynowej ma postać:
 g(x) = 2(x − 1)(x − 5)
 Naszkicujemy fragment wykresu funkcji kwadratowej y = g(x), który spełnia warunki:
-1) przechodzi przez punkt P = (2,−6),`,`2) posiada oś symetrii x = 3,
-3) przecina oś Ox w punkcie (1,0) (miejsce zerowe funkcji g to x = 1).
+1) przechodzi przez punkt P = (2,−6),
+2) posiada oś symetrii x = 3,`,`3) przecina oś Ox w punkcie (1,0) (miejsce zerowe funkcji g to x = 1).
 1
 y
 8
 x = 3
-6`,`4
-2
+6
+4`,`2
 −8 −6 −4 −2 0 2 4 6 8 x
 – 2
 – 4
 y = g(x)
-(–6)/(–8) P`,`Drugie miejsce zerowe funkcji g jest położone symetrycznie do x1 = 1 względem prostej
-x = 3. Zatem drugim miejscem zerowym jest x2 = 5.
+(–6)/(–8) P
+Drugie miejsce zerowe funkcji g jest położone symetrycznie do x1 = 1 względem prostej`,`x = 3. Zatem drugim miejscem zerowym jest x2 = 5.
 Zapiszemy wzór funkcji g w postaci iloczynowej dla pewnego rzeczywistego
 współczynnika a:
 g(x) = a(x − 1)(x − 5)
 Obliczymy współczynnik a. Wykres funkcji przechodzi przez punkt (2,−6), zatem:
-−6 = a(2 − 1)(2 − 5)`,`Stąd a = 2.
-Wzór funkcji g w postaci iloczynowej ma postać:
+−6 = a(2 − 1)(2 − 5)
+Stąd a = 2.`,`Wzór funkcji g w postaci iloczynowej ma postać:
 g(x) = 2(x − 1)(x − 5)
 Przykładowe zadania z rozwiązaniami 53`],"INF-MMAP-P0-n32-2":[`Wysokość maksymalna, na jaką wzniesie się środek piłki, jest równa współrzędnej y
 wierzchołka paraboli. Skorzystamy ze wzoru na wierzchołek paraboli (zobacz w Wybranych
@@ -3936,8 +3778,7 @@ hmax = yw = q
 = −0,174 ⋅ [(x − 1,3/(2⋅0,174) ) − ( 1,3/(2⋅0,174) ) ] + 2,5 =`,`2/()) 2/())
 = −0,174 ⋅ (x − 1,3/(2⋅0,174) + 0,174 ⋅ ( 1,3/(2⋅0,174) + 2,5
 Zatem
-2`,`hmax = yw = q = 0,174 ⋅ ( 1,3/(2⋅0,174) ) + 2,5 ≈ 4,93 m
-56 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`],"INF-MMAP-P0-n32-3":[`Zauważmy, że w momencie gdy piłka upadła i dotknęła parkietu, to środek piłki należy do
+2`,"hmax = yw = q = 0,174 ⋅ ( 1,3/(2⋅0,174) ) + 2,5 ≈ 4,93 m"],"INF-MMAP-P0-n32-3":[`Zauważmy, że w momencie gdy piłka upadła i dotknęła parkietu, to środek piłki należy do
 paraboli oraz znajduje się na wysokości 0,12 m ponad parkietem. Zatem współrzędne
 (x,y) środka piłki spełniają równanie paraboli, a współrzędna y = 0,12 m.`,`0,12 = −0,174x^2 + 1,3x + 2,5
 0,174x^2 − 1,3x − 2,38 = 0
@@ -3946,8 +3787,7 @@ w Wybranych wzorach matematycznych):
 Δ = (−1,3)^2 − 4 ⋅ 0,174 ⋅ (−2,38) = 3,34648`,`Rozwiązaniami powyższego równania kwadratowego są liczby:
 x1 = 1,3−√3,34648/0,348 x1 = (1,3+√3,34648)/0,348
 x1 ≈ −1,52 x2 ≈ 8,99`,`Współrzędna x środka piłki w momencie, w którym piłka dotknęła parkietu, jest równa
-w przybliżeniu 8,99 m.
-58 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`],"INF-MMAP-P0-n33-2":[`Przyjmijmy, że:
+w przybliżeniu 8,99 m.`],"INF-MMAP-P0-n33-2":[`Przyjmijmy, że:
 m0 – masa początkowa izotopu węgla^14 C,
 m(t) – masa izotopu węgla^14 C po czasie t, licząc od chwili t = 0.
 0
@@ -3974,8 +3814,7 @@ Zatem:
 m1 = 1/2 ⋅ m0 – masa izotopu węgla^14 C w próbce po około 5700 latach.
 m2 = 1/2 ⋅ 1/2 ⋅ m0 = 1/4 ⋅ m0 – masa izotopu węgla^14 C w próbce po około 11400 latach.`,`m3 = 1/2 ⋅ 1/2 ⋅ 1/2 ⋅ m0 = 1/8 ⋅ m0 – masa izotopu węgla^14 C w próbce po około 17100 latach.
 m4 = 1/2 ⋅ 1/2 ⋅ 1/2 ⋅ 1/2 ⋅ m0 = 1/16 ⋅ m0 – masa izotopu węgla^14 C w próbce po około 22800 latach.
-Znalezisko archeologiczne ma około 22800 lat.
-62 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`],"INF-MMAP-P0-n34":[`Obliczymy cztery kolejne wyrazy ciągu, stosując wzór rekurencyjny:
+Znalezisko archeologiczne ma około 22800 lat.`],"INF-MMAP-P0-n34":[`Obliczymy cztery kolejne wyrazy ciągu, stosując wzór rekurencyjny:
 a1 = −2`,`a = 1 ⋅ a + 4 = 1 ⋅ (−2) + 4 = 2
 2 1`,`a3 = 2 ⋅ a2 + 4 = 2 ⋅ 2 + 4 = 8
 a4 = 3 ⋅ a3 + 4 = 3 ⋅ 8 + 4 = 28`,`Obliczymy sumę S4 czterech kolejnych początkowych wyrazów ciągu (an):
@@ -3983,8 +3822,7 @@ S4 = −2 + 2 + 8 + 28 = 36`,"Przykładowe zadania z rozwiązaniami 63"],"INF-MM
 wyrazów an+1 − an jest stała i nie zależy od n.`,`Wyznaczymy an+1:
 a = 4(n + 1) − 9 = 4n + 4 − 9 = 4n − 5 dla n ≥ 1`,`n+1
 Obliczymy różnicę kolejnych dwóch wyrazów ciągu (an):`,`a − a = 4n − 5 − (4n − 9) = 4n − 5 − 4n + 9 = 4 dla każdego n ≥ 1
-n+1 n`,`To oznacza, że ciąg (an) jest ciągiem arytmetycznym o różnicy r = 4.
-64 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`],"INF-MMAP-P0-n37":[`Wyznaczymy kolejne wyrazy ciągu:
+n+1 n`,"To oznacza, że ciąg (an) jest ciągiem arytmetycznym o różnicy r = 4."],"INF-MMAP-P0-n37":[`Wyznaczymy kolejne wyrazy ciągu:
 f(m) = 1/(m) , f(1) = 1, f(2) = 1/2
 Zastosujemy własność/definicję ciągu geometrycznego:
 f(2) f(1) 1/2 1 1
@@ -4173,10 +4011,10 @@ to
 P1 + P2 = 1/2 ⋅ h1 ⋅ (|BC|)/(|CA|)
 6. Prawa strona powyższego równania, na mocy pkt 3., jest równa P3:
 P1 + P2 = P3`,`To kończy dowód.
-88 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025
 Obwody trójkątów: CAW1, ABW2, BCW3 oznaczymy odpowiednio jako O1, O2, O3 .
 1. Wykorzystamy zależności między obwodami a polami figur płaskich podobnych:
-(P2)/(P1) = ( (O2 2/()))/(O1) (P3)/(P1) = ( (O3 2/()))/(O1)`],"INF-MMAP-P0-n47":[`Ponieważ tg α = 2, to |AB| = 4. Zatem |DC| = 4.
+(P2)/(P1) = ( (O2 2/()))/(O1) (P3)/(P1) = ( (O3 2/()))/(O1)
+2. Wykorzystamy fakt, że stosunki obwodów trójkątów podobnych są równe stosunkom`],"INF-MMAP-P0-n47":[`Ponieważ tg α = 2, to |AB| = 4. Zatem |DC| = 4.
 Trójkąt BCD jest prostokątny. Odcinek CE jest wysokością trójkąta BCD poprowadzoną
 na przeciwprostokątną BD.
 Z twierdzenia Pitagorasa obliczamy długość odcinka BD
@@ -4234,17 +4072,17 @@ S`,`podobieństwa trójkątów.
 D
 β β
 k A C
-96 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`,`Zauważmy, że:
-• trójkąt ACB jest równoramienny, gdzie: |AC| = |CB| (na mocy twierdzenia
+Zauważmy, że:`,`• trójkąt ACB jest równoramienny, gdzie: |AC| = |CB| (na mocy twierdzenia
 o odcinkach stycznych).
 • trójkąt ASD jest równoramienny, gdzie: |SD| = |SA| (odcinki SD i SA są
 promieniami okręgu).
 • trójkąt ASB jest równoramienny, gdzie: |SA| = |SB| (odcinki SA i SB są
-promieniami okręgu).`,`• |∡SAC| = 90° (promień poprowadzony do punktu styczności jest prostopadły do
-stycznej)
+promieniami okręgu).
+• |∡SAC| = 90° (promień poprowadzony do punktu styczności jest prostopadły do`,`stycznej)
 Oznaczmy: |∡BAC| = β.
 Ponieważ trójkąt ACB jest równoramienny, więc
-|∡CBA| = |∡BAC| = β oraz |∡ACB| = 180° − 2β`],"INF-MMAP-P0-n49":[`W trójkącie naprzeciw najmniejszego kąta wewnętrznego leży najkrótszy bok, więc musimy
+|∡CBA| = |∡BAC| = β oraz |∡ACB| = 180° − 2β
+Wtedy |∡SAB| = |∡SAC| − |∡BAC| = 90° − β.`],"INF-MMAP-P0-n49":[`W trójkącie naprzeciw najmniejszego kąta wewnętrznego leży najkrótszy bok, więc musimy
 obliczyć sinus kąta ACB.
 Oznaczmy: |∡ACB| = α.
 C`,`α
@@ -4259,7 +4097,7 @@ Z „jedynki trygonometrycznej” obliczymy sinα:
 7`,`sin (2 3/(α=1−())/4 ) =
 16
 Ponieważ α jest kątem ostrym, więc
-sinα = √ 7/16 = √7/4`,"100 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025"],"INF-MMAP-P0-n50":["Zastosujemy twierdzenie Talesa:","(|GF|)/(|BC|) = (|FE|)/(|CD|) , stąd 21/30 = (|FE|)/20 , zatem |FE| = 14","Przykładowe zadania z rozwiązaniami 101"],"INF-MMAP-P0-n54":[`Niech P oznacza punkt przecięcia przekątnych czworokąta ABCD.
+sinα = √ 7/16 = √7/4`],"INF-MMAP-P0-n50":["Zastosujemy twierdzenie Talesa:","(|GF|)/(|BC|) = (|FE|)/(|CD|) , stąd 21/30 = (|FE|)/20 , zatem |FE| = 14","Przykładowe zadania z rozwiązaniami 101"],"INF-MMAP-P0-n54":[`Niech P oznacza punkt przecięcia przekątnych czworokąta ABCD.
 Punkt P jest punktem przecięcia prostych AC i BD.
 Skorzystamy ze wzoru na równanie ogólne prostej, która przechodzi przez dwa dane punkty
 (zobacz w Wybranych wzorach matematycznych).`,`Wyznaczamy równanie prostej AC:
@@ -4276,8 +4114,7 @@ Stąd
 2x − 3 = −4x + 1
 6x = 4`,`x = 2/3
 y = − 5/3
-Zatem punkt przecięcia przekątnych czworokąta ABCD ma współrzędne ( 2/3 ,− 5/3 ).
-106 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`],"INF-MMAP-P0-n55":[`Punkt A jest punktem wspólnym prostych AB i AD, zatem współrzędne tego punktu są
+Zatem punkt przecięcia przekątnych czworokąta ABCD ma współrzędne ( 2/3 ,− 5/3 ).`],"INF-MMAP-P0-n55":[`Punkt A jest punktem wspólnym prostych AB i AD, zatem współrzędne tego punktu są
 rozwiązaniem układu równań
 { (y=x−2)/(y=3x−6)
 Stąd
@@ -4302,16 +4139,16 @@ x − 2 = 3x − 10
 −2x = −8
 x = 4
 y = 2`,`Zatem B = (4,2).
-108 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025
 Punkt A jest punktem wspólnym prostych AB i AD, zatem współrzędne tego punktu są
 rozwiązaniem układu równań
 { (y=x−2)/(y=3x−6)
 Stąd
-x − 2 = 3x − 6`,`−2x = −4
-x = 2
+x − 2 = 3x − 6
+−2x = −4`,`x = 2
 y = 0
 Zatem A = (2,0).
-Oznaczmy przez MAB środek odcinka AB. Prosta SMAB jest równoległa do prostej AD,`],"INF-MMAP-P0-n56":[`Ponieważ punkt P leży na osi Ox, więc jego współrzędne są równe P = (xp,0).
+Oznaczmy przez MAB środek odcinka AB. Prosta SMAB jest równoległa do prostej AD,
+zatem współczynnik kierunkowy prostej SMAB jest równy 3.`],"INF-MMAP-P0-n56":[`Ponieważ punkt P leży na osi Ox, więc jego współrzędne są równe P = (xp,0).
 Stąd, że |AP| = |BP| i ze wzoru na odległość między dwoma punktami otrzymujemy
 równanie
 2 2`,`√ √
@@ -4414,8 +4251,7 @@ Stąd`,`|SE| ⋅ cos30° = 3√3
 |SE| ⋅ √3/2 = 3√3
 |SE| = 6
 Obliczamy pole powierzchni całkowitej Pc ostrosłupa:
-2`,`Pc = (6√3) + 4 ⋅ 1/2 ⋅ 6√3 ⋅ 6 = 108 + 72√3
-122 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`],"INF-MMAP-P0-n62":[`Zastosujemy regułę mnożenia. Zauważmy, że utworzenie znaku polega na podjęciu kolejno
+2`,"Pc = (6√3) + 4 ⋅ 1/2 ⋅ 6√3 ⋅ 6 = 108 + 72√3"],"INF-MMAP-P0-n62":[`Zastosujemy regułę mnożenia. Zauważmy, że utworzenie znaku polega na podjęciu kolejno
 6 decyzji o tym, jaki ma być rodzaj punktu – elementu znaku. Punkt może być wypukły albo
 może nie być wypukły. Zatem mamy dwie możliwości wyboru rodzaju punktu: albo .
 2 możliwości: 2 możliwości:
@@ -4502,8 +4338,7 @@ trzeciej, drugiej lub pierwszej:
 firmy F:`,`(1 ⋅ 1,5 + 1 ⋅ 2 + 4 ⋅ 2,5 + 7 ⋅ 3 + 10 ⋅ 3,5 + 14 ⋅ 4 + 13 ⋅ 4,5 + 9 ⋅ 5 + 6 ⋅ 5,5) tys. zł
 x = +`,`(1 + 1 + 4 + 7 + 10 + 14 + 13 + 9 + 6 + 3 + 2 + 1 + 1 + 1 + 2)
 (3 ⋅ 6 + 2 ⋅ 6,5 + 1 ⋅ 7 + 1 ⋅ 7,5 + 1 ⋅ 8,5 + 2 ⋅ 10) tys. zł`,`+ = (336tys. zł)/75
-(1 + 1 + 4 + 7 + 10 + 14 + 13 + 9 + 6 + 3 + 2 + 1 + 1 + 1 + 2)`,`x = 4,48 tys. zł
-136 Informator o egzaminie maturalnym z matematyki na poziomie podstawowym od roku szkolnego 2024/2025`],"INF-MMAP-P0-n65-4":[`Obliczymy, ile jest łącznie takich osób w firmie F, które zarabiają miesięcznie 5,5 tys. zł lub
+(1 + 1 + 4 + 7 + 10 + 14 + 13 + 9 + 6 + 3 + 2 + 1 + 1 + 1 + 2)`,"x = 4,48 tys. zł"],"INF-MMAP-P0-n65-4":[`Obliczymy, ile jest łącznie takich osób w firmie F, które zarabiają miesięcznie 5,5 tys. zł lub
 mniej:`,`1 + 1 + 4 + 7 + 10 + 14 + 13 + 9 + 6 = 65
 Określimy, jaki procent wszystkich osób w firmie stanowią łącznie osoby zarabiające`,`miesięcznie 5,5 tys. zł lub mniej:
 65/75 = 0,8(6) ≈ 87%`,`Osoby zarabiające 5,5 tys. zł lub mniej stanowią 87% wszystkich pracowników firmy F.
@@ -4559,7 +4394,7 @@ log5 6 log2 6 1`,`b = = log8 6 = = log2 6 = log2^3 √6
 log5 8 log2 8 3
 b+1`,`Obliczamy a :
 b+1 log2^3 √6+1 log2^3 √6 2log2^3 √6 log2^3 √36 3/(⋅4=4√36)
-a = 4 = 4 ⋅ 4^1 = 2 ⋅ 4 = 2`,"18 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025"],"INF-MMAP-R0-n3":[`1
+a = 4 = 4 ⋅ 4^1 = 2 ⋅ 4 = 2`],"INF-MMAP-R0-n3":[`1
 Przekształcamy wielomian W do postaci W(x) = (x^3 − 16x^2 + 67x − 24).
 8
 Stosujemy do wielomianu x^3 − 16x^2 + 67x − 24 twierdzenie o pierwiastkach całkowitych`,`wielomianu o współczynnikach całkowitych.
@@ -4576,8 +4411,7 @@ iloczynu:
 1
 W(x) = ⋅ (x − 8)(x^2 − 8x + 3)`,`8
 Pierwiastkami trójmianu x^2 − 8x + 3 są liczby: 4 − √13 oraz 4 + √13.
-Pierwiastkami wielomianu W są liczby: 4 − √13, 4 + √13 oraz 8.
-20 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025`],"INF-MMAP-R0-n4":[`Funkcję f przedstawiamy w postaci:
+Pierwiastkami wielomianu W są liczby: 4 − √13, 4 + √13 oraz 8.`],"INF-MMAP-R0-n4":[`Funkcję f przedstawiamy w postaci:
 f(x) = (−3x+41)/(x−13) = (−3(x−13)+2)/(x−13) = −3 + 2/(x−13)`,`Wyznaczamy punkty kratowe.
 Wartość funkcji f będzie liczbą całkowitą tylko wtedy, gdy 2/(x–13) ∈ Z.`,`Szukamy całkowitych wartości x (różnych od 13) takich, dla których (x − 13) jest
 dzielnikiem 2. To prowadzi do następujących czterech przypadków:`,`• x − 13 = −2, co daje x = 11 i f(11) = −3 − 1 = −4 ∈ Z
@@ -4602,62 +4436,61 @@ Odp. m = 2.`],"INF-MMAP-R0-n6":[`Ponieważ f jest funkcją kwadratową, więc p 
 Zauważamy, że liczba x1 = 1 jest miejscem zerowym funkcji f:
 f(1) = p ⋅ 1^2 + (p − 1) ⋅ 1 + 1 − 2p = 0
 Korzystamy ze wzorów Viète’a i wyznaczamy miejsce zerowe x2 funkcji f:
-x1 ⋅ x2 = (1−2p)/(p)
-x2 = (1−2p)/(p)`,`Miejsca zerowe x , x funkcji f różnią się o 1, gdy |x − x | = 1.
+x1 ⋅ x2 = (1−2p)/(p)`,`x2 = (1−2p)/(p)
+Miejsca zerowe x , x funkcji f różnią się o 1, gdy |x − x | = 1.
 1 2 1 2
 Rozwiązujemy równanie |x − x | = 1:
+1 2`,`|x − x | = 1
 1 2
-|x − x | = 1
-1 2`,`|1 − (1−2p)/(p) | = 1
+|1 − (1−2p)/(p) | = 1
 | (3p−1)/(p) | = 1
-Przykładowe zadania z rozwiązaniami 25
-(3p−1)/(p) = 1 ∨ (3p−1)/(p) = −1
+Przykładowe zadania z rozwiązaniami 25`,`(3p−1)/(p) = 1 ∨ (3p−1)/(p) = −1
 3p − 1 = p ∨ 3p − 1 = −p
-p = 1/2 ∨ p = 1/4`,`1 1 3 1
-Dla p = funkcja f przyjmuje postać f(x) = x^2 − x + i ma dwa rzeczywiste
-4 4 4 2
+p = 1/2 ∨ p = 1/4
+1 1 3 1
+Dla p = funkcja f przyjmuje postać f(x) = x^2 − x + i ma dwa rzeczywiste`,`4 4 4 2
 miejsca zerowe: 1 oraz 2.
 1 1 1
-Dla p = funkcja f przyjmuje postać f(x) = x^2 − x i ma dwa rzeczywiste miejsca`,`2 2 2
-zerowe: 0 oraz 1.
+Dla p = funkcja f przyjmuje postać f(x) = x^2 − x i ma dwa rzeczywiste miejsca
+2 2 2`,`zerowe: 0 oraz 1.
 Zatem funkcja f ma dokładnie dwa miejsca zerowe różniące się o 1 tylko wtedy, gdy
 p = 1/4 lub p = 1/2 .
-26 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
-FUNKCJE, CIĄGI, TRYGONOMETRIA,`,"OPTYMALIZACJA I RACHUNEK RÓŻNICZKOWY"],"INF-MMAP-R0-n7":[`Niech x1, x2 ∈ (−1,+∞) oraz x2 > x1. Wtedy
+FUNKCJE, CIĄGI, TRYGONOMETRIA,
+OPTYMALIZACJA I RACHUNEK RÓŻNICZKOWY`],"INF-MMAP-R0-n7":[`Niech x1, x2 ∈ (−1,+∞) oraz x2 > x1. Wtedy
 3x 3x 3x (x + 1) − 3x (x + 1) 3(x − x )
 2 1 2 1 1 2 2 1
 f(x ) − f(x ) = − = =
 2 1
 x2 + 1 x1 + 1 (x2 + 1)(x1 + 1) (x2 + 1)(x1 + 1)
-Ponieważ x2 > x1 , więc różnica x2 − x1 jest dodatnia.`,`28 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
-Z założenia x1, x2 ∈ (−1,+∞), więc x2 + 1 > 0 oraz x1 + 1 > 0, oraz
+Ponieważ x2 > x1 , więc różnica x2 − x1 jest dodatnia.`,`Z założenia x1, x2 ∈ (−1,+∞), więc x2 + 1 > 0 oraz x1 + 1 > 0, oraz
 (x + 1)(x + 1) > 0.
 2 1
 3(x −x )
 Iloraz liczb dodatnich jest liczbą dodatnią, więc
-(x (2/(+1)(x) 1/(+1)) >0.)/1`,`2
-Zatem f(x ) > f(x ) dla każdego x oraz x takich, że x > −1, x > −1 i x > x .
+(x (2/(+1)(x) 1/(+1)) >0.)/1
+2`,`Zatem f(x ) > f(x ) dla każdego x oraz x takich, że x > −1, x > −1 i x > x .
 2 1 1 2 1 2 2 1
 To oznacza, że funkcja f jest rosnąca w przedziale (−1,+∞). To kończy dowód.
 Niech x ∈ (−1,+∞).
 ′
-Wyznaczamy pochodną f funkcji f:`,`′ ′
-(3x) ⋅ (x + 1) − (3x) ⋅ (x + 1) 3(x + 1) − 3x ⋅ 1 3
+Wyznaczamy pochodną f funkcji f:
+′ ′`,`(3x) ⋅ (x + 1) − (3x) ⋅ (x + 1) 3(x + 1) − 3x ⋅ 1 3
 ′
 f (x) = = =
 (x + 1)^2 (x + 1)^2 (x + 1)^2
 dla każdego x ∈ (−1,+∞).
-Funkcja f jest różniczkowalna w przedziale (−1,+∞), a jej pochodna jest w każdym`,`punkcie tego przedziału dodatnia. Zatem funkcja f jest w tym przedziale rosnąca.
-To kończy dowód.
+Funkcja f jest różniczkowalna w przedziale (−1,+∞), a jej pochodna jest w każdym
+punkcie tego przedziału dodatnia. Zatem funkcja f jest w tym przedziale rosnąca.`,`To kończy dowód.
 Niech x1, x2 ∈ (−1,+∞) będą dwoma dowolnymi argumentami funkcji f. Załóżmy, że
 x1 < x2. Wtedy
 0 < x1 + 1 < x2 + 1
 Dzieląc obie strony nierówności x1 + 1 < x2 + 1 przez liczbę dodatnią (x1 + 1)(x2 + 1),
-otrzymujemy nierówność równoważną`,`1/(x2+1) < 1/(x1+1)
-i dalej
+otrzymujemy nierówność równoważną
+1/(x2+1) < 1/(x1+1)`,`i dalej
 3/(x2+1) < 3/(x1+1)
 − 3/(x1+1) < − 3/(x2+1)
-3 − 3/(x1+1) < 3 − 3/(x2+1)`],"INF-MMAP-R0-n8":[`Skorzystamy z twierdzenia o trzech ciągach.
+3 − 3/(x1+1) < 3 − 3/(x2+1)
+(3x1+3)/(x1+1) − 3/(x1+1) < (3x2+3)/(x2+1) − 3/(x2+1)`],"INF-MMAP-R0-n8":[`Skorzystamy z twierdzenia o trzech ciągach.
 (n)/(√2⋅7) n
 Rozważmy ciągi an = ((n)/√7 n)/(n) oraz cn = określone dla każdego n ∈ N.`,`n n n
 Zauważmy, że 7 ≤ 6 + 7 ≤ 2 ⋅ 7 dla każdego n ∈ N, więc
@@ -4711,25 +4544,25 @@ L`,`K′
 L′
 K
 A B
-36 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
 Pokażemy, że sieć dróg z węzłami K i L można zastąpić siecią krótszą – z węzłami K’
-oraz L’.`,`Niech D’ będzie punktem symetrycznym do punktu D względem prostej p. Wówczas
-punkty D’, K’ oraz A są współliniowe, więc
+oraz L’.
+Niech D’ będzie punktem symetrycznym do punktu D względem prostej p. Wówczas`,`punkty D’, K’ oraz A są współliniowe, więc
 ′
 |DK| + |KA| = |D K| + |KA| ≥ |D′A| = |DK′| + |K′A|
 Podobnie pokazujemy, że |BL| + |LC| ≥ |BL′| + |L′C|. Ponadto odcinek K′L′ jest
 równoległy do prostej AB, więc |K′L′| ≤ |KL|. Zatem sieć dróg z węzłami K′ i L′ jest
-krótsza niż z węzłami K i L.`,`Oznaczmy odległość punktu K′ od prostej AD przez x, natomiast punktu L′ od
-prostej BC – przez y. Długość d sieci z węzłami K′ i L′ jest równa
+krótsza niż z węzłami K i L.
+Oznaczmy odległość punktu K′ od prostej AD przez x, natomiast punktu L′ od`,`prostej BC – przez y. Długość d sieci z węzłami K′ i L′ jest równa
 d = 2√150^2 + x^2 + 2√150^2 + y^2 + 300 − x − y
 gdzie x ∈ [0,300), y ∈ [0,300) i x + y < 300.
 Zbadamy funkcję f(x) = 2√150^2 + x^2 − x określoną dla x ∈ [0,300).
 1 1 2x
-′`,`f (x) = 2 ⋅ ⋅ ⋅ 2x − 1 = − 1
-2
+′
+f (x) = 2 ⋅ ⋅ ⋅ 2x − 1 = − 1`,`2
 √150^2 + x^2 √150^2 + x^2
 ′
-f (x) = 0`],"INF-MMAP-R0-n11":[`Obliczamy wartości funkcji na końcach przedziału [ 1/2 ,4]:
+f (x) = 0
+= 1`],"INF-MMAP-R0-n11":[`Obliczamy wartości funkcji na końcach przedziału [ 1/2 ,4]:
 2 ⋅ 1/2 − 3 1 4 1
 (1/(f())/2 ) = = − + 4 = 3`,`1 (+4log1)/2 2 5 5
 + 2
@@ -4803,14 +4636,12 @@ x`,`4cos^2 x − 12cosx + 9 = −8cos(2 ⋅ ) + 12
 Ponieważ 3/2 ∉ [−1,1], więc cosx = − 1/2 .
 Korzystamy z wykresu funkcji cosinus i zapisujemy rozwiązanie równania cosx = − 1/2`,`w przedziale (0,π):
 x = 2/3 π`],"INF-MMAP-R0-n16":[`Niech f będzie funkcją określoną wzorem f(x) = x^4 − 7x^3 + 9x^2 + 8x − 2 dla x ∈ R.
-Obliczamy wartości funkcji f w kilku punktach przedziału (−2,2):
-f(−1) = (−1)^4 − 7 ⋅ (−1)^3 + 9 ⋅ (−1)^2 + 8 ⋅ (−1) − 2 = 7`,`f(0) = −2
-f(1) = 1^4 − 7 ⋅ 1^3 + 9 ⋅ 1^2 + 8 ⋅ 1 − 2 = 9
+Obliczamy wartości funkcji f w kilku punktach przedziału (−2,2):`,`f(−1) = (−1)^4 − 7 ⋅ (−1)^3 + 9 ⋅ (−1)^2 + 8 ⋅ (−1) − 2 = 7
+f(0) = −2`,`f(1) = 1^4 − 7 ⋅ 1^3 + 9 ⋅ 1^2 + 8 ⋅ 1 − 2 = 9
 Funkcja f jest ciągła jako funkcja wielomianowa, więc na mocy twierdzenia Darboux`,`funkcja f przyjmuje w przedziale (−1,0) wszystkie wartości ze zbioru (−2,7).
-Zatem istnieje x1 ∈ (−1,0) takie, że f(x1) = 0.
-Podobnie, funkcja f przyjmuje w przedziale (0,1) wszystkie wartości ze zbioru (−2,9),`,`więc istnieje x2 ∈ (0,1) takie, że f(x2) = 0.
-To oznacza, że w przedziale (−2,2) równanie podane w treści zadania ma co najmniej
-dwa różne rozwiązania.`,"50 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025"],"INF-MMAP-R0-n17":[`Przekształcamy wzór ciągu (a ) do postaci
+Zatem istnieje x1 ∈ (−1,0) takie, że f(x1) = 0.`,`Podobnie, funkcja f przyjmuje w przedziale (0,1) wszystkie wartości ze zbioru (−2,9),
+więc istnieje x2 ∈ (0,1) takie, że f(x2) = 0.`,`To oznacza, że w przedziale (−2,2) równanie podane w treści zadania ma co najmniej
+dwa różne rozwiązania.`],"INF-MMAP-R0-n17":[`Przekształcamy wzór ciągu (a ) do postaci
 n
 (n + 5)^2 (n + 5)^2
 a = (p + 1) ⋅ + (2p + 2) ⋅
@@ -4837,8 +4668,7 @@ a = [(p + 1) ⋅ + (2p + 2) ⋅ ] =
 lim/(n→+∞) n lim/(n→+∞)
 (n + 1)(n + 2) (n + 2)(n + 3)`,`= (p + 1) ⋅ ((n+5))/(n→+∞(n+1)(n+2)) lim + (2p + 2) ⋅ ((n+5))/(n→+∞(n+2)(n+3)) lim =
 = (p + 1) ⋅ 1 + (2p + 2) ⋅ 1 = 3p + 3
-Z warunków zadania otrzymujemy 12 = 3p + 3, więc p = 3.
-52 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025`],"INF-MMAP-R0-n18-1":[`Załóżmy, że układ równań (1)–(2) ma rozwiązanie w zbiorze liczb rzeczywistych nie
+Z warunków zadania otrzymujemy 12 = 3p + 3, więc p = 3.`],"INF-MMAP-R0-n18-1":[`Załóżmy, że układ równań (1)–(2) ma rozwiązanie w zbiorze liczb rzeczywistych nie
 mniejszych od 4. Wtedy
 { (a+b+c=20)/(ab+bc+ca=128) (3)
 Przekształcamy układ równań do postaci, w której otrzymamy równanie kwadratowe
@@ -4905,20 +4735,20 @@ f(t) = 16t^2 + (15 − 2t)^2 = 20t^2 − 60t + 225 dla t ∈ [0,5]
 osiąga wartość najmniejszą.`,`Korzystamy z własności funkcji kwadratowej i obliczamy argument, dla którego funkcja f
 osiąga wartość najmniejszą:
 t = 60/(2⋅20) = 1,5 ∈ [0,5]
-60 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
 więc funkcja f osiąga wartość najmniejszą dla t = 1,5. Zatem funkcja d osiąga wartość
 najmniejszą dla argumentu t = 1,5.
-Odległość między zastępami harcerzy będzie najmniejsza o godzinie 10:30.`,`Niech d1 będzie odległością (w km) zastępu „Tropiciele” od miejscowości A.
-Wyznaczamy zależność d1 od czasu t (w godzinach), jaki upłynął od chwili wyruszenia
+Odległość między zastępami harcerzy będzie najmniejsza o godzinie 10:30.
+Niech d1 będzie odległością (w km) zastępu „Tropiciele” od miejscowości A.`,`Wyznaczamy zależność d1 od czasu t (w godzinach), jaki upłynął od chwili wyruszenia
 zastępu z miejscowości A:
 d (t) = 4t dla t ∈ [0,5].
 1
 Niech d2 będzie odległością (w km) zastępu „Korsarze” od miejscowości A.
-Wyznaczamy zależność d2 od czasu t (w godzinach), jaki upłynął od chwili wyruszenia`,`zastępu z miejscowości B:
-15
+Wyznaczamy zależność d2 od czasu t (w godzinach), jaki upłynął od chwili wyruszenia
+zastępu z miejscowości B:`,`15
 d (t) = 15 − 2t dla t ∈ [0, ].
 2
-2`],"INF-MMAP-R0-n20":[`Dochód Z firmy to przychód R pomniejszony o koszty K.
+2
+Odległość d między zastępami w chwili t wynosi`],"INF-MMAP-R0-n20":[`Dochód Z firmy to przychód R pomniejszony o koszty K.
 Ponieważ przychód wyraża się zależnością R = Q ⋅ P, więc
 R(Q) = 90Q − 0,1Q^2
 Wyznaczamy zależność dochodu od wielkości produkcji:
@@ -4940,7 +4770,6 @@ funkcja Z jest rosnąca w przedziale [0,Q ]
 funkcja Z jest malejąca w przedziale [Q ,900].
 1`,`Zatem funkcja Z przyjmuje największą wartość dla argumentu Q1 = 25,5.
 Dochód firmy jest największy przy wielkości produkcji 25 500 sztuk.
-66 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
 PLANIMETRIA, GEOMETRIA ANALITYCZNA, STEREOMETRIA`],"INF-MMAP-R0-n21":[`Przyjmijmy oznaczenia jak na rysunku 1.
 E
 Rysunek 1.
@@ -4980,50 +4809,48 @@ cos|∡BEC| = 31/32`],"INF-MMAP-R0-n22":[`Punkt P leży na obu prostych, więc
 (((2xP+y)/({) P)/(xP−3y))/(P) + 5m + 5 = 0
 Z powyższego układu równań wyznaczamy współrzędne punktu P:
 xP = m + 1
-yP = 2(m + 1)`,`74 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
-Ponieważ xP > 0 i yP > 0, więc
+yP = 2(m + 1)`,`Ponieważ xP > 0 i yP > 0, więc
 m + 1 > 0 i 2(m + 1) > 0
 co daje m ∈ (−1,+∞).
 8 8
-Uwzględniamy warunki zadania yP ≥ x^2 i 2 < − + :`,`P 2
-x
+Uwzględniamy warunki zadania yP ≥ x^2 i 2 < − + :
+P 2`,`x
 (y ) P
 P
 8 8
-2(m + 1) ≥ (m + 1)^2 i 2 < − +`,`[2(m + 1)]^2 m + 1
-2 8
+2(m + 1) ≥ (m + 1)^2 i 2 < − +
+[2(m + 1)]^2 m + 1`,`2 8
 2(m + 1) ≥ (m + 1)^2 i 2 < − +
 (m + 1)^2 m + 1
 2
-−(m + 1)(m − 1) ≥ 0 i +`,`((2(m+1))/2)/((m+1)) 2 (− (8(m+1))/2 <0)/((m+1))
-(m + 1)
+−(m + 1)(m − 1) ≥ 0 i +
+((2(m+1))/2)/((m+1)) 2 (− (8(m+1))/2 <0)/((m+1))`,`(m + 1)
 2m^2
 m ∈ [−1,1] i
 ((−4m−4)/2 <0)/((m+1))
-m ∈ [−1,1] i 2m^2 − 4m − 4 < 0 i m ≠ −1`,`m ∈ [−1,1] i m ∈ (1 − √3,1 + √3) i m ≠ −1
-m ∈ (1 − √3,1]
+m ∈ [−1,1] i 2m^2 − 4m − 4 < 0 i m ≠ −1
+m ∈ [−1,1] i m ∈ (1 − √3,1 + √3) i m ≠ −1`,`m ∈ (1 − √3,1]
 Ponieważ m ∈ (−1,+∞) i m ∈ (1 − √3,1], więc ostatecznie m ∈ (1 − √3,1].`],"INF-MMAP-R0-n23":[`Zapisujemy równanie okręgu o środku w punkcie S = (19,−11) i promieniu 17√2:
 (x − 19)^2 + (y + 11)^2 = 578
 Obliczamy współrzędne wierzchołków A i C trapezu:
-76 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
-+ (y + 11)^2 = 578`,`{ ((x−19))/(y=x)
-(x − 19)^2 + (x + 11)^2 = 578
++ (y + 11)^2 = 578
+{ ((x−19))/(y=x)`,`(x − 19)^2 + (x + 11)^2 = 578
 2x^2 − 16x − 96 = 0
 x = −4 lub x = 12
-Ponieważ wierzchołek A trapezu ma obie współrzędne ujemne, więc otrzymujemy`,`A = (−4,−4) oraz C = (12,12).
-Obliczamy długość odcinka AC:
+Ponieważ wierzchołek A trapezu ma obie współrzędne ujemne, więc otrzymujemy
+A = (−4,−4) oraz C = (12,12).`,`Obliczamy długość odcinka AC:
 |AC| = √(12 + 4)^2 + (12 + 4)^2 = 16√2
 Po zastosowaniu twierdzenia sinusów do trójkąta ABC otrzymujemy
-(|AC|)/(sin|∡ABC|) = 2R`,`sin|∡ABC| = (|AC|)/(2R) = 16√2/34√2 = 8/17
-Niech E będzie środkiem odcinka AC. Obliczamy |SE| jako odległość punktu S od
+(|AC|)/(sin|∡ABC|) = 2R
+sin|∡ABC| = (|AC|)/(2R) = 16√2/34√2 = 8/17`,`Niech E będzie środkiem odcinka AC. Obliczamy |SE| jako odległość punktu S od
 prostej AC o równaniu x − y = 0:
 d(S,AC) = |SE| = (|19−(−11)|)/2 = 15√2
-√1 + (−1)^2`,`Stosujemy twierdzenie Pitagorasa do trójkąta CES w celu obliczenia długości odcinka EC
-(połowa długości przekątnej AC trapezu ABCD):
+√1 + (−1)^2
+Stosujemy twierdzenie Pitagorasa do trójkąta CES w celu obliczenia długości odcinka EC`,`(połowa długości przekątnej AC trapezu ABCD):
 |EC|^2 = |CS|^2 − |SE|^2
 2 2
-|EC|^2 = (17√2) − (15√2) = 128`,`Zatem |AC| = 2 ⋅ |EC| = 16√2.
-Po zastosowaniu twierdzenia sinusów do trójkąta ABC otrzymujemy
+|EC|^2 = (17√2) − (15√2) = 128
+Zatem |AC| = 2 ⋅ |EC| = 16√2.`,`Po zastosowaniu twierdzenia sinusów do trójkąta ABC otrzymujemy
 (|AC|)/(sin|∡ABC|) = 2R
 sin|∡ABC| = (|AC|)/(2R) = 16√2/34√2 = 8/17
 Przykładowe zadania z rozwiązaniami 77`],"INF-MMAP-R0-n24":[`Obliczamy długości boków trójkąta BCD:
@@ -5106,29 +4933,29 @@ S
 α
 α
 A P B
-88 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025`,`Ponieważ suma miar kątów przy ramieniu trapezu wynosi 180°, więc 2α + 2β = 180°,
-czyli α + β = 90°. Dlatego:
+Ponieważ suma miar kątów przy ramieniu trapezu wynosi 180°, więc 2α + 2β = 180°,`,`czyli α + β = 90°. Dlatego:
 |∡BSC| = 180° − (α + β) = 90°
 oraz
 |∡PSB| = 180° − (90° + α) = β
 To oznacza, że ΔBPS ~ ΔBSC (na podstawie cechy kkk podobieństwa trójkątów).
-Obliczymy skalę podobieństwa trójkątów BPS oraz BSC.`,`Niech E i F oznaczają punkty styczności okręgu i odcinków – odpowiednio – BC
-oraz CD (rysunek 2.).
+Obliczymy skalę podobieństwa trójkątów BPS oraz BSC.
+Niech E i F oznaczają punkty styczności okręgu i odcinków – odpowiednio – BC`,`oraz CD (rysunek 2.).
 D F C
 E Rysunek 2.
 2
 5
-S`,`A P B
-Ponieważ |∡SBE| = |∡CSE| oraz |∡ESB| = |∡ECS|, więc trójkąty prostokątne SBE
+S
+A P B`,`Ponieważ |∡SBE| = |∡CSE| oraz |∡ESB| = |∡ECS|, więc trójkąty prostokątne SBE
 i CSE są podobne (na podstawie cechy kkk podobieństwa trójkątów). Zatem
 (|SE|)/(|BE|) = (|CE|)/(|SE|)
 i dalej
 |SE|^2 = |BE| ⋅ |CE|
-4 = (5 − |CE|) ⋅ |CE|`,`|CE|^2 − 5 ⋅ |CE| + 4 = 0
-|CE| = 1 lub |CE| = 4
+4 = (5 − |CE|) ⋅ |CE|
+|CE|^2 − 5 ⋅ |CE| + 4 = 0`,`|CE| = 1 lub |CE| = 4
 Z twierdzenia o odcinkach stycznych mamy |PB| = |BE| oraz |CE| = |CF|.
 Ponieważ |CD| < |AB|, więc |CE| < |EB| i w konsekwencji |CE| = 1 oraz |BE| = 4.
-Po zastosowaniu twierdzenia Pitagorasa do trójkąta BSE otrzymujemy |BS| = 2√5.`],"INF-MMAP-R0-n27":[`Niech l będzie długością tworzącej stożka, a R – długością promienia podstawy stożka.
+Po zastosowaniu twierdzenia Pitagorasa do trójkąta BSE otrzymujemy |BS| = 2√5.
+Obliczamy skalę podobieństwa trójkątów BSC i BPS:`],"INF-MMAP-R0-n27":[`Niech l będzie długością tworzącej stożka, a R – długością promienia podstawy stożka.
 Rozwiniemy powierzchnię boczną stożka, na której zaznaczymy kluczowe punkty P, B i S.
 Długość odcinka PB oznaczymy jako d. Jest to długość najkrótszej trasy z punktu P do
 bazy (zobacz rys. 1.).
@@ -5170,42 +4997,40 @@ Zauważmy, że suma trzech liczb naturalnych daje przy dzieleniu przez 3 resztę
 LUB
 2) dwie z tych liczb dają przy dzieleniu przez 3 resztę 1, a jedna z tych liczb daje przy
 dzieleniu przez 3 resztę 2,
-LUB`,`98 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
-3) dwie z tych liczb dają przy dzieleniu przez 3 resztę 2, a jedna z tych liczb jest
+LUB`,`3) dwie z tych liczb dają przy dzieleniu przez 3 resztę 2, a jedna z tych liczb jest
 podzielna przez 3.
 Ponieważ w zbiorze M mamy:
-• dokładnie n liczb podzielnych przez 3`,`• dokładnie n + 1 liczb, które przy dzieleniu przez 3 dają resztę 1
-• dokładnie n liczb, które przy dzieleniu przez 3 dają resztę 2,
+• dokładnie n liczb podzielnych przez 3
+• dokładnie n + 1 liczb, które przy dzieleniu przez 3 dają resztę 1`,`• dokładnie n liczb, które przy dzieleniu przez 3 dają resztę 2,
 więc
 |A| = ( (n)/2 ) ⋅ ( (n+1)/1 ) + ( (n+1)/2 ) ⋅ ( (n)/1 ) + ( (n)/2 ) ⋅ ( (n)/1 ) =
-= (n(n−1)(n+1))/2 + ((n+1)⋅n⋅n)/2 + (n(n−1)n)/2 =`,`n(n^2 − 1 + n^2 − n) − 1)
-= (+n+n)/2 = (n(3n)/2
+= (n(n−1)(n+1))/2 + ((n+1)⋅n⋅n)/2 + (n(n−1)n)/2 =
+n(n^2 − 1 + n^2 − n) − 1)`,`= (+n+n)/2 = (n(3n)/2
 Prawdopodobieństwo zdarzenia A jest równe
 n(3n^2 − 1)
-3n^2 − 1`,`P(A) = 2/((3n+1)n(3n−1)) =
-(3n + 1)(3n − 1)
+3n^2 − 1
+P(A) = 2/((3n+1)n(3n−1)) =`,`(3n + 1)(3n − 1)
 2`],"INF-MMAP-R0-n29":[`Próbą Bernoullego jest rozegranie pojedynczej partii szachów z synem. Sukcesem w tej
 próbie jest wygrana pana Nowaka z synem w pojedynczej partii.
 Prawdopodobieństwo sukcesu jest równe p = 0,4, natomiast prawdopodobieństwo porażki
 jest równe q = 0,6.
 Niech n oznacza szukaną liczbę partii oraz niech`,`S^0n – oznacza niewygranie przez ojca żadnej partii szachów,
-100 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
 S^1n – oznacza wygranie przez ojca jednej partii szachów,
 S^2n – oznacza wygranie przez ojca dwóch partii szachów,
-⋮`,`n
-Sn – oznacza wygranie przez ojca n partii szachów.
+⋮
+n`,`Sn – oznacza wygranie przez ojca n partii szachów.
 Korzystamy ze schematu Bernoullego. Prawdopodobieństwo wygrania przez pana Nowaka
 co najmniej jednej partii szachów jest równe
-n`,`P(S^1 ∪ S^2 ∪ S^3 ∪ ...∪ S ) = 1 − P(S^0 )
-n n n n n
+n
+P(S^1 ∪ S^2 ∪ S^3 ∪ ...∪ S ) = 1 − P(S^0 )`,`n n n n n
 Zatem
 1 − P(S^0 ) > 0,95
-n`,`n
 n
+n`,`n
 1 − ( ) ⋅ (0,4)^0 ⋅ (0,6) > 0,95
 0
-n`,`1 − (0,6) > 0,95
 n
+1 − (0,6) > 0,95`,`n
 (0,6) < 0,05
 n ≥ 6
 Pan Nowak musi rozegrać z synem co najmniej sześć partii.`],"INF-MMAP-R0-n30":[`Przyjmijmy następujące oznaczenia:
@@ -5216,10 +5041,9 @@ Z – zdarzenie polegające na tym, że wylosowana osoba z populacji jest zdrowa
 Należy obliczyć P(C|+).
 Zgodnie z warunkami zadania:`,`P(C) = 0,002, więc P(Z) = 0,998
 P(+|C) = 0,99, więc P(−|C) = 0,01
-P(−|Z) = 0,98, więc P(+|Z) = 0,02.`,`102 Informator o egzaminie maturalnym z matematyki na poziomie rozszerzonym od roku szkolnego 2024/2025
-Stosujemy twierdzenie Bayesa i obliczamy szukane prawdopodobieństwo:
-P(C)`,`P(C|+) = P(+|C) ⋅
-P(+|Z) ⋅ P(Z) + P(+|C) ⋅ P(C)
+P(−|Z) = 0,98, więc P(+|Z) = 0,02.`,`Stosujemy twierdzenie Bayesa i obliczamy szukane prawdopodobieństwo:
+P(C)
+P(C|+) = P(+|C) ⋅`,`P(+|Z) ⋅ P(Z) + P(+|C) ⋅ P(C)
 P(C|+) = 0,99 ⋅ 0,002/(0,02⋅0,998+0,99⋅0,002) = 99/1097 ≈ 0,09`],"INF-MMAP-R0-n31":[`W poniższym rozwiązaniu przez n(K,L) rozumieć będziemy liczbę wszystkich najkrótszych
 dróg z punktu K do punktu L.
 Zaznaczmy na schemacie ulic punkty C, D, E, F, G (zobacz rysunek 1.).
@@ -5263,51 +5087,49 @@ Zatem liczba 4k(k + 1) + 2024 jest podzielna przez 8 jako suma liczb podzielnych
 przez 8. To kończy dowód.`,`Zauważmy, że n^2 + 2023 = n^2 − 1 + 2024 = (n − 1)(n + 1) + 8 ⋅ 506 .
 Ponieważ n jest liczbą całkowitą nieparzystą, to n − 1 i n + 1 to dwie kolejne liczby
 parzyste. Zatem jedna z tych liczb jest podzielna przez 4. Stąd wynika, że iloczyn`,`(n − 1)(n + 1) jest podzielny przez 2 ⋅ 4 = 8. Suma dwóch liczb podzielnych przez 8 jest
-podzielna przez 8. To kończy dowód.
-Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom podstawowy)`],"MMAP-P0-100-2203-n10-3":[`Korzystamy ze wzoru na postać kanoniczną funkcji kwadratowej i zapisujemy
+podzielna przez 8. To kończy dowód.`],"MMAP-P0-100-2203-n10-3":[`Korzystamy ze wzoru na postać kanoniczną funkcji kwadratowej i zapisujemy
 f(x) = a(x − p)^2 + q.`,`Odczytujemy z wykresu funkcji f współrzędne wierzchołka paraboli: p = 1 oraz q = 8.
-Zatem f(x) = a(x − 1)^2 + 8.`,`Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom podstawowy)
-Z wykresu odczytujemy jedno z miejsc zerowych funkcji f, np. x = −1. Ponieważ`,`f(−1) = 0, więc
-0 = a(−1 − 1)^2 + 8`,`a = −2
-Wzór funkcji f w postaci kanonicznej: f(x) = −2(x − 1)^2 + 8.`],"MMAP-P0-100-2203-n13-2":[`Pacjent przyjmuje jedenastą dawkę leku po 40 dniach, licząc od momentu przyjęcia
+Zatem f(x) = a(x − 1)^2 + 8.`,`Z wykresu odczytujemy jedno z miejsc zerowych funkcji f, np. x = −1. Ponieważ
+f(−1) = 0, więc`,`0 = a(−1 − 1)^2 + 8
+a = −2`,"Wzór funkcji f w postaci kanonicznej: f(x) = −2(x − 1)^2 + 8."],"MMAP-P0-100-2203-n13-2":[`Pacjent przyjmuje jedenastą dawkę leku po 40 dniach, licząc od momentu przyjęcia
 pierwszej dawki.
 Tuż przed przyjęciem jedenastej dawki leku w organizmie pacjenta znajduje się:
 100 ⋅ ( 1/2 ) mg leku z pierwszej dawki,
 9
 100 ⋅ ( 1/2 ) mg leku z drugiej dawki,
-Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom podstawowy)`,`8
-100 ⋅ ( 1/2 ) mg leku z trzeciej dawki,
+8`,`100 ⋅ ( 1/2 ) mg leku z trzeciej dawki,
 ⋮
 2
 mg leku z dziewiątej dawki,
 (100⋅( 1/2 ))/1
-100 ⋅ ( 1/2 ) mg leku z dziesiątej dawki.`,`Łącznie w organizmie pacjenta znajduje się
-1^10
+100 ⋅ ( 1/2 ) mg leku z dziesiątej dawki.
+Łącznie w organizmie pacjenta znajduje się`,`1^10
 1 2 9 10
 1 − ( )
 1
 (1/(100⋅())/2 ) (1/(+100⋅())/2 ) (1/(+...+100⋅())/2 ) + 100 ⋅ ( (1/()))/2 = 100 ⋅ ⋅ =
-2`,`((2/1)/1−)/2
-= 100(1 − ( 1/2 ) ) ≈ 99,9 mg leku.
+2
+((2/1)/1−)/2`,`= 100(1 − ( 1/2 ) ) ≈ 99,9 mg leku.
 Obliczamy i zapisujemy w lewej tabeli łączną masę leku (w mg), który jest w organizmie
 pacjenta tuż po przyjęciu każdej kolejnej dawki 100 mg tego leku.
 W prawej tabeli obliczamy i zapisujemy masę leku (w mg), który pozostaje w organizmie
 pacjenta tuż przed przyjęciem kolejnej dawki, z uwzględnieniem czasu półtrwania tego leku
-(T = 4 doby) w organizmie pacjenta.`,`tuż po przyjęciu tuż przed przyjęciem
-1. dawki 100 50 2. dawki
+(T = 4 doby) w organizmie pacjenta.
+tuż po przyjęciu tuż przed przyjęciem`,`1. dawki 100 50 2. dawki
 2. dawki 150 75 3. dawki
 3. dawki 175 87,5 4. dawki
 4. dawki 187,5 93,75 5. dawki
 5. dawki 193,75 96,88 6. dawki
-6. dawki 196,88 98,44 7. dawki`,`7. dawki 198,44 99,22 8. dawki
-8. dawki 199,22 99,61 9. dawki
+6. dawki 196,88 98,44 7. dawki
+7. dawki 198,44 99,22 8. dawki`,`8. dawki 199,22 99,61 9. dawki
 9. dawki 199,61 99,81 10. dawki
 10. dawki 199,81 99,9 11. dawki
-Zatem tuż przed przyjęciem jedenastej dawki łączna masa tego leku w organizmie pacjenta`],"MMAP-P0-100-2203-n18":[`Ponieważ |∡OAB| = |∡OCD| (z założenia), |∡AOB| = |∡COD| (jako miary kątów
+Zatem tuż przed przyjęciem jedenastej dawki łączna masa tego leku w organizmie pacjenta
+jest równa 99,9 mg.`],"MMAP-P0-100-2203-n18":[`Ponieważ |∡OAB| = |∡OCD| (z założenia), |∡AOB| = |∡COD| (jako miary kątów
 wierzchołkowych) oraz |∡ABO| = |∡CDO| (z twierdzenia o sumie miar kątów w trójkącie),`,`więc trójkąty ABO i ODC są podobne na mocy cechy kkk podobieństwa trójkątów.
 Zatem`,`(|CO|)/(|AO|) = (|OD|)/(|OB|)
 10/5 = (|OD|)/3`,`|OD| = 6
-Długość boku OD trójkąta ODC jest równa 6.`,"Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom podstawowy)"],"MMAP-P0-100-2203-n28":[`Ponieważ losy są ponumerowane kolejno od 1000 do 9999, więc początkowa liczba
+Długość boku OD trójkąta ODC jest równa 6.`],"MMAP-P0-100-2203-n28":[`Ponieważ losy są ponumerowane kolejno od 1000 do 9999, więc początkowa liczba
 wszystkich losów na tej loterii jest równa 9999 − 999 = 9000. Zatem |Ω| = 9000.`,`Niech A oznacza zdarzenie polegające na tym, że pierwszy wylosowany z pojemnika los
 był wygrywający. Wtedy`,`A = {1011,1101,1110,1002,1020,1200,2001,2010,2100,3000}, więc |A| = 10.
 Obliczamy prawdopodobieństwo zdarzenia A:`,"P(A) = (|A|)/(|Ω|) = 10/9000 = 1/900"],"MMAP-P0-100-2203-n29":[`D C
@@ -5318,20 +5140,19 @@ b`,`rysunek).
 30°
 A x B
 Ponieważ 2x + 2b = 200 oraz x > 0 i b > 0, więc b = 100 − x i x ∈ (0,100).
-Wyznaczamy pole P równoległoboku jako funkcję jednej zmiennej x:`,`Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom podstawowy)
-P = x ⋅ b ⋅ sin30°
+Wyznaczamy pole P równoległoboku jako funkcję jednej zmiennej x:`,`P = x ⋅ b ⋅ sin30°
 P(x) = x ⋅ (100 − x) ⋅ 1/2
 1
-P(x) = − x^2 + 50x`,`2
-dla x ∈ (0,100).
+P(x) = − x^2 + 50x
+2`,`dla x ∈ (0,100).
 Wykresem funkcji P jest fragment paraboli skierowanej ramionami do dołu. Z własności
 funkcji kwadratowej wynika, że funkcja P może osiągnąć wartość największą dla argumentu
-50`,`równego pierwszej współrzędnej wierzchołka paraboli, tj. dla x = − = 50. Ponieważ
-2⋅(−^1 )
+50
+równego pierwszej współrzędnej wierzchołka paraboli, tj. dla x = − = 50. Ponieważ`,`2⋅(−^1 )
 2
 50 ∈ (0,100), więc funkcja P osiąga wartość największą dla argumentu x = 50. Wtedy
-b = 100 − x = 100 − 50 = 50 oraz P(50) = 50 ⋅ (100 − 50) ⋅ 1/2 = 1250.`,`Z rozważanych równoległoboków największe pole – równe 1250 – ma ten, który jest
-rombem o boku długości 50.`],"MMAP-R0-100-2203-n1":[`Przekształcamy log4 49, stosując wzór na logarytm potęgi oraz wzór na zamianę podstawy
+b = 100 − x = 100 − 50 = 50 oraz P(50) = 50 ⋅ (100 − 50) ⋅ 1/2 = 1250.
+Z rozważanych równoległoboków największe pole – równe 1250 – ma ten, który jest`,"rombem o boku długości 50."],"MMAP-R0-100-2203-n1":[`Przekształcamy log4 49, stosując wzór na logarytm potęgi oraz wzór na zamianę podstawy
 logarytmu, i otrzymujemy
 1`,`Komunikat o wymaganiach egzaminacyjnych obowiązujących w roku 2023 i 2024,
 https://www.gov.pl/web/edukacja-i-nauka/wymagania-egzaminacyjne-obowiazujace-na-egzaminie-maturalnym-w-
@@ -5339,8 +5160,7 @@ roku-2023-i-2024`,`log3 7 log2 3 log2 3
 log4 49 = 2 ∙ log4 7 = 2 ∙ = 2 ∙ log37/log24 = 2 ∙ log3 7 ∙ = 2 ∙ log3 7 ∙
 log3 4 log2 4 2`,`log2 3
 Zatem
-log4 49 = 2 ∙ b ∙ (a)/2 = a ∙ b`,`Odp. log4 49 = a ⋅ b.
-Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom rozszerzony)`],"MMAP-R0-100-2203-n2":[`Wyznaczamy pochodną funkcji f:
+log4 49 = 2 ∙ b ∙ (a)/2 = a ∙ b`,"Odp. log4 49 = a ⋅ b."],"MMAP-R0-100-2203-n2":[`Wyznaczamy pochodną funkcji f:
 2x ⋅ (x − 1) − (x^2 + 3) ⋅ 1 x^2 − 2x − 3
 ′`,`f (x) = =
 (x − 1)^2 (x − 1)^2
@@ -5353,38 +5173,38 @@ Obliczamy współczynnik b. Ponieważ punkt P leży na prostej stycznej, więc
 −3 = 3/4 ⋅ (−3) + b. Stąd b = − 3/4 .`,"Równanie stycznej do wykresu funkcji f w punkcie P = (−3,−3) ma postać y = 3/4 x − 3/4 ."],"MMAP-R0-100-2203-n3":[`Ponieważ suma wszystkich wyrazów ciągu (a ) istnieje i jest różna od zera, więc a ≠ 0
 n 1
 i iloraz q tego ciągu spełnia warunek |q| < 1.
-Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom rozszerzony)
 Korzystamy ze wzorów na sumę n początkowych wyrazów ciągu geometrycznego oraz na
 sumę wszystkich wyrazów ciągu geometrycznego i obliczamy iloraz q ciągu (a ):
-n`,`1 − q^3 a1
-a + a + a = a ∙ = ⋅ (1 − q^3 ) = S ⋅ (1 − q^3 )
+n
+1 − q^3 a1`,`a + a + a = a ∙ = ⋅ (1 − q^3 ) = S ⋅ (1 − q^3 )
 1 2 3 1
 1 − q 1 − q
 7 = 8(1 − q^3 )
 q = 1/2
-n`,`1−(^1 n
-Zatem i Sn = a1 ⋅ = 2a1 ⋅ [1 − (^1 ) ]. Stąd, wobec a1 ≠ 0,
+n
+1−(^1 n`,`Zatem i Sn = a1 ⋅ = 2a1 ⋅ [1 − (^1 ) ]. Stąd, wobec a1 ≠ 0,
 (S=a1⋅ 1/1− 1=2a1)/2 ((2 ())/1)/1−)/2 2
 n n n
 S−S 2a1−2a1⋅[1−(^1 ) ] 2a1⋅(^1 ) (^1 )
 n 2 2
-otrzymujemy = n^2 = = n .`,`S
-n 2a ⋅[1−(^1 ) ] 1−(^1
+otrzymujemy = n^2 = = n .
+S`,`n 2a ⋅[1−(^1 ) ] 1−(^1
 1 (((n)/(2a⋅[1−()) 1)/1 ])/2 ())/2
 2
 Rozwiązujemy nierówność | (S−Sn)/(Sn) | < 0,001 w zbiorze liczb całkowitych dodatnich:
 | (S−Sn)/(Sn) | < 0,001
-n`,`(^1 )
-2
+n
+(^1 )`,`2
 | | < 0,001
 n
 1 − (^1 )
 2
-n ( (1 (n)/()))/2`,`1 1
-Ponieważ q = ∈ (0,1), więc 1 − ( > 0. Zatem nierówność | | < 0,001
+n ( (1 (n)/()))/2
+1 1`,`Ponieważ q = ∈ (0,1), więc 1 − ( > 0. Zatem nierówność | | < 0,001
 ())/2
 2
-1−( (1 (n)/()))/2`],"MMAP-R0-100-2203-n4":[`Zauważmy, że jednym z rozwiązań równania
+1−( (1 (n)/()))/2
+( (1 (n)/()))/2`],"MMAP-R0-100-2203-n4":[`Zauważmy, że jednym z rozwiązań równania
 (x − 6) ⋅ [(m − 2)x^2 − 4(m + 3)x + m + 1] = 0 (1)
 jest liczba 6. Zatem równanie (1) ma trzy różne rozwiązania rzeczywiste tego samego znaku
 wtedy i tylko wtedy, gdy równanie
@@ -5417,8 +5237,7 @@ Rozwiązujemy warunek (W5):
 m ≠ 11`,`Wyznaczamy część wspólną rozwiązań warunków (W1)–(W5) i otrzymujemy
 m ∈ (−∞,− 19/3 ) ∪ (2,11) ∪ (11,+∞).
 Równanie (1) ma trzy różne rozwiązania tego samego znaku dla
-m ∈ (−∞,− 19/3 ) ∪ (2,11) ∪ (11,+∞).
-Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom rozszerzony)`],"MMAP-R0-100-2203-n5":[`Sumę sześcianów trzech kolejnych liczb całkowitych niepodzielnych przez 4 można zapisać
+m ∈ (−∞,− 19/3 ) ∪ (2,11) ∪ (11,+∞).`],"MMAP-R0-100-2203-n5":[`Sumę sześcianów trzech kolejnych liczb całkowitych niepodzielnych przez 4 można zapisać
 w postaci (a − 1)^3 + a^3 + (a + 1)^3 , gdzie a jest liczbą parzystą niepodzielną przez 4.
 Ponieważ
 (a − 1)^3 + a^3 + (a + 1)^3 = a^3 − 3a^2 + 3a − 1 + a^3 + a^3 + 3a^2 + 3a + 1 = 3a(a^2 + 2),
@@ -5445,8 +5264,7 @@ Jeżeli k = 3m + 1, gdzie m ∈ Z, to liczba k(k^2 + 2) = (3m + 1)[(3m + 1)^2 + 
 = (3m + 1)(9m^2 + 6m + 3) = 3(3m + 1)(3m^2 + 2m + 1) jest podzielna przez 3 jako
 iloczyn liczby 3 i liczby całkowitej (3m + 1)(3m^2 + 2m + 1).`,`Jeżeli k = 3m + 2, gdzie m ∈ Z, to liczba k(k^2 + 2) = (3m + 2)[(3m + 2)^2 + 2] =
 (3m + 2)(9m^2 + 12m + 6) = 3(3m + 2)(3m^2 + 4m + 2) jest podzielna przez 3 jako
-iloczyn liczby 3 i liczby całkowitej (3m + 2)(3m^2 + 4m + 2).
-Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom rozszerzony)`],"MMAP-R0-100-2203-n6-1":[`Ponieważ R ∈ g, więc R = (x,−0,5(x − 0,5)^2 + 4). Zatem
+iloczyn liczby 3 i liczby całkowitej (3m + 2)(3m^2 + 4m + 2).`],"MMAP-R0-100-2203-n6-1":[`Ponieważ R ∈ g, więc R = (x,−0,5(x − 0,5)^2 + 4). Zatem
 2
 √
 |PR| = (x − (−1)) + (−0,5(x − 0,5)^2 + 4 − 1)^2`,`Stosując wzór na kwadrat sumy dwóch wyrażeń, otrzymujemy
@@ -5501,11 +5319,10 @@ sin(2x + x) = 2sinx
 sin(2x) ⋅ cosx + cos(2x) ⋅ sinx = 2sinx`,`2sinxcos^2 x + (cos^2 x − sin^2 x)sinx = 2sinx
 2sinx(1 − sin^2 x) + (1 − 2sin^2 x)sinx = 2sinx
 −4sin^3 x + sinx = 0`,`Stąd otrzymujemy dalej
-Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom rozszerzony)
-(−4sin^2 x + 1)sinx = 0`,`−4sin^2 x + 1 = 0 ∨ sinx = 0
-sinx = 1/2 ∨ sinx = − 1/2 ∨ sinx = 0
-Równanie sinx = 1/2 ma w zbiorze [0,π] dwa rozwiązania: x = 1/6 π oraz x = 5/6 π.`,`Równanie sinx = − 1/2 nie ma w zbiorze [0,π] rozwiązań.
-Równanie sinx = 0 ma w zbiorze [0,π] dwa rozwiązania: x = 0 oraz x = π.
+(−4sin^2 x + 1)sinx = 0
+−4sin^2 x + 1 = 0 ∨ sinx = 0`,`sinx = 1/2 ∨ sinx = − 1/2 ∨ sinx = 0
+Równanie sinx = 1/2 ma w zbiorze [0,π] dwa rozwiązania: x = 1/6 π oraz x = 5/6 π.
+Równanie sinx = − 1/2 nie ma w zbiorze [0,π] rozwiązań.`,`Równanie sinx = 0 ma w zbiorze [0,π] dwa rozwiązania: x = 0 oraz x = π.
 Równanie sin(3x) = 2sinx ma w zbiorze [0,π] cztery rozwiązania: 0, 1/6 π, 5/6 π, π.`],"MMAP-R0-100-2203-n8":[`b
 D C
 Przyjmijmy następujące oznaczenia:
@@ -5523,50 +5340,49 @@ Trapez ABCD jest równoramienny, więc |EB| = (a−b)/2 oraz |AE| = (a+b)/2 .
 Ponieważ a + b + 2c = l (z warunków zadania) oraz a + b = 2c (z własności czworokąta
 opisanego na okręgu otrzymujemy), więc 4c = l, czyli c = 1/4 l. Stąd też |AE| = (a+b)/2 = c.
 Stosujemy twierdzenie Pitagorasa do trójkąta AEC i wyznaczamy wysokość h trapezu:
-Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom rozszerzony)
-|AE|^2 + |EC|^2 = |AC|^2`,`c^2 + h^2 = d^2 .
-2
+|AE|^2 + |EC|^2 = |AC|^2
+c^2 + h^2 = d^2 .`,`2
 l
 h^2 = d^2 − c^2 = d^2 − ( )
 4
 − l^2
-h = (√16d)/4`,`Okrąg opisany na trapezie ABCD jest jednocześnie okręgiem opisanym na trójkącie ABC.
-Stosujemy twierdzenie sinusów do wyznaczenia promienia R okręgu opisanego na
+h = (√16d)/4
+Okrąg opisany na trapezie ABCD jest jednocześnie okręgiem opisanym na trójkącie ABC.`,`Stosujemy twierdzenie sinusów do wyznaczenia promienia R okręgu opisanego na
 trójkącie ABC:
 2R = (|AC|)/(sinα)
 Sinus kąta α obliczamy z trójkąta prostokątnego BEC:
 √
-16d^2 −l^2`,`h √16d^2 − l^2
-sinα = = 4/(l) =
+16d^2 −l^2
+h √16d^2 − l^2`,`sinα = = 4/(l) =
 c l
 4
-Zatem promień R jest równy`],"MMAP-R0-100-2203-n9":[`Oznaczmy przez l prostą, która przechodzi przez wierzchołki A i B trójkąta ABC. Prosta
+Zatem promień R jest równy
+R = (|AC|)/(2sinα) =`],"MMAP-R0-100-2203-n9":[`Oznaczmy przez l prostą, która przechodzi przez wierzchołki A i B trójkąta ABC. Prosta
 ta jest styczna do okręgu O. Równanie prostej l można zapisać w postaci kierunkowej
 y = ax + b (prosta o równaniu x = 9 nie jest styczna do okręgu, gdyż równanie
 (9 − 8)^2 + (y − 4)^2 = 16 ma dwa rozwiązania). Ponieważ A ∈ l, więc 12 = 9a + b, czyli
 b = 12 − 9a.
-Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom rozszerzony)`,`Prosta l ma równanie ax − y + 12 − 9a = 0 i jest styczna do okręgu o środku S = (8,4)
-i promieniu 4. Zatem odległość punktu S od prostej l jest równa 4:
+Prosta l ma równanie ax − y + 12 − 9a = 0 i jest styczna do okręgu o środku S = (8,4)`,`i promieniu 4. Zatem odległość punktu S od prostej l jest równa 4:
 (|a⋅8−4+12−9a|)/2 = 4
 √a + (−1)^2
 Stąd, poprzez przekształcenia równoważne, otrzymujemy kolejno
-|8 − a| = 16√a^2 + 1`,`64 − 16a + a^2 = 16a^2 + 16
-15a^2 + 16a − 48 = 0
+|8 − a| = 16√a^2 + 1
+64 − 16a + a^2 = 16a^2 + 16`,`15a^2 + 16a − 48 = 0
 a = 4/3 ∨ a = − 12/5
 Rozważamy przypadek a = 4/3 .
 Gdy a = 4/3 , to b = 0 i równanie prostej l ma postać y = 4/3 x.
-Wierzchołek B trójkąta ABC jest punktem przecięcia prostych k i l.`,`Rozwiązaniem układu równań jest (x,y) = (0,0). Zatem B = (0,0). Ponieważ
-(((y= 4/3 x)/({))/1)/(y=)
+Wierzchołek B trójkąta ABC jest punktem przecięcia prostych k i l.
+Rozwiązaniem układu równań jest (x,y) = (0,0). Zatem B = (0,0). Ponieważ`,`(((y= 4/3 x)/({))/1)/(y=)
 x
 2
 okrąg O jest styczny do osi Ox i B = (0,0), więc prosta o równaniu y = 0 zawiera bok
-BC trójkąta ABC styczny do danego okręgu w punkcie (8,0).`,`Rozważamy przypadek
-(a=− 12/5 .)/168
+BC trójkąta ABC styczny do danego okręgu w punkcie (8,0).
+Rozważamy przypadek`,`(a=− 12/5 .)/168
 Gdy a = − 12/5 , to b = i otrzymujemy prostą l o równaniu y = − 12/5 x + 168/5 .
 5
 Zauważmy jednak, że prosta o równaniu y = 5/12 x jest prostopadła do prostej
-y = − 12/5 x + 168/5 i tworzy z osią Ox kąt ostry o mierze takiej, że tgα = 5/12 . Prosta k`,`tworzy z osią Ox kąt ostry o mierze β takiej, że (((α)/1)/(tanβ=))/2 . Zatem, korzystając
-z własności funkcji tangens, otrzymujemy α < β. Wynika stąd, że |∡ABS| > 90°, gdzie B
+y = − 12/5 x + 168/5 i tworzy z osią Ox kąt ostry o mierze takiej, że tgα = 5/12 . Prosta k
+tworzy z osią Ox kąt ostry o mierze β takiej, że (((α)/1)/(tanβ=))/2 . Zatem, korzystając`,`z własności funkcji tangens, otrzymujemy α < β. Wynika stąd, że |∡ABS| > 90°, gdzie B
 jest punktem przecięcia prostych k i l. To jest jednak niemożliwe, gdyż (z założenia)
 |∡ABS| = 1/2 |∡ABC|, a 1/2 |∡ABC| < 1/2 ⋅ 180°.`],"MMAP-R0-100-2203-n10":[`Ponieważ k jest współczynnikiem liczbowym, który nie zależy od P ani od α, więc
 obliczymy objętość ostrosłupa prawidłowego o polu powierzchni bocznej P = √2 , w którym
@@ -5593,16 +5409,16 @@ h = √2/(2a)
 Ponieważ α = 30°, więc trójkąt równoramienny ESF jest równoboczny. Zatem
 h = |EF| = √2 ⋅ |EB| = (a√2)/2 . Stąd
 √2/(2a) = (a√2)/2`,`a = 1
-Arkusz pokazowy z egzaminu maturalnego z matematyki (poziom rozszerzony)
 więc
 2
 1
 h (2 √2/(=())/(2a) ) =
-2`,`Stosujemy twierdzenie Pitagorasa do trójkąta FOS i obliczamy wysokość H ostrosłupa
-ABCDS:
+2
+Stosujemy twierdzenie Pitagorasa do trójkąta FOS i obliczamy wysokość H ostrosłupa`,`ABCDS:
 |OS|^2 = |FS|^2 − |OF|^2
 2
-a`],"MMAP-R0-100-2203-n11":[`Próbą Bernoullego jest losowe wybranie przez studenta odpowiedzi w zadaniu. Sukcesem
+a
+H^2 = h^2 − ( )`],"MMAP-R0-100-2203-n11":[`Próbą Bernoullego jest losowe wybranie przez studenta odpowiedzi w zadaniu. Sukcesem
 w tej próbie jest wybranie odpowiedzi, która jest poprawna.
 Prawdopodobieństwo sukcesu jest równe p = 0,25, natomiast prawdopodobieństwo porażki
 jest równe q = 0,75.`,`k
@@ -6347,8 +6163,7 @@ x1 = −40−√2304/(2⋅(−16)) = −88/−32 = 11/4`,`x2 = (−40+√2304)/(
 Obliczamy długość podstawy AB trójkąta ABC:
 |AB| = 11/4 − (− 1/4 ) = 12/4 = 3`,`Korzystamy ze wzoru na drugą współrzędną wierzchołka paraboli i obliczamy rzędną punktu
 C = (p,q):
-q = −2304/(4⋅(−16)) = −2304/−64 = 36`,`Próbny egzamin maturalny z matematyki na poziomie podstawowym – marzec 2026 r.
-Obliczamy pole trójkąta ABC:
+q = −2304/(4⋅(−16)) = −2304/−64 = 36`,`Obliczamy pole trójkąta ABC:
 PABC = 1/2 ⋅ 3 ⋅ 36 = 54`],"MMAP-P0-100-2601-n14":[`Obliczamy piąty wyraz ciągu (a ):
 n`,`a5 = (3⋅5+9)/(5+1) = 24/6 = 4
 Z warunków zadania wynika, że liczby 4, 2x^2 , 3x^2 + 5 są kolejnymi wyrazami ciągu`,`arytmetycznego. Z własności ciągu arytmetycznego otrzymujemy:
@@ -6364,8 +6179,7 @@ x^2 = 9`,"Zatem x = −3 lub x = 3."],"MMAP-P0-100-2601-n17":[`Korzystamy z jedy
 3
 Ponieważ kąt o mierze α jest rozwarty, to cosα < 0. Zatem`,`cosα = −√ 2/3 = − √2/√3 ⋅ √3/√3 = − √6/3
 Korzystamy ze związku między funkcjami trygonometrycznymi tego samego kąta i obliczamy
-wartość wyrażenia (3sinα)/(tgα) :`,`(3sinα)/(tgα) = 3sinα ⋅ 1/(tgα) = 3sinα ⋅ (cosα)/(sinα) = 3cosα = 3 ⋅ (− √6/3 ) = −√6
-Próbny egzamin maturalny z matematyki na poziomie podstawowym – marzec 2026 r.`],"MMAP-P0-100-2601-n21":[`Przyjmijmy następujące oznaczenia:
+wartość wyrażenia (3sinα)/(tgα) :`,"(3sinα)/(tgα) = 3sinα ⋅ 1/(tgα) = 3sinα ⋅ (cosα)/(sinα) = 3cosα = 3 ⋅ (− √6/3 ) = −√6"],"MMAP-P0-100-2601-n21":[`Przyjmijmy następujące oznaczenia:
 |CD| = a (zatem |AB| = 2a)
 |∡DAB| = |∡ABC| = 2α.
 Ponieważ przekątna AC zawiera się w dwusiecznej kąta DAB, to |∡DAC| = |∡CAB| = α.`,`Kąty CAB i ACD są naprzemianległe oraz AB||CD, zatem |∡ACD| = α.

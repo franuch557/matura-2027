@@ -1,0 +1,1 @@
+const e="Xenova/multilingual-e5-small",a="query: ",l={tau:.875,full:.875,qm:0},o={przyklady:458,dokladnie:.8231441048034934,roznica1:.9606986899563319,cudze:.9819277108433735,polecenie:1},n={model:e,prefix:a,params:l,wynik:o};export{n as default,e as model,l as params,a as prefix,o as wynik};
